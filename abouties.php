@@ -50,7 +50,7 @@
         <div class="card-icon">
             <i class="fa-solid fa-microchip"></i>
         </div>
-        <h3>Methodology & Services Domain/h3>
+        <h3>Methodology & Services Domain</h3>
         <H6 class="justify-text"> state-of-the-art techniques:</H6>
         <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
