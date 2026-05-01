@@ -82,6 +82,8 @@
     <div class="col-12"><h3>IES Staff</h3></div>
     <div class="col-4"><br>Dr. Harinder P.S. Ahluwalia</div>
     <div class="col-6"><br>President & CEO</div>
+  <div class="col-4"><br>Dr. Harinder P.S. Ahluwalia</div>
+    <div class="col-6"><br>President & CEO</div>
   </div>
 </div>
     </div>
