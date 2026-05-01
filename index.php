@@ -57,7 +57,7 @@
         <div class="card-icon">
             <i class="fa-solid fa-microchip"></i>
         </div>
-        <h3>Met-Scientific Equipment </h3>
+        <h3>Weather Stations</h3>
         <H6 class="justify-text">We collaborate with leading global manufacturers of meteorological, hydrological, 
             and environmental monitoring technologies to ensure high‑end performance and long‑term value.</H6>
         <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
