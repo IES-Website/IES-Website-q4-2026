@@ -79,7 +79,7 @@
           <div class="col-6"><br>Mr. Abdelmounim Brahm, Business Development</div>
             <div class="col-6"><br>#</div>
       <div class="col-6"><br>Mr. Kevin Vohra, Sales & Marketing Executivet</div>
-            <div class="col-6"><br>kevin@info-electronics.com<br></div>
+            <div class="col-6"><br>  <a href="https://www.linkedin.com/in/sanjiv-kevin-vohra-30910414a/" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">Linkedin</a></div>
       <div class="col-6"><br>Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</div>
             <div class="col-6"><br>#</div>
       <div class="col-6"><br>Mr. Samuel King - Yee Chau, Sr. Software Developert</div>
