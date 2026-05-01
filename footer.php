@@ -43,7 +43,7 @@
                 <h3>Contact Us</h3>
 
                 <div class="footer-contact">
-                    <p><i class="fa fa-map-marker-alt" style="color: #a370f7;"></i> 
+                    <p><i class="fa fa-map-marker-alt" style="color: #bfff00;"></i> 
 						6600 Trans Canada Hwy, Suite #400,<br>
                     		Pointe-Claire (Montréal), Quebec, Canada H9R 4S2</p>
                     	<p><i class="fa fa-phone" style="color: #a370f7;"></i> (514)505-1996</p>
