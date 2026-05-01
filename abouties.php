@@ -73,16 +73,17 @@
 </div>
     <div class="container">
   <div class="row">
+      
     <div class="col-12"><h2>IES Staff</h2></div>
-<div class="col-6"><h5>
+<div class="col-6 mb-2"><h5>
             Dr. Harinder P.S. Ahluwalia, President & CEO</h5>
         </div>
-        <div class="col-6"></div>
-    <div class="col-6"><h5>
+        <div class="col-6 mb-2"></div>
+    <div class="col-6 mb-2"><h5>
               Mr. Abdelmounim Brahm, Business Development</h5>
           </div>
-            <div class="col-6">#</div>
-      <div class="col-6"><h5>
+            <div class="col-6 mb-2">#</div>
+      <div class="col-6 mb-2"><h5>
           Mr. Kevin Vohra, Sales & Marketing Executive
           </h5>
       </div>
