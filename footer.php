@@ -43,12 +43,12 @@
                 <h3>Contact Us</h3>
 
                 <div class="footer-contact">
-                    <p><i class="fa fa-map-marker-alt" style="color: #bfff00;"></i> 
+                    <p><i class="fa fa-map-marker-alt" style="color: #fff;"></i> 
 						6600 Trans Canada Hwy, Suite #400,<br>
                     		Pointe-Claire (Montréal), Quebec, Canada H9R 4S2</p>
-                    	<p><i class="fa fa-phone" style="color: #a370f7;"></i> (514)505-1996</p>
-                    	<p><i class="fa fa-fax" style="color: #a370f7;"></i> (514) 505-1997</p>
-                    	<p><i class="fa fa-envelope" style="color: #a370f7;"></i> 
+                    	<p><i class="fa fa-phone" style="color: #fff;"></i> (514)505-1996</p>
+                    	<p><i class="fa fa-fax" style="color: #fff;"></i> (514) 505-1997</p>
+                    	<p><i class="fa fa-envelope" style="color: #fff;"></i> 
                     <a href="mailto:contact@info-electronics.com">contact@info-electronics.com</a></p>
                 </div>
             </div>
