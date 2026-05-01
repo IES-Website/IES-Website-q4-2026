@@ -78,7 +78,7 @@
  <div class="col-10 mb-2"><h5>
               Dr. Harinder P.S. Ahluwalia, President & CEO</h5>
           </div>
-            <div class="col-2 mb-2">  <a  href="https://www.linkedin.com/in/sanjiv-kevin-vohra-30910414a/"
+            <div class="col-2 mb-2">  <a  href="https://www.linkedin.com/in/harinder-ahluwalia-54091713/"
               class="info-link"
                target="_blank"
                    rel="noopener noreferrer">                            
@@ -91,7 +91,7 @@
               Mr. Abdelmounim Brahm, Business Development</h5>
           </div>
             <div class="col-4 mb-2"> 
-            <a  href="https://www.linkedin.com/in/sanjiv-kevin-vohra-30910414a/"
+            <a  href="https://www.linkedin.com/in/abdel-brahm-5aab752a/"
               class="info-link"
                target="_blank"
                    rel="noopener noreferrer">                            
@@ -105,7 +105,7 @@
           </h5>
       </div>
             <div class="col-2 mb-2"> 
-                <a  href=""
+                <a  href="https://www.linkedin.com/in/sanjiv-kevin-vohra-30910414a/"
               class="info-link"
                target="_blank"
                    rel="noopener noreferrer">                            
@@ -117,7 +117,7 @@
       <div class="col-10 mb-2"><h5>
           Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</h5>
         </div>
-            <div class="col-2 mb-2">   <a  href=""
+            <div class="col-2 mb-2">   <a  href="https://www.linkedin.com/in/leonardo-matos-31b1804/"
               class="info-link"
                target="_blank"
                    rel="noopener noreferrer">                            
@@ -127,10 +127,10 @@
         </a>
         </div>
       <div class="col-10 mb-2"><h5>
-          Mr. Samuel King - Yee Chau, Sr. Software Developert</h5>
+          Mr. Samuel Yee Chau, Sr. Software Developert</h5>
       </div>
             <div class="col-2 mb-2">
-                <a  href=""
+                <a  href="https://www.linkedin.com/in/samuelkingyeechau/"
               class="info-link"
                target="_blank"
                    rel="noopener noreferrer">                            
