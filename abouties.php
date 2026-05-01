@@ -77,7 +77,13 @@
        
     </div>
 </div>
-    
+    <div class="container">
+  <div class="row">
+    <div class="col-12"><h3>IES Staff</h3></div>
+    <div class="col-4">.col-4<br>IES-Admin here</div>
+    <div class="col-6">.col-6<br>Insert here</div>
+  </div>
+</div>
     </div>
 </section>
 
