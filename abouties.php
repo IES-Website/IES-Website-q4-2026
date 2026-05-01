@@ -75,15 +75,11 @@
   <div class="row">
       
     <div class="col-12"><h2>IES Staff</h2></div>
-
-      <div class="col-6 d-flex align-items-center mb-2">
-    <img class="rounded-circle me-3" 
-         src="https://dummyimage.com/40x40/ced4da/6c757d" 
-         alt="Staff Photo">
-    <h5 class="mb-0">Dr. Harinder P.S. Ahluwalia, President & CEO</h5>
-</div>
-
-      <div class="col-6 mb-2"><h5>
+ <div class="col-10 mb-2"><h5>
+              Dr. Harinder P.S. Ahluwalia, President & CEO</h5>
+          </div>
+            <div class="col-2 mb-2"></div>
+         <div class="col-6 mb-2"><h5>
               Mr. Abdelmounim Brahm, Business Development</h5>
           </div>
             <div class="col-6 mb-2">#</div>
