@@ -400,7 +400,7 @@ a:hover {
 /* PARTNER CAROUSEL */
 .partner-carousel {
     display: flex;
-    gap: 80px;
+    gap: 40px;
     overflow-x: auto;
     padding: 20px 0;
     justify-content: center;
