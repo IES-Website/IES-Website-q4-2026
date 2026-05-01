@@ -74,10 +74,20 @@
     <div class="container">
   <div class="row">
     <div class="col-12"><h3>IES Staff</h3></div>
-    <div class="col-6"><br>Dr. Harinder P.S. Ahluwalia</div>
-    <div class="col-6"><br>President & CEO</div>
-  <div class="col-6"><br>Dr. Harinder P.S. Ahluwalia</div>
-    <div class="col-6"><br>President & CEO</div>
+        <div class="col-6"><br>Dr. Harinder P.S. Ahluwalia, President & CEO</div>
+        <div class="col-6"><br>#</div>
+          <div class="col-6"><br>Mr. Abdelmounim Brahm, Business Development</div>
+            <div class="col-6"><br>#</div>
+      <div class="col-6"><br>Mr. Kevin Vohra, Sales & Marketing Executivet</div>
+            <div class="col-6"><br>#</div>
+      <div class="col-6"><br>Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</div>
+            <div class="col-6"><br>#</div>
+      <div class="col-6"><br>Mr. Samuel King - Yee Chau, Sr. Software Developert</div>
+            <div class="col-6"><br>#</div>
+      <div class="col-6"><br>Mr. Abhi Shah, Software Developer</div>
+            <div class="col-6"><br>#</div>
+       <div class="col-6"><br>Jung Wang, Software Developer</div>
+            <div class="col-6"><br>#</div>
   </div>
 </div>
     </div>
