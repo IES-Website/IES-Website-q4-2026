@@ -91,6 +91,8 @@
               <li><a class="dropdown-item" href="#">WAFS-WebGIS</a></li>
               <li><a class="dropdown-item" href="#">3D-Cube</a></li>
               <li><a class="dropdown-item" href="#">3D-Globe</a></li>
+              <li><a class="dropdown-item" href="#">WIS 2.0</a></li>
+              <li><a class="dropdown-item" href="#">Other Here</a></li>
                  <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="#">Brochures</a></li>
                                    </ul>
