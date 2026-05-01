@@ -67,7 +67,7 @@
 <div class="card">
     <div class="card-body justify-text">
         <div class="card-icon">
-            <i class="fa-solid fa-microchip"></i>
+            <i class="fa-solid fa-code"></i>
         </div>
         <h3>Software Products</h3>
         <h6 class="justify-text">IES designs, develops, and customizes application software solutions for Meteorology, 
