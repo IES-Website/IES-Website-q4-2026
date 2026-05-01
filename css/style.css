@@ -658,5 +658,11 @@ header nav ul {
     font-size: 14px;
     z-index: 999;
     }
+    .staff-photo {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
 }
 }
