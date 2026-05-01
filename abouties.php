@@ -36,45 +36,45 @@
 <div class="card">
     <div class="card-body">
         <div class="card-icon">
-            <i class="fa-solid fa-gears"></i>
+           
         </div>
         <h3>Technology Domain</h3>
         <h6 class="justify-text">Technology-based Software Development:
         </h6>          
-      <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
+     
     </div>
 </div>
 
 <div class="card">
     <div class="card-body">
         <div class="card-icon">
-            <i class="fa-solid fa-microchip"></i>
+         
         </div>
         <h3>Methodology & Services Domain</h3>
         <H6 class="justify-text"> state-of-the-art techniques:</H6>
-        <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
+        
     </div>
 </div>
 
 <div class="card">
     <div class="card-body justify-text">
         <div class="card-icon">
-            <i class="fa-solid fa-code"></i>
+          
         </div>
         <h3>Software Products</h3>
         <h6 class="justify-text">Insert here.</h6>
        <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
 </div>
-
+<br>
             <div class="card">
     <div class="card-body justify-text">
         <div class="card-icon">
-            <i class="fa-solid fa-code"></i>
+           
         </div>
         <h3>IES Staff</h3>
         <h6 class="justify-text">Insert here.</h6>
-       <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
+       
     </div>
 </div>
     
