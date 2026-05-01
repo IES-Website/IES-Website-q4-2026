@@ -79,7 +79,7 @@
           <div class="col-6"><br>Mr. Abdelmounim Brahm, Business Development</div>
             <div class="col-6"><br>#</div>
       <div class="col-6"><br>Mr. Kevin Vohra, Sales & Marketing Executivet</div>
-            <div class="col-6"><br>#</div>
+            <div class="col-6"><br>kevin@info-electronics.com<br></div>
       <div class="col-6"><br>Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</div>
             <div class="col-6"><br>#</div>
       <div class="col-6"><br>Mr. Samuel King - Yee Chau, Sr. Software Developert</div>
