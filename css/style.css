@@ -1,6 +1,6 @@
 /**
  * File: styles.css
- * Description: Complete styling for IES-V2 PHP Mod Site
+ * Description: Complete styling for Info-Electronics Systems Inc.
  * Updated with missing hero, section, container, and card-grid styles
  **/
 
@@ -30,7 +30,7 @@ h1, h2, h3, h4, h5, h6 {
 h1 { font-size: clamp(2rem, 4vw, 3rem); }
 h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
 h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
-
+}
 /* LINKS */
 a {
     color: #007bff;
@@ -40,6 +40,30 @@ a {
 
 a:hover {
     color: #0056d2;
+}
+.info-link {
+    color: #0d6efd;              /* IES brand blue */
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;                    /* spacing between icon + text */
+    font-weight: 500;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.info-link:hover {
+    color: #084298;              /* darker hover blue */
+}
+
+.info-link svg {
+    width: 20px;                 /* adjust icon size */
+    height: 20px;
+    fill: currentColor;          /* icon matches text color */
+    transition: transform .2s ease;
+}
+
+.info-link:hover svg {
+    transform: translateY(-2px); /* subtle hover lift */
 }
 
 /* CONTAINER */
