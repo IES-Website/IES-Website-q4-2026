@@ -73,12 +73,19 @@
 </div>
     <div class="container">
   <div class="row">
-    <div class="col-12"><h3>IES Staff</h3></div>
-        <div class="col-6"><br>Dr. Harinder P.S. Ahluwalia, President & CEO</div>
-        <div class="col-6"><br>#</div>
-          <div class="col-6"><br>Mr. Abdelmounim Brahm, Business Development</div>
+    <div class="col-12"><h2>IES Staff</h2></div>
+        <div class="col-6"><h4>
+            Dr. Harinder P.S. Ahluwalia, President & CEO</h4>
+        </div>
+        <div class="col-6">#</div>
+          <div class="col-6"><h4>
+              <Mr. Abdelmounim Brahm, Business Development</h4>
+          </div>
             <div class="col-6"><br>#</div>
-      <div class="col-6"><br>Mr. Kevin Vohra, Sales & Marketing Executivet</div>
+      <div class="col-6"><h4>
+          Mr. Kevin Vohra, Sales & Marketing Executive
+          </h4>
+      </div>
             <div class="col-6"> 
                 <a  href="https://www.linkedin.com/in/sanjiv-kevin-vohra-30910414a/"
               class="info-link"
@@ -89,14 +96,22 @@
 </svg> 
   </a>
   </div>
-      <div class="col-6"><br>Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</div>
-            <div class="col-6"><br>#</div>
-      <div class="col-6"><br>Mr. Samuel King - Yee Chau, Sr. Software Developert</div>
-            <div class="col-6"><br>#</div>
-      <div class="col-6"><br>Mr. Abhi Shah, Software Developer</div>
-            <div class="col-6"><br>#</div>
-       <div class="col-6"><br>Jung Wang, Software Developer</div>
-            <div class="col-6"><br>#</div>
+      <div class="col-6"><h4>
+          <Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</h4>
+              </div>
+            <div class="col-6">#</div>
+      <div class="col-6"><h4>
+          Mr. Samuel King - Yee Chau, Sr. Software Developert</h4>
+      </div>
+            <div class="col-6">#</div>
+      <div class="col-6"><h4>
+          Mr. Abhi Shah, Software Developer</h4>
+      </div>
+            <div class="col-6">#</div>
+       <div class="col-6"><h4>
+           Yong Wang, Software Developer</h4>
+       </div>
+            <div class="col-6">>#</div>
   </div>
 </div>
     </div>
