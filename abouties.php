@@ -66,23 +66,17 @@
        <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
 </div>
-<br>
-            <div class="card">
-    <div class="card-body justify-text">
-        <div class="card-icon">
-           
-        </div>
-        <h3>IES Staff</h3>
-        <h6 class="justify-text">Insert here.</h6>
+
+/*IES-Staff*/           
        
     </div>
 </div>
     <div class="container">
   <div class="row">
     <div class="col-12"><h3>IES Staff</h3></div>
-    <div class="col-4"><br>Dr. Harinder P.S. Ahluwalia</div>
+    <div class="col-6"><br>Dr. Harinder P.S. Ahluwalia</div>
     <div class="col-6"><br>President & CEO</div>
-  <div class="col-4"><br>Dr. Harinder P.S. Ahluwalia</div>
+  <div class="col-6"><br>Dr. Harinder P.S. Ahluwalia</div>
     <div class="col-6"><br>President & CEO</div>
   </div>
 </div>
