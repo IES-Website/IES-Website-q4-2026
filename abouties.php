@@ -87,10 +87,10 @@
 </svg> 
   </a>
             </div>
-         <div class="col-10 mb-2"><h5>
+         <div class="col-8 mb-2"><h5>
               Mr. Abdelmounim Brahm, Business Development</h5>
           </div>
-            <div class="col-2 mb-2"> 
+            <div class="col-4 mb-2"> 
             <a  href="https://www.linkedin.com/in/sanjiv-kevin-vohra-30910414a/"
               class="info-link"
                target="_blank"
