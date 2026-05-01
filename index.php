@@ -45,9 +45,9 @@
             <i class="fa-solid fa-gears"></i>
         </div>
         <h3>Systems integration</h3>
-        <h5 class="justify-text">We deliver advanced software enginerring, and 
-         complex systems integration services, and value-added reseller services for your projects.
-        </h5>          
+        <h6 class="justify-text">We deliver advanced software engineering capabilities, 
+            end‑to‑end systems integration, and value‑added reseller services tailored to your project requirements.
+        </h6>          
       <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
 </div>
@@ -57,9 +57,9 @@
         <div class="card-icon">
             <i class="fa-solid fa-briefcase"></i>
         </div>
-        <h3>Scientific Equipment </h3>
-        <H5 class="justify-text"> We partner with top-quality and high-end-value manufacturers of meteorological, hydrological and environmental 
-            monitoring technologies.</H5>
+        <h3>Met-Scientific Equipment </h3>
+        <H6 class="justify-text">We collaborate with leading global manufacturers of meteorological, hydrological, 
+            and environmental monitoring technologies to ensure high‑end performance and long‑term value.</H6>
         <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
 </div>
@@ -70,8 +70,8 @@
             <i class="fa-solid fa-microchip"></i>
         </div>
         <h3>Software Products</h3>
-        <h5 class="justify-text">IES designs, develops and customizes application software solutions for Meteorology, Hydrology, Remote Sensing, 
-            Environmental Monitoring and  Early Warning Systems.</h5>
+        <h6 class="justify-text">IES designs, develops, and customizes application software solutions for Meteorology, 
+            Hydrology, Remote Sensing, Environmental Monitoring, and Early Warning Systems.</h6>
        <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
 </div>
