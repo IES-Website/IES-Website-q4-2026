@@ -18,7 +18,7 @@
 <!-- ABOUT US -->
 <div class="card">
     <div class="card-body text-left">
-        <div class= class="card card-img"> 
+        <div class="card card-img"> 
            
             <div class="card-body">
                 <h2>Company</h2>
