@@ -74,17 +74,17 @@
     <div class="container">
   <div class="row">
     <div class="col-12"><h2>IES Staff</h2></div>
-<div class="col-6"><h4>
-            Dr. Harinder P.S. Ahluwalia, President & CEO</h4>
+<div class="col-6"><h5>
+            Dr. Harinder P.S. Ahluwalia, President & CEO</h5>
         </div>
         <div class="col-6"></div>
-    <div class="col-6"><h4>
-              Mr. Abdelmounim Brahm, Business Development</h4>
+    <div class="col-6"><h5>
+              Mr. Abdelmounim Brahm, Business Development</h5>
           </div>
-            <div class="col-6"><br>#</div>
-      <div class="col-6"><h4>
+            <div class="col-6">#</div>
+      <div class="col-6"><h5>
           Mr. Kevin Vohra, Sales & Marketing Executive
-          </h4>
+          </h5>
       </div>
             <div class="col-6"> 
                 <a  href="https://www.linkedin.com/in/sanjiv-kevin-vohra-30910414a/"
@@ -96,20 +96,20 @@
 </svg> 
   </a>
   </div>
-      <div class="col-6"><h4>
-          Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</h4>
+      <div class="col-6"><h5>
+          Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</h5>
               </div>
             <div class="col-6"></div>
-      <div class="col-6"><h4>
-          Mr. Samuel King - Yee Chau, Sr. Software Developert</h4>
+      <div class="col-6"><h5>
+          Mr. Samuel King - Yee Chau, Sr. Software Developert</h5>
       </div>
             <div class="col-6"></div>
-      <div class="col-6"><h4>
-          Mr. Abhi Shah, Software Developer</h4>
+      <div class="col-6"><h5>
+          Mr. Abhi Shah, Software Developer</h5>
       </div>
             <div class="col-6"></div>
-       <div class="col-6"><h4>
-           Yong Wang, Software Developer</h4>
+       <div class="col-6"><h5>
+           Yong Wang, Software Developer</h5>
        </div>
             <div class="col-6"></div>
   </div>
