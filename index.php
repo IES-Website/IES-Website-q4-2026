@@ -69,7 +69,7 @@
         <div class="card-icon">
             <i class="fa-solid fa-code"></i>
         </div>
-        <h3>Software Products</h3>
+        <h3>WebGIS Software</h3>
         <h6 class="justify-text">IES designs, develops, and customizes application software solutions for Meteorology, 
             Hydrology, Remote Sensing, Environmental Monitoring, and Early Warning Systems.</h6>
        <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
