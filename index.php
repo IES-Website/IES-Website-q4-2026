@@ -55,7 +55,7 @@
 <div class="card">
     <div class="card-body">
         <div class="card-icon">
-            <i class="fa-solid fa-briefcase"></i>
+            <i class="fa-solid fa-microschip"></i>
         </div>
         <h3>Met-Scientific Equipment </h3>
         <H6 class="justify-text">We collaborate with leading global manufacturers of meteorological, hydrological, 
