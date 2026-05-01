@@ -1,7 +1,7 @@
 <?php include 'header.php'; ?>
 
 <!-- HERO SECTION -->
-<section class="hero" style="background-image: url('images/hero3.png');">
+<section class="hero" style="background-image: url('images/hero4.png');">
     <div class="hero-content">
         <h1>Info-Electronics Systems</h1>
         <h3>Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40 years.</h3>
