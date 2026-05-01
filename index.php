@@ -94,25 +94,25 @@
                      <div class="slider">
             <div class="slide active">
                 <img src="/images/contentslide1.png" alt="Product-1">
-                <h3 class="slide-desc">Met-WebGIS</h3>
+                <h2 class="slide-desc">Met-WebGIS</h2>
             </div>
 
             <div class="slide">
                 <img src="/images/contentslide2.png" alt="Product-2">
-                <h3 class="slide-desc">WAFS-WebGIS</h3>
+                <h2 class="slide-desc">WAFS-WebGIS</h2>
             </div>
 
             <div class="slide">
                 <img src="/images/contentslide3.png" alt="Product-3">
-                <h3 class="slide-desc">3D-Globe</h3>
+                <h2 class="slide-desc">3D-Globe</h2>
             </div>
             <div class="slide">
                 <img src="/images/contentslide4.png" alt="Producy-4">
-                <h3 class="slide-desc">3DV-Cube</h3>
+                <h2 class="slide-desc">3DV-Cube</h2>
             </div>
             <div class="slide">
                 <img src="/images/contentslide5.png" alt="Product-5">
-                <h3 class="slide-desc">Chart maker</h3>
+                <h2 class="slide-desc">Chart maker</h2>
             </div>
             
            
