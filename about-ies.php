@@ -75,21 +75,20 @@
   <div class="row">
       
     <div class="col-12"><h2>IES Staff</h2></div>
- <div class="col-12 mb-3">
+<div class="d-flex align-items-start mb-3">
 
-  <div class="d-flex align-items-center">
+  <!-- Staff Photo -->
+  <img 
+    src="https://dummyimage.com/100x100/ced4da/6c757d"
+    alt="Staff Photo"
+    class="rounded-circle me-3 staff-photo"
+  >
 
-    <!-- Staff Photo -->
-    <img 
-      src="https://dummyimage.com/100x100/ced4da/6c757d"
-      alt="Staff Photo"
-      class="rounded-circle me-3 staff-photo"
-    >
-
-    <!-- LinkedIn Icon -->
+  <!-- Icon aligned to bottom of the photo -->
+  <div class="d-flex align-items-end">
     <a  
       href="https://www.linkedin.com/in/harinder-ahluwalia-54091713/"
-      class="info-link linkedin-icon"
+      class="linkedin-icon"
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -111,15 +110,13 @@
                  0 7.225 0 7.225z"/>
       </svg>
     </a>
-
   </div>
 
-  <!-- Name Underneath -->
-  <h5 class="mt-2 mb-0 fw-semibold">
-    Dr. Harinder P.S. Ahluwalia, President & CEO
-  </h5>
-
 </div>
+
+<h5 class="mt-1 fw-semibold">
+  Dr. Harinder P.S. Ahluwalia, President & CEO
+</h5>
 
             </div>
          <div class="col-10 mb-2">
