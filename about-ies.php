@@ -84,7 +84,7 @@
 
   <!-- Photo -->
   <img 
-    src="https://dummyimage.com/100x100/ced4da/6c757d"
+    src="images/staff/ab-profile.jpg"
     alt="Staff Photo"
     class="rounded-circle mx-auto mt-3 staff-photo"
   >
