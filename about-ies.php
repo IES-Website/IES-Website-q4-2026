@@ -37,11 +37,9 @@
         <div class="card border-0 staff-card text-center mb-4">
 
   <!-- Photo -->
-  <img 
-    src="https://dummyimage.com/100x100/ced4da/6c757d"
+  <img src="https://dummyimage.com/100x100/ced4da/6c757d"
     alt="Staff Photo"
-    class="rounded-circle mx-auto mt-3 staff-photo"
-  >
+    class="rounded-circle mx-auto mt-3 staff-photo">
 
   <div class="card-body">
 
