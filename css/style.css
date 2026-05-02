@@ -658,7 +658,7 @@ header nav ul {
     font-size: 14px;
     z-index: 999;
     }
-    .staff-photo {
+    .rounded-circle {
     width: 250px;
     height: 250px;
     object-fit: cover;
