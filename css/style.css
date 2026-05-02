@@ -666,10 +666,7 @@ header nav ul {
       object-position: center; /* centers the face */
       border-radius: 50%;    /* ensures perfect circle */
       display: block;        /* required for mx-auto centering */
-    }
-    img {
-      max-width: 100%;
-      height: auto;
+   
 }
 
     }
