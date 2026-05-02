@@ -667,6 +667,10 @@ header nav ul {
       border-radius: 50%;    /* ensures perfect circle */
       display: block;        /* required for mx-auto centering */
     }
+    img {
+      max-width: 100%;
+      height: auto;
+}
 
     }
 }
