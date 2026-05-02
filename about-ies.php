@@ -137,7 +137,7 @@
             </div>
       <div class="col-10 mb-2">
            <img class="rounded-circle me-3" 
-         src="https://dummyimage.com/40x40/ced4da/6c757d" 
+         src="https:" 
          alt="Staff Photo">
           <h5>Mr. Kevin Vohra, Sales & Marketing Executive
           </h5>
