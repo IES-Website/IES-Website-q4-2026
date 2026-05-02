@@ -39,7 +39,9 @@
   <!-- Photo -->
   <img src="https://dummyimage.com/100x100/ced4da/6c757d"
     alt="Staff Photo"
-    class="rounded-circle mx-auto mt-3 staff-photo">
+    class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
+      style="width: 150px; height: 150px;"
+      >
 
   <div class="card-body">
 
@@ -84,7 +86,8 @@
   <img 
     src="images/staff/ab-profile.jpg"
     alt="Staff Photo"
-    class="rounded-circle mx-auto mt-3 staff-photo"
+     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
+      style="width: 150px; height: 150px;"
   >
 
   <div class="card-body">
