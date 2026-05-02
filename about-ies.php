@@ -76,7 +76,7 @@
       
     <div class="col-12"><h2>IES Staff</h2></div>
  <div class="col-10 mb-2">
-     <img class="rounded-circle me-3" 
+     <img class="staff-photo me-3" 
          src="https://dummyimage.com/40x40/ced4da/6c757d" 
          alt="Staff Photo">
      <h5>Dr. Harinder P.S. Ahluwalia, President & CEO</h5>
