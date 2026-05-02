@@ -90,8 +90,11 @@
 </svg> 
   </a>
             </div>
-         <div class="col-8 mb-2"><h5>
-              Mr. Abdelmounim Brahm, Business Development</h5>
+         <div class="col-8 mb-2">
+             <img class="rounded-circle me-3" 
+         src="https://dummyimage.com/40x40/ced4da/6c757d" 
+         alt="Staff Photo">
+             <h5>Mr. Abdelmounim Brahm, Business Development</h5>
           </div>
             <div class="col-4 mb-2"> 
             <a  href="https://www.linkedin.com/in/abdel-brahm-5aab752a/"
@@ -103,8 +106,11 @@
 </svg> 
   </a>
             </div>
-      <div class="col-10 mb-2"><h5>
-          Mr. Kevin Vohra, Sales & Marketing Executive
+      <div class="col-10 mb-2">
+           <img class="rounded-circle me-3" 
+         src="https://dummyimage.com/40x40/ced4da/6c757d" 
+         alt="Staff Photo">
+          <h5>Mr. Kevin Vohra, Sales & Marketing Executive
           </h5>
       </div>
             <div class="col-2 mb-2"> 
@@ -117,8 +123,11 @@
 </svg> 
   </a>
   </div>
-      <div class="col-10 mb-2"><h5>
-          Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</h5>
+      <div class="col-10 mb-2">
+           <img class="rounded-circle me-3" 
+         src="https://dummyimage.com/40x40/ced4da/6c757d" 
+         alt="Staff Photo">
+          <h5>Mr. Leonardo Matos, Hydrology and Meterology Systems Specialist</h5>
         </div>
             <div class="col-2 mb-2">   <a  href="https://www.linkedin.com/in/leonardo-matos-31b1804/"
               class="info-link"
@@ -129,8 +138,11 @@
 </svg>     
         </a>
         </div>
-      <div class="col-10 mb-2"><h5>
-          Mr. Samuel Yee Chau, Sr. Software Developert</h5>
+      <div class="col-10 mb-2">
+           <img class="rounded-circle me-3" 
+         src="https://dummyimage.com/40x40/ced4da/6c757d" 
+         alt="Staff Photo">
+          <h5>Mr. Samuel Yee Chau, Sr. Software Developert</h5>
       </div>
             <div class="col-2 mb-2">
                 <a  href="https://www.linkedin.com/in/samuelkingyeechau/"
@@ -142,8 +154,11 @@
 </svg> 
                     </a>
             </div>
-      <div class="col-10 mb-2"><h5>
-          Mr. Abhi Shah, Software Developer</h5>
+      <div class="col-10 mb-2">
+           <img class="rounded-circle me-3" 
+         src="https://dummyimage.com/40x40/ced4da/6c757d" 
+         alt="Staff Photo">
+          <h5>Mr. Abhi Shah, Software Developer</h5>
       </div>
             <div class="col-2 mb-2">
                 <a  href=""
@@ -155,8 +170,11 @@
 </svg> 
                     </a>
             </div>
-       <div class="col-10 mb-2"><h5>
-           Yong Wang, Software Developer</h5>
+       <div class="col-10 mb-2">
+            <img class="rounded-circle me-3" 
+         src="https://dummyimage.com/40x40/ced4da/6c757d" 
+         alt="Staff Photo">
+           <h5>Yong Wang, Software Developer</h5>
        </div>
             <div class="col-2 mb-2">
                 <a  href=""
