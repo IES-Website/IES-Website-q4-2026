@@ -75,7 +75,8 @@
   <div class="row">
       
     <div class="col-12"><h2>IES Staff</h2></div>
-<div class="d-flex align-items-start mb-3">
+      
+<div class="d-flex mb-3">
 
   <!-- Staff Photo -->
   <img 
