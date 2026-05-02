@@ -49,7 +49,7 @@
             Company
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="/abouties.php">About IES</a></li>
+            <li><a class="dropdown-item" href="/about-ies.php">About IES</a></li>
             <li><a class="dropdown-item" href="#">Projects</a></li>
               <li><a class="dropdown-item" href="#">Parters</a></li>
               <li><a class="dropdown-item" href="#">Careers</a></li>
