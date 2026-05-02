@@ -279,7 +279,7 @@
     <!-- Name -->
     <h5 class="fw-semibold mb-2">
       Yong Wang<br>
-      <span class="fw-normal">Full-Stack Software Developer</span>
+      <span class="fw-normal">Full-Stack Dev.</span>
     </h5>
 
     <!-- LinkedIn Icon -->
@@ -325,7 +325,7 @@
     <!-- Name -->
     <h5 class="fw-semibold mb-2">
      Abhi Shah<br>
-      <span class="fw-normal">Full-Stack Software Developer</span>
+      <span class="fw-normal">Full-Stack Dev.</span>
     </h5>
 
     <!-- LinkedIn Icon -->
