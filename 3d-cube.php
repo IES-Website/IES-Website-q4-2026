@@ -102,7 +102,7 @@
                 </p>
             </div>
             <div class="col-lg-6">
-                <img src="/images/contentslide5.png" alt="3DV-Cube Volumetric Display"
+                <img src="/images/contentslide4.png" alt="3DV-Cube Volumetric Display"
                      class="img-fluid rounded shadow-sm">
             </div>
         </div>
