@@ -53,7 +53,7 @@
             <li><a class="dropdown-item" href="/">Projects</a></li>
               <li><a class="dropdown-item" href="/partners.php">Parters</a></li>
               <li><a class="dropdown-item" href="#">Careers</a></li>
-             <li><a class="dropdown-item" href="/">Contact US</a></li>
+             <li><a class="dropdown-item" href="/info-electronics-systems-contact-us.php">Contact US</a></li>
                           <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="#">Corp Brochures</a></li>
           </ul>
