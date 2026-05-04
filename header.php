@@ -55,7 +55,7 @@
               <li><a class="dropdown-item" href="#">Careers</a></li>
              <li><a class="dropdown-item" href="/info-electronics-systems-contact-us.php">Contact US</a></li>
                           <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Corp Brochures</a></li>
+            <li><a class="dropdown-item" href="/info-electronics-systems-downloads.php">Corp Brochures</a></li>
           </ul>
         </li>
        <li class="nav-item dropdown">
