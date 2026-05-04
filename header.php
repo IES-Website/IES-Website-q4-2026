@@ -55,7 +55,7 @@
               <li><a class="dropdown-item" href="#">Careers</a></li>
              <li><a class="dropdown-item" href="/info-electronics-systems-contact-us.php">Contact US</a></li>
                           <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="/info-electronics-systems-downloads.php">Corp Brochures</a></li>
+            <li><a class="dropdown-item" href="/info-electronics-systems-downloads.php">Brochures</a></li>
           </ul>
         </li>
        <li class="nav-item dropdown">
@@ -94,9 +94,7 @@
               <li><a class="dropdown-item" href="/3d-globe.php">3D-Globe</a></li>
               <li><a class="dropdown-item" href="#">WIS 2.0</a></li>
               <li><a class="dropdown-item" href="#">Other Here</a></li>
-                 <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Brochures</a></li>
-                                   </ul>
+                                               </ul>
         </li>
           <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
