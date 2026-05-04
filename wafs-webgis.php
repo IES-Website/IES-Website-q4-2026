@@ -116,7 +116,7 @@
                 </ul>
             </div>
             <div class="col-lg-6 order-lg-1">
-                <img src="/images/contentslide3.png" alt="Flight Plan Module" class="img-fluid rounded shadow-sm">
+                <img src="#" alt="Flight Plan Module" class="img-fluid rounded shadow-sm">
             </div>
         </div>
     </div>
