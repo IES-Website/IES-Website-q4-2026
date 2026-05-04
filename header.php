@@ -60,13 +60,11 @@
         </li>
        <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Professional Services
+            Services
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="/professional-services.php"">Software Development</a></li>
-            <li><a class="dropdown-item" href="#">Systems Integration</a></li>
-            <li><a class="dropdown-item" href="#">Quality Managment</a></li>
-              <li><a class="dropdown-item" href="#">PWGSC contracting</a></li>
+            <li><a class="dropdown-item" href="/professional-services.php"">Pro Services</a></li>
+            
           </ul>
         </li>
 
