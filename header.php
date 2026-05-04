@@ -50,15 +50,16 @@
           </a>
           <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="/about-ies.php">About IES</a></li>
-            <li><a class="dropdown-item" href="#">Projects</a></li>
-              <li><a class="dropdown-item" href="#">Parters</a></li>
+            <li><a class="dropdown-item" href="/">Projects</a></li>
+              <li><a class="dropdown-item" href="/partners.php">Parters</a></li>
               <li><a class="dropdown-item" href="#">Careers</a></li>
+             <li><a class="dropdown-item" href="/">Contact US</a></li>
                           <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="#">Corp Brochures</a></li>
           </ul>
         </li>
        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <a class="nav-link dropdown-toggle" href="/professional-services.php" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Professional Services
           </a>
           <ul class="dropdown-menu">
@@ -83,7 +84,7 @@
         </li>
 
            <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <a class="nav-link dropdown-toggle" href="/" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Software Products
           </a>
           <ul class="dropdown-menu">
@@ -102,7 +103,7 @@
             Instruments
           </a>
           <ul class="dropdown-menu">
-             <li><a class="dropdown-item" href="#">Partners</a></li>
+             <li><a class="dropdown-item" href="/partners.php">Partners</a></li>
               <li><a class="dropdown-item" href="#">Featured Products</a></li>
                  <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="#">Brochures</a></li>
