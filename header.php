@@ -91,7 +91,7 @@
             <li><a class="dropdown-item" href="/met-webgis.php">Met-WebGIS</a></li>
               <li><a class="dropdown-item" href="/wafs-webgis.php">WAFS-WebGIS</a></li>
               <li><a class="dropdown-item" href="/3d-cube.php">3D-Cube</a></li>
-              <li><a class="dropdown-item" href="3d-globe.php">3D-Globe</a></li>
+              <li><a class="dropdown-item" href="/3d-globe.php">3D-Globe</a></li>
               <li><a class="dropdown-item" href="#">WIS 2.0</a></li>
               <li><a class="dropdown-item" href="#">Other Here</a></li>
                  <li><hr class="dropdown-divider"></li>
@@ -106,10 +106,10 @@
              <li><a class="dropdown-item" href="/partners.php">Partners</a></li>
               <li><a class="dropdown-item" href="#">Featured Products</a></li>
                  <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Brochures</a></li>
+            <li><a class="dropdown-item" href="#">Product Brochures</a></li>
                        </ul>
            <li class="nav-item">
-              <a class="nav-link" href="#">News</a>
+              <a class="nav-link" href="/news.php">News</a>
             </li>
       </ul>
       
