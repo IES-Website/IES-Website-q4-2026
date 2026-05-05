@@ -159,7 +159,7 @@
                     <li>Template &amp; Macros for scheduled automatic product generation</li>
                     <li>Web publishing and distribution of all product formats</li>
                     <li>3D-Globe and 3D Volumetric Cube modules included</li>
-                    <li>hart‑making tools for data visualization.</li>
+                    <li>Chart‑making tools for data visualization.</li>
                     <li>IWXXM and WIS 2.0 standards for next‑generation information services.</li>
                 </ul>
             </div>
