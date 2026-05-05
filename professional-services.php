@@ -251,7 +251,7 @@
                 </ul>
             </div>
             <div class="col-lg-6 order-lg-1">
-                <img src="" alt="insert here IES Systems Integration"
+                <img src="images/systems-integration.png" alt="IES Systems Integration"
                      class="img-fluid rounded shadow-sm">
             </div>
         </div>
