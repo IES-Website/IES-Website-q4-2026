@@ -60,7 +60,7 @@
             </div>
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="/images/contentslide1.png" class="d-block w-100" alt="Met-WebGIS Overview">
+                    <img src="/images/webgis-dss-overview.png" class="d-block w-100" alt="Met-WebGIS Overview">
                     <div class="carousel-caption d-none d-md-block"><h5>Met-WebGIS Platform</h5><p>Web-based meteorology decision support system</p></div>
                 </div>
                 <div class="carousel-item">
