@@ -34,7 +34,7 @@
 <section class="section">
     <div class="container card-grid">
         <div class="row">
-             <div class="col-12 mb-4">
+             <div class="col-6 mb-4">
 
         <div class="card border-0 staff-card text-center ">
 
