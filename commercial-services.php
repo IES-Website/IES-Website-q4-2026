@@ -208,7 +208,7 @@
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
                     <a class="product-chip" href="wafs-webgis.php"><i class="bi bi-airplane"></i> WAFS-WebGIS</a>
                     <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
-                    <a class="product-chip" href="3d-globe.php"><i class="bi bi-globe"></i> 3D-Globe</a>
+                    <a class="product-chip" href="3d-globe.php"><i class="bi bi-globe"></i> 3D-Cube</a>
                 </div>
 
                
