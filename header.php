@@ -85,7 +85,7 @@
           </a>
           <ul class="dropdown-menu">
              <li><a class="dropdown-item" href="/partners.php">Partners</a></li>
-               <li><a class="dropdown-item" href="/partners.php">Instruments</a></li>
+               <li><a class="dropdown-item" href="/instruments-and-sensors.php">Equipment</a></li>
               <li><a class="dropdown-item" href="#">Featured Products</a></li>
                                       </ul>
            <li class="nav-item">
