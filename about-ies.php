@@ -89,8 +89,7 @@
     src="images/staff/ab-profile.jpg"
     alt="Staff Photo"
      class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
-      style="width: 150px; height: 150px;"
-  >
+      style="width: 150px; height: 150px;">
 
   <div class="card-body">
 
@@ -136,6 +135,7 @@
     src="insert"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
+      style="width: 150px; height: 150px;"
   >
 
   <div class="card-body">
@@ -175,13 +175,14 @@
   </div>
 </div>
 
-        <div class="card border-0 staff-card text-center mb-4">
-
+      
   <!-- Photo -->
+ <div class="card border-0 staff-card text-center mb-4">
   <img 
     src="images/staff/lm-profile.jpg"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
+       style="width: 150px; height: 150px;"
   >
 
   <div class="card-body">
@@ -227,6 +228,8 @@
     src="images/staff/sc-profile.jpg"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
+       style="width: 150px; height: 150px;"
+
   >
 
   <div class="card-body">
@@ -320,6 +323,8 @@
     src="images/staff/as-profile.png"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
+    style="width: 150px; height: 150px;"
+      
   >
 
   <div class="card-body">
