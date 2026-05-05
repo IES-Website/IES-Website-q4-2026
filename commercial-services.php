@@ -215,8 +215,8 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="#" alt="IES Aviation Weather Systems"
-                     class="sector-img" onerror="this.src=''">
+                <img src="images/commerical-aviation.jpg" alt="IES Aviation Weather Systems"
+                     class="sector-img" onerror="this.src='images/commerical-aviation.jpg'">
             </div>
 
         </div>
@@ -266,8 +266,8 @@
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="" alt="IES Agriculture Weather Services"
-                     class="sector-img" onerror="this.src=''">
+                <img src="images/commerical-agri.jpg" alt="IES Agriculture Weather Services"
+                     class="sector-img" onerror="this.src='images/commerical-agri.jpg'">
             </div>
 
         </div>
@@ -319,8 +319,8 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="" alt="IES Energy Weather Monitoring"
-                     class="sector-img" onerror="this.src=''">
+                <img src="images/commercial-energy.jpg" alt="IES Energy Weather Monitoring"
+                     class="sector-img" onerror="this.src='images/commercial-energy.jpg'">
             </div>
 
         </div>
@@ -369,8 +369,8 @@
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="" alt="IES Insurance and Financial Weather Services"
-                     class="sector-img" onerror="this.src=''">
+                <img src="images/commercial-insurance.jpg" alt="IES Insurance and Financial Weather Services"
+                     class="sector-img" onerror="this.src='images/commercial-insurance.jpg'">
             </div>
 
         </div>
@@ -421,8 +421,8 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="" alt="IES Recreation and Entertainment Weather Services"
-                     class="sector-img" onerror="this.src=''">
+                <img src="images/commercial-entertainment.jpg" alt="IES Recreation and Entertainment Weather Services"
+                     class="sector-img" onerror="this.src='images/commercial-entertainment.jpg'">
             </div>
 
         </div>
