@@ -34,7 +34,7 @@
 <section class="section">
     <div class="container card-grid">
 
-        <div class="card border-0 staff-card text-center mb-4">
+        <div class="card border-0 staff-card text-center col-12 mb-4">
 
   <!-- Photo -->
   <img src="https://dummyimage.com/100x100/ced4da/6c757d"
@@ -79,7 +79,7 @@
 
   </div>
 </div>
-        <br>
+        
         <div class="card border-0 staff-card text-center mb-4">
 
   <!-- Photo -->
