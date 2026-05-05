@@ -65,21 +65,7 @@
             <li><a class="dropdown-item" href="/professional-services.php"">Pro Services</a></li>
               <li><a class="dropdown-item" href="/professional-services.php"">Commercial Services</a></li>
           </ul>
-        </li>
-
-           <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Commercial Services
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Aviation</a></li>
-            <li><a class="dropdown-item" href="#">Agriculture</a></li>
-            <li><a class="dropdown-item" href="#">Energy</a></li>
-              <li><a class="dropdown-item" href="#">Insurance</a></li>
-              <li><a class="dropdown-item" href="#">Entertainment</a></li>
-          </ul>
-        </li>
-
+        </li>         
            <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="/" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Software Products
