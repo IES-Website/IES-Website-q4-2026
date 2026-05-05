@@ -96,7 +96,7 @@
     .cat-img {
         width: 100%; border-radius: 10px;
         box-shadow: 0 4px 24px rgba(0,50,100,0.14);
-        object-fit: cover; height: 340px; display: block;
+        object-fit: cover; height: 350px; display: block;
     }
 
     /* ── PARTNER CHIPS ── */
