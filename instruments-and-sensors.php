@@ -271,8 +271,8 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="" alt="Weather Monitoring Stations"
-                     class="cat-img" onerror="this.src=''">
+                <img src="weather-monitoring.png" alt="Weather Monitoring Stations"
+                     class="cat-img" onerror="this.src='weather-monitoring.png'">
             </div>
 
         </div>
@@ -320,8 +320,8 @@
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="/images/" alt="Water Measurement Instrumentation"
-                     class="cat-img" onerror="this.src='/images/'">
+                <img src="/images/water-sensors.png" alt="Water Measurement Instrumentation"
+                     class="cat-img" onerror="this.src='/images/water-sensors.png'">
             </div>
 
         </div>
