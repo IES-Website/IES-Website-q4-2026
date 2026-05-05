@@ -88,7 +88,6 @@
                <li><a class="dropdown-item" href="/partners.php">Instruments</a></li>
               <li><a class="dropdown-item" href="#">Featured Products</a></li>
                  <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Product Brochures</a></li>
                        </ul>
            <li class="nav-item">
               <a class="nav-link" href="/news.php">News</a>
