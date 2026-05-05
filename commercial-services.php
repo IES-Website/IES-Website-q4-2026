@@ -256,7 +256,13 @@
                     <li>Lightning and severe weather alerting for field safety</li>
                 </ul>
 
-                
+                <div class="mt-4">
+                    <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
+                    <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
+                    <a class="product-chip" href=""><i class="bi bi-sun"></i> Davis Instruments</a>
+                 
+                </div>
+
             </div>
 
             <div class="col-lg-6 order-lg-1">
@@ -305,7 +311,8 @@
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
                     <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
                     <a class="product-chip" href="partners.php"><i class="bi bi-sun"></i> EKO Solar Instruments</a>
-                    <a class="product-chip" href="partners.php"><i class="bi bi-wind"></i> Radiometrics Profilers</a>
+                         <a class="product-chip" href=""><i class="bi bi-sun"></i> Davis Instruments</a>
+                 
                 </div>
 
                
@@ -352,7 +359,12 @@
                     <li>Data export in standard formats for actuarial integration</li>
                     <li>Custom weather reporting for policy documentation</li>
                 </ul>
-
+  <div class="mt-4">
+                    <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
+                    <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
+                         <a class="product-chip" href=""><i class="bi bi-sun"></i> Davis Instruments</a>
+                 
+                </div>
                 
             </div>
 
@@ -400,9 +412,9 @@
 
                 <div class="mt-4">
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
-                    <a class="product-chip" href="3d-globe.php"><i class="bi bi-globe"></i> 3D-Globe</a>
-                    <a class="product-chip" href="3d-cube.php"><i class="bi bi-box"></i> 3DV-Cube</a>
+                   
                     <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
+                     <a class="product-chip" href=""><i class="bi bi-sun"></i> Davis Instruments</a>
                 </div>
 
               
