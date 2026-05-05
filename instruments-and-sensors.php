@@ -271,8 +271,8 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="weather-monitoring.png" alt="Weather Monitoring Stations"
-                     class="cat-img" onerror="this.src='weather-monitoring.png'">
+                <img src="images/weather-monitoring.png" alt="Weather Monitoring Stations"
+                     class="cat-img" onerror="this.src='images/weather-monitoring.png"'">
             </div>
 
         </div>
@@ -417,8 +417,8 @@
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="/images/" alt="Soil and Agriculture Sensors"
-                     class="cat-img" onerror="this.src='/images/'">
+                <img src="/images/soil-sensors.png" alt="Soil and Agriculture Sensors"
+                     class="cat-img" onerror="this.src='/images/soil-sensors.png'">
             </div>
 
         </div>
@@ -466,9 +466,9 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="/images/" alt="Data Acquisition and Communications"
+                <img src="/images/data-acquisition.png" alt="Data Acquisition and Communications"
                      class="cat-img" style="object-fit:contain; background:#f4f8fc;"
-                     onerror="this.src='/images/'">
+                     onerror="this.src='/images/data-acquisition.png'">
             </div>
 
         </div>
@@ -516,8 +516,8 @@
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="/images/" alt="Atmospheric Profiling and Remote Sensing"
-                     class="cat-img" onerror="this.src='/images/'">
+                <img src="/images/atmospheric-profiling.png" alt="Atmospheric Profiling and Remote Sensing"
+                     class="cat-img" onerror="this.src='/images/atmospheric-profiling.png'">
 
                 <!-- Key deployment callout -->
                 <div class="card mt-4" style="border-left:5px solid #d63384;">
