@@ -39,7 +39,7 @@
         <div class="card border-0 staff-card text-center ">
 
   <!-- Photo -->
-  <img src="https://dummyimage.com/100x100/ced4da/6c757d"
+  <img src="images/staff/ha-profile.jpg"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
       style="width: 150px; height: 150px;"
@@ -102,7 +102,7 @@
 
     <!-- LinkedIn Icon -->
     <a  
-      href="https://www.linkedin.com/in/harinder-ahluwalia-54091713/"
+      href="https://www.linkedin.com/in/abdel-brahm-5aab752a/"
       class="linkedin-icon d-inline-block mt-1"
       target="_blank"
       rel="noopener noreferrer"
@@ -133,7 +133,7 @@
 
   <!-- Photo -->
   <img 
-    src="https://dummyimage.com/100x100/ced4da/6c757d"
+    src="insert"
     alt="Staff Photo"
     class="rounded-circle mx-auto mt-3 staff-photo"
   >
@@ -179,7 +179,7 @@
 
   <!-- Photo -->
   <img 
-    src="https://dummyimage.com/100x100/ced4da/6c757d"
+    src="images/staff/lm-profile.jpg"
     alt="Staff Photo"
     class="rounded-circle mx-auto mt-3 staff-photo"
   >
@@ -194,7 +194,7 @@
 
     <!-- LinkedIn Icon -->
     <a  
-      href="https://www.linkedin.com/in/harinder-ahluwalia-54091713/"
+      href="https://www.linkedin.com/in/leonardo-matos-31b1804/"
       class="linkedin-icon d-inline-block mt-1"
       target="_blank"
       rel="noopener noreferrer"
@@ -224,7 +224,7 @@
 
   <!-- Photo -->
   <img 
-    src="https://dummyimage.com/100x100/ced4da/6c757d"
+    src="images/staff/sc-profile.jpg"
     alt="Staff Photo"
     class="rounded-circle mx-auto mt-3 staff-photo"
   >
@@ -240,7 +240,7 @@
 
     <!-- LinkedIn Icon -->
     <a  
-      href="https://www.linkedin.com/in/harinder-ahluwalia-54091713/"
+      href="https://www.linkedin.com/in/samuelkingyeechau/"
       class="linkedin-icon d-inline-block mt-1"
       target="_blank"
       rel="noopener noreferrer"
@@ -317,7 +317,7 @@
 
   <!-- Photo -->
   <img 
-    src="https://dummyimage.com/100x100/ced4da/6c757d"
+    src="images/staff/as-profile.png"
     alt="Staff Photo"
     class="rounded-circle mx-auto mt-3 staff-photo"
   >
@@ -332,7 +332,7 @@
 
     <!-- LinkedIn Icon -->
     <a  
-      href="https://www.linkedin.com/in/harinder-ahluwalia-54091713/"
+      href="https://www.linkedin.com/in/abhi-shah1608/"
       class="linkedin-icon d-inline-block mt-1"
       target="_blank"
       rel="noopener noreferrer"
