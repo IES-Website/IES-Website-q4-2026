@@ -83,7 +83,7 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-6">
                 <span class="sec-label">About Met-WebGIS</span>
-                <h2>What is Met-WebGIS?</h2>
+                <h2>Met-WebGIS?</h2>
                 <div class="overview-highlight mb-4">
                     Met-WebGIS is a customized version of the IES WebGIS package, designed specifically for <strong>meteorology forecasting services</strong>. It provides a complete solution for viewing and manipulating geographic information data for environmental applications, supporting multiple data sources and a wide range of processing and rendering features.
                 </div>
