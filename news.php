@@ -100,7 +100,7 @@
             <div class="row g-0 align-items-stretch">
                 <div class="col-lg-5">
                     <!-- REPLACE src with your real photo e.g. /images/news/tonga-team.jpg -->
-                    <img src="/images/news/tonga-team.jpg"
+                    <img src="/images/news/Tonga.jpeg"
                          alt="IES, HYDS and Tonga Meteorological Service team at Site Acceptance Testing"
                          class="news-featured-img">
                 </div>
