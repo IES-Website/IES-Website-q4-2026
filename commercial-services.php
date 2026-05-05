@@ -217,7 +217,7 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="/images/sub-services5.jpg" alt="IES Aviation Weather Systems"
+                <img src="#" alt="IES Aviation Weather Systems"
                      class="sector-img" onerror="this.src='/images/contentslide2.png'">
             </div>
 
@@ -264,7 +264,7 @@
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="/images/sub-services6.jpg" alt="IES Agriculture Weather Services"
+                <img src="" alt="IES Agriculture Weather Services"
                      class="sector-img" onerror="this.src='/images/contentslide1.png'">
             </div>
 
@@ -318,7 +318,7 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="/images/commercial 1.jpg" alt="IES Energy Weather Monitoring"
+                <img src="" alt="IES Energy Weather Monitoring"
                      class="sector-img" onerror="this.src='/images/contentslide3.png'">
             </div>
 
@@ -365,7 +365,7 @@
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="/images/commercial 2.jpg" alt="IES Insurance and Financial Weather Services"
+                <img src="" alt="IES Insurance and Financial Weather Services"
                      class="sector-img" onerror="this.src='/images/contentslide4.png'">
             </div>
 
@@ -419,7 +419,7 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="/images/commercial 3.jpg" alt="IES Recreation and Entertainment Weather Services"
+                <img src="" alt="IES Recreation and Entertainment Weather Services"
                      class="sector-img" onerror="this.src='/images/contentslide5.png'">
             </div>
 
