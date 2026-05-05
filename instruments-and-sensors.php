@@ -271,8 +271,8 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="/images/snow.jpg" alt="Weather Monitoring Stations"
-                     class="cat-img" onerror="this.src='/images/contentslide1.png'">
+                <img src="" alt="Weather Monitoring Stations"
+                     class="cat-img" onerror="this.src=''">
             </div>
 
         </div>
@@ -315,13 +315,13 @@
                 <div class="mt-4">
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Key Partners</p>
                     <a class="partner-chip" href="partners.php"><i class="bi bi-building"></i> SIAP+MICROS</a>
-                    <a class="partner-chip" href="partners.php"><i class="bi bi-building"></i> Davis Instruments</a>
+                    
                 </div>
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="/images/tides.jpg" alt="Water Measurement Instrumentation"
-                     class="cat-img" onerror="this.src='/images/contentslide2.png'">
+                <img src="/images/" alt="Water Measurement Instrumentation"
+                     class="cat-img" onerror="this.src='/images/'">
             </div>
 
         </div>
@@ -368,8 +368,8 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="/images/airquality.jpg" alt="Air Quality Monitoring"
-                     class="cat-img" onerror="this.src='/images/contentslide3.png'">
+                <img src="/images/" alt="Air Quality Monitoring"
+                     class="cat-img" onerror="this.src='/images/'">
             </div>
 
         </div>
@@ -417,8 +417,8 @@
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="/images/agriculture.jpg" alt="Soil and Agriculture Sensors"
-                     class="cat-img" onerror="this.src='/images/contentslide4.png'">
+                <img src="/images/" alt="Soil and Agriculture Sensors"
+                     class="cat-img" onerror="this.src='/images/'">
             </div>
 
         </div>
@@ -466,9 +466,9 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="/images/loggers.png" alt="Data Acquisition and Communications"
+                <img src="/images/" alt="Data Acquisition and Communications"
                      class="cat-img" style="object-fit:contain; background:#f4f8fc;"
-                     onerror="this.src='/images/contentslide5.png'">
+                     onerror="this.src='/images/'">
             </div>
 
         </div>
@@ -510,14 +510,14 @@
 
                 <div class="mt-4">
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Key Partners</p>
-                    <a class="partner-chip" href="partners.php"><i class="bi bi-building"></i> Radiometrics Corporation</a>
+                    <a class="partner-chip" href="partners.php"><i class="bi bi-building"></i> RDX</a>
                     <a class="partner-chip" href="partners.php"><i class="bi bi-building"></i> Lufft</a>
                 </div>
             </div>
 
             <div class="col-lg-6 order-lg-1">
-                <img src="/images/remotesensing.jpg" alt="Atmospheric Profiling and Remote Sensing"
-                     class="cat-img" onerror="this.src='/images/contentslide5.png'">
+                <img src="/images/" alt="Atmospheric Profiling and Remote Sensing"
+                     class="cat-img" onerror="this.src='/images/'">
 
                 <!-- Key deployment callout -->
                 <div class="card mt-4" style="border-left:5px solid #d63384;">
