@@ -368,8 +368,8 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="/images/" alt="Air Quality Monitoring"
-                     class="cat-img" onerror="this.src='/images/'">
+                <img src="/images/aq-sensors.png" alt="Air Quality Monitoring"
+                     class="cat-img" onerror="this.src='/images/aq-sensors.png'">
             </div>
 
         </div>
