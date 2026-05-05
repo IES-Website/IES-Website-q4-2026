@@ -148,7 +148,7 @@
 
     <!-- LinkedIn Icon -->
     <a  
-      href="https://www.linkedin.com/in/harinder-ahluwalia-54091713/"
+      href="https://www.linkedin.com/in/sanjiv-kevin-vohra-30910414a/"
       class="linkedin-icon d-inline-block mt-1"
       target="_blank"
       rel="noopener noreferrer"
