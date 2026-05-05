@@ -90,7 +90,7 @@
                 <p class="text-muted">The WebGIS package has the capabilities to be set up as a <strong>Decision Support System</strong> for applications such as hydro-met events monitoring, disaster management, weather aviation assistance and more. All generated products are web-enabled and accessible via any standard browser over Internet or LAN.</p>
             </div>
             <div class="col-lg-6">
-                <img src="/images/contentslide1.png" alt="Met-WebGIS System Overview" class="img-fluid rounded shadow-sm">
+                <img src="/images/webgis-dss-overview.png" alt="Met-WebGIS System Overview" class="img-fluid rounded shadow-sm">
             </div>
         </div>
     </div>
