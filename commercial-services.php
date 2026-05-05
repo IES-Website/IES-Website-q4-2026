@@ -211,14 +211,12 @@
                     <a class="product-chip" href="3d-globe.php"><i class="bi bi-globe"></i> 3D-Globe</a>
                 </div>
 
-                <a href="info-electronics-systems-commercial-services-aviation.php" class="btn-sector aviation">
-                    <i class="bi bi-arrow-right-circle"></i> Full Aviation Services Page
-                </a>
+               
             </div>
 
             <div class="col-lg-6">
                 <img src="#" alt="IES Aviation Weather Systems"
-                     class="sector-img" onerror="this.src='/images/contentslide2.png'">
+                     class="sector-img" onerror="this.src=''">
             </div>
 
         </div>
@@ -258,14 +256,12 @@
                     <li>Lightning and severe weather alerting for field safety</li>
                 </ul>
 
-                <a href="info-electronics-systems-commercial-services-agriculture.php" class="btn-sector agriculture">
-                    <i class="bi bi-arrow-right-circle"></i> Full Agriculture Services Page
-                </a>
+                
             </div>
 
             <div class="col-lg-6 order-lg-1">
                 <img src="" alt="IES Agriculture Weather Services"
-                     class="sector-img" onerror="this.src='/images/contentslide1.png'">
+                     class="sector-img" onerror="this.src=''">
             </div>
 
         </div>
@@ -312,14 +308,12 @@
                     <a class="product-chip" href="partners.php"><i class="bi bi-wind"></i> Radiometrics Profilers</a>
                 </div>
 
-                <a href="info-electronics-systems-commercial-services-energy.php" class="btn-sector energy">
-                    <i class="bi bi-arrow-right-circle"></i> Full Energy Services Page
-                </a>
+               
             </div>
 
             <div class="col-lg-6">
                 <img src="" alt="IES Energy Weather Monitoring"
-                     class="sector-img" onerror="this.src='/images/contentslide3.png'">
+                     class="sector-img" onerror="this.src=''">
             </div>
 
         </div>
@@ -359,14 +353,12 @@
                     <li>Custom weather reporting for policy documentation</li>
                 </ul>
 
-                <a href="info-electronics-systems-commercial-services-insurance.php" class="btn-sector insurance">
-                    <i class="bi bi-arrow-right-circle"></i> Full Insurance Services Page
-                </a>
+                
             </div>
 
             <div class="col-lg-6 order-lg-1">
                 <img src="" alt="IES Insurance and Financial Weather Services"
-                     class="sector-img" onerror="this.src='/images/contentslide4.png'">
+                     class="sector-img" onerror="this.src=''">
             </div>
 
         </div>
@@ -413,14 +405,12 @@
                     <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
                 </div>
 
-                <a href="info-electronics-systems-commercial-services-entertainment.php" class="btn-sector recreation">
-                    <i class="bi bi-arrow-right-circle"></i> Full Recreation Services Page
-                </a>
+              
             </div>
 
             <div class="col-lg-6">
                 <img src="" alt="IES Recreation and Entertainment Weather Services"
-                     class="sector-img" onerror="this.src='/images/contentslide5.png'">
+                     class="sector-img" onerror="this.src=''">
             </div>
 
         </div>
