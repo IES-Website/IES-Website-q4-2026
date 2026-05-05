@@ -271,8 +271,8 @@
             </div>
 
             <div class="col-lg-6">
-                <img src="images/weather-monitoring.png" alt="Weather Monitoring Stations"
-                     class="cat-img" onerror="this.src='images/weather-monitoring.png"'">
+                <img src="images/weather-sensors.png" alt="Weather Monitoring Stations"
+                     class="cat-img" onerror="this.src='images/weather-sensors.png"'">
             </div>
 
         </div>
