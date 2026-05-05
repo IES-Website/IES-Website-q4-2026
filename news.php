@@ -80,7 +80,7 @@
         <nav aria-label="breadcrumb" class="mb-3">
             <ol class="breadcrumb mb-0" style="background:transparent; padding:0;">
                 <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-                <li class="breadcrumb-item active">News</li>
+                <li class="breadcrumb-item active">IES News Page</li>
             </ol>
         </nav>
         <h1 class="mb-3">News &amp; Updates</h1>
@@ -100,7 +100,7 @@
             <div class="row g-0 align-items-stretch">
                 <div class="col-lg-5">
                     <!-- REPLACE src with your real photo e.g. /images/news/tonga-team.jpg -->
-                    <img src="/images/news/Tonga.jpeg"
+                    <img src="/images/news/tonga-team.jpg"
                          alt="IES, HYDS and Tonga Meteorological Service team at Site Acceptance Testing"
                          class="news-featured-img">
                 </div>
