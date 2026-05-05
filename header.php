@@ -99,6 +99,7 @@
           </a>
           <ul class="dropdown-menu">
              <li><a class="dropdown-item" href="/partners.php">Partners</a></li>
+               <li><a class="dropdown-item" href="/partners.php">Instruments</a></li>
               <li><a class="dropdown-item" href="#">Featured Products</a></li>
                  <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="#">Product Brochures</a></li>
