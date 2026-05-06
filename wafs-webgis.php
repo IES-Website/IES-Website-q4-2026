@@ -91,7 +91,7 @@
                 <p class="text-muted">As a separate module, WAFS-WebGIS also features an add-in 3D volumetric cube and globe for visual analysis, and can integrate other data sources such as satellite and radar imagery and lightning data.</p>
             </div>
             <div class="col-lg-6">
-                <img src="/images/contentslide2.png" alt="WAFS-WebGIS System" class="img-fluid rounded shadow-sm">
+                <img src="/images/" alt="WAFS-WebGIS System" class="img-fluid rounded shadow-sm">
             </div>
         </div>
     </div>
