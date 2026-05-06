@@ -34,7 +34,7 @@
     #metCarousel .carousel-inner { border-radius: 10px; overflow: hidden; }
     #metCarousel .carousel-inner img { height: 420px; object-fit: cover; }
     #metCarousel .carousel-caption { background: linear-gradient(to top, rgba(0,18,41,0.88) 0%, transparent 100%); border-radius: 0 0 10px 10px; left: 0; right: 0; bottom: 0; padding: 20px 20px 16px; }
-
+    .wis2-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff3cd; border: 1px solid #ffc107; border-radius: 6px; padding: 7px 14px; font-size: 0.82rem; font-weight: 700; color: #7a5800; }
 </style>
 
 <section class="page-hero">
