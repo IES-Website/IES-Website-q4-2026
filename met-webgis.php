@@ -46,7 +46,11 @@
                 <li class="breadcrumb-item active">Met-WebGIS</li>
             </ol>
         </nav>
-        <h1 class="mb-3">Met-WebGIS</h1>
+        <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
+            <h1 class="mb-0">Met-WebGIS</h1>
+            <span class="wis2-badge"><i class="bi bi-patch-check-fill"></i> WIS 2 Compliant</span>
+        </div>
+
         <p class="lead">A web-based meteorology data integration, visualization and forecasting platform — customizable for hydrology, environment and disaster management applications.</p>
     </div>
 </section>
