@@ -177,7 +177,7 @@
                 <div class="img-placeholder">
                     <i class="bi bi-image"></i>
                     <span>Upload your AMDAR image here</span>
-                    <small>Replace this div with: &lt;img src="/images/YOUR-IMAGE.jpg" class="img-fluid rounded shadow-sm"&gt;</small>
+                    <small>Replace this div with: &lt;img src="/images/amdar-gui.jpg" class="img-fluid rounded shadow-sm"&gt;</small>
                 </div>
 
             </div>
