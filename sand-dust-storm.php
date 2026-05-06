@@ -168,10 +168,14 @@
                      <img src="/images/YOUR-IMAGE.jpg" class="img-fluid rounded shadow-sm">
                 ════════════════════════════════════════════════════ -->
                 <div class="img-placeholder">
-                    <i class="bi bi-image"></i>
-                    <span>Upload your image here</span>
-                    <small>Replace this div with: &lt;img src="/images/YOUR-IMAGE.jpg" class="img-fluid rounded shadow-sm"&gt;</small>
+                    
+                <img src="images/system-SDS.png"
+                 class="img-fluid rounded shadow-sm"
+                 style="height:400px; width:100%; object-fit:cover;"
+                 alt="AMDAR System GUI">
+
                 </div>
+
 
             </div>
         </div>
