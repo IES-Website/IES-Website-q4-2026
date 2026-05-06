@@ -16,6 +16,7 @@
     .feature-list li:last-child { border-bottom: none; }
     .feature-list li::before { content: '\F26E'; font-family: 'Bootstrap Icons'; position: absolute; left: 0; top: 9px; color: #087990; font-size: 1rem; }
     .sadis-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff8e1; border: 1px solid #ffc107; border-radius: 6px; padding: 7px 14px; font-size: 0.82rem; font-weight: 700; color: #7a5800; }
+    .iwxxm-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff3cd; border: 1px solid #ffc107; border-radius: 6px; padding: 7px 14px; font-size: 0.82rem; font-weight: 700; color: #7a5800; }
     .deploy-card { border: 2px solid #b8d9ee; border-radius: 10px; padding: 28px; text-align: center; height: 100%; background: #fff; transition: border-color 0.2s, box-shadow 0.2s; }
     .deploy-card:hover { border-color: #005baa; box-shadow: 0 6px 22px rgba(0,91,170,0.13); }
     .deploy-card .deploy-icon { font-size: 2.4rem; color: #005baa; margin-bottom: 14px; }
@@ -45,7 +46,9 @@
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
             <h1 class="mb-0">WAFS-WebGIS</h1>
             <span class="sadis-badge"><i class="bi bi-patch-check-fill"></i> UK-Met SADIS Certified</span>
-        </div>
+             <span class="iwxxm-badge"><i class="bi bi-patch-check-fill"> IWXXM Compliant</span>
+         </div>
+
         <p class="lead">A certified aviation weather information system — delivering SADIS-compliant flight briefing, weather product generation and distribution via standard web browser.</p>
     </div>
 </section>
