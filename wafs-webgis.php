@@ -46,7 +46,7 @@
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
             <h1 class="mb-0">WAFS-WebGIS</h1>
             <span class="sadis-badge"><i class="bi bi-patch-check-fill"></i> UK-Met SADIS Certified</span>
-             <span class="iwxxm-badge"><i class="bi bi-patch-check-fill"> IWXXM Compliant</span>
+             <span class="iwxxm-badge"><i class="bi bi-patch-check-fill"></i> IWXXM Compliant</span>
          </div>
 
         <p class="lead">A certified aviation weather information system — delivering SADIS-compliant flight briefing, weather product generation and distribution via standard web browser.</p>
