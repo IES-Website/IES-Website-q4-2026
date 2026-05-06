@@ -34,7 +34,7 @@
                     <li><a href="#" class="termly-display-preferences"><i class=""></i> Preferences</a></li>
                     <li><a href="/info-electronics-systems-cookies.php"><i class=""></i> Cookies</a></li>
                     <li><a href="/info-electronics-systems-privacy-policy.php"><i class=""></i> Privacy Notice</a></li>
-					<li><a href="#"><i class=""></i>Legacy-FR</a></li>
+					<li><a href="http://www.info-electronics.com/French/index.html"><i class=""></i>Legacy-FR</a></li>
                 </ul>
                            </div>
 
