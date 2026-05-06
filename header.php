@@ -76,7 +76,7 @@
               <li><a class="dropdown-item" href="/3d-cube.php">3D-Cube</a></li>
               <li><a class="dropdown-item" href="/3d-globe.php">3D-Globe</a></li>
               <li><a class="dropdown-item" href="/amdar-webgis.php">AMDAR</a></li>
-              <li><a class="dropdown-item" href="#">SDS</a></li>
+              <li><a class="dropdown-item" href="/sand-dust-storm.php">SDS</a></li>
                <li><a class="dropdown-item" href="#">IbF</a></li>
                <li><a class="dropdown-item" href="#">WIS2</a></li>
                                                </ul>
