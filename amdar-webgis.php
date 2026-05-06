@@ -176,7 +176,7 @@
                 ════════════════════════════════════════════════════ -->
                 <div class="img-placeholder">
                     
-                <img src="/images/amdar-gui.jpg"
+                <img src="images/amdar-overview.png"
                  class="img-fluid rounded shadow-sm"
                  style="height:400px; width:100%; object-fit:cover;"
                  alt="AMDAR System GUI">
