@@ -175,8 +175,12 @@
                      e.g. src="/images/amdar-diagram.jpg"
                 ════════════════════════════════════════════════════ -->
                 <div class="img-placeholder">
-                    <i class="bi bi-image"></i>
-                   <img src="/images/amdar-gui.jpg" class="img-fluid rounded shadow-sm" alt="AMDAR System GUI">
+                    
+                <img src="/images/amdar-gui.jpg"
+                 class="img-fluid rounded shadow-sm"
+                 style="height:400px; width:100%; object-fit:cover;"
+                 alt="AMDAR System GUI">
+
                 </div>
 
             </div>
