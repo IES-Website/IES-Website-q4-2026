@@ -84,7 +84,7 @@
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
             <h1 class="mb-0">Sand &amp; Dust Storm Warning System</h1>
-            <span class="ongoing-badge"><i class="bi bi-hourglass-split"></i> Ongoing — NCM Saudi Arabia</span>
+            
         </div>
         <p class="lead">A large-scale national monitoring and early warning platform — integrating 600 Automated Weather Stations, camera networks and LIDAR sensors to detect, track and alert on sand and dust storm events across Saudi Arabia in real time.</p>
     </div>
