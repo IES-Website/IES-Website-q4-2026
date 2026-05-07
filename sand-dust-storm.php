@@ -214,7 +214,7 @@
             <div class="flow-arrow"><i class="bi bi-arrow-right-short"></i></div>
             <div class="flow-node">
                 <i class="bi bi-phone"></i>
-                <span>Mobile App &amp; NCM Alerts</span>
+                <span>Mobile App &amp; NMS Alerts</span>
             </div>
         </div>
     </div>
