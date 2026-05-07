@@ -286,9 +286,9 @@
         </div>
     </div>
 </section>
-------------------------
+
 <!--SLIDER-->
--------------------------
+
 
 <section class="section projects">
     <div class="container">
@@ -326,9 +326,9 @@
      
 </section>
 
---------------------
+
 <!-- FEATURES GRID -->
------------------------
+
 <section class="section projects">
     <div class="container">
         <div class="text-center mb-5">
