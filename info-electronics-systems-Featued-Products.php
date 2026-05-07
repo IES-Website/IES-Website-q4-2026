@@ -228,7 +228,7 @@
 
 
 <!-- ═══ PARTNER OVERVIEW ═════════════════════════════════════════════ -->
-<section class="section bg-white">
+<!---section class="section bg-white">
     <div class="container">
         <div class="text-center mb-5">
             <span class="sec-label">Our Partners</span>
@@ -283,7 +283,7 @@
 
         </div>
     </div>
-</section>
+</section--->
 
 
 <!-- ═══════════════════════════════════════════════════════════════════
