@@ -309,12 +309,12 @@
 
             <div class="slide">
                 <img src="/images/amdar-gui2.png" alt="Product-2">
-                <h2 class="slide-desc">Messages-Statistics</h2>
+                <h2 class="slide-desc">Interactive-Display</h2>
             </div>
 
             <div class="slide">
                 <img src="/images/" alt="Product-3">
-                <h2 class="slide-desc">Interactive-Display</h2>
+                <h2 class="slide-desc">Messages-Statistics</h2>
             </div>
             </div>
             
