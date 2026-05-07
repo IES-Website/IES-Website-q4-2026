@@ -315,9 +315,7 @@
             <div class="slide">
                 <img src="/images/" alt="Product-3">
                 <h2 class="slide-desc">Messages-Statistics</h2>
-            </div>
-            </div>
-            
+            </div>          
            
             <button class="slide-btn prev">&#10094;</button>
             <button class="slide-btn next">&#10095;</button>
