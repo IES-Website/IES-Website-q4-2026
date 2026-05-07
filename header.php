@@ -92,7 +92,7 @@
           <ul class="dropdown-menu">
              <li><a class="dropdown-item" href="/partners.php">Partners</a></li>
                <li><a class="dropdown-item" href="/instruments-and-sensors.php">Equipment</a></li>
-              <li><a class="dropdown-item" href="#">Featured Products</a></li>
+              <li><a class="dropdown-item" href="info-electronics-systems-Featued-Products.php">Featured Products</a></li>
                                       </ul>
            <li class="nav-item">
               <a class="nav-link" href="/news.php">News</a>
