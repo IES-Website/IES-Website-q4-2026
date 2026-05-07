@@ -181,7 +181,46 @@
         </div>
     </div>
 </section>
-
+<!-- WIS 2.0 INTEGRATION -->
+<section class="section bg-white">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="sec-label">WMO Standard</span>
+                <h2>WIS 2.0 Integration</h2>
+                <div class="overview-highlight mb-4">
+                    Met-WebGIS provides seamless <strong>two-way integration with the WMO Information System 2.0 (WIS 2.0 Box)</strong>, enabling efficient data exchange and enhanced collaboration within the global meteorological community.
+                </div>
+ 
+                <h5 style="color:#052c65; font-weight:700; margin-bottom:10px;">
+                    <i class="bi bi-download me-2" style="color:#087990;"></i>Data Consumption at the Data Consumer Level
+                </h5>
+                <p class="text-muted mb-3">Met-WebGIS acts as a WIS 2.0 consumer, allowing users to:</p>
+                <ul class="feature-list mb-4">
+                    <li>Search and discover available datasets</li>
+                    <li>Subscribe to relevant data streams</li>
+                    <li>Download meteorological data in real time</li>
+                </ul>
+ 
+                <h5 style="color:#052c65; font-weight:700; margin-bottom:10px;">
+                    <i class="bi bi-upload me-2" style="color:#087990;"></i>Data Publication at the WIS 2.0 Node
+                </h5>
+                <p class="text-muted mb-3">Met-WebGIS also enables the sharing of locally generated products by:</p>
+                <ul class="feature-list">
+                    <li>Cataloguing datasets and products within the system</li>
+                    <li>Publishing and distributing them through the WIS 2.0 Box</li>
+                </ul>
+ 
+                <p class="text-muted mt-4">
+                    This bidirectional integration ensures that users can both <strong>access global meteorological data</strong> and <strong>contribute their own products</strong> through WIS 2.0.
+                </p>
+            </div>
+            <div class="col-lg-6">
+                <img src="/images/wis2_image.png" alt="WIS 2.0 Integration Diagram" class="img-fluid rounded shadow-sm">
+            </div>
+        </div>
+    </div>
+</section>
 <section class="cta-band">
     <div class="container text-center">
         <h2 class="mb-3">Interested in Met-WebGIS?</h2>
