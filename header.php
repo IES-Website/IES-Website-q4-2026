@@ -75,20 +75,17 @@
               <li><a class="dropdown-item" href="/wafs-webgis.php">WAFS-WebGIS</a></li>
               <li><a class="dropdown-item" href="/3d-cube.php">3D-Cube</a></li>
               <li><a class="dropdown-item" href="/3d-globe.php">3D-Globe</a></li>
-              
+                </ul>
                 <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="/" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             System Solutions
                         </a>
+            <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="/amdar-webgis.php">AMDAR</a></li>
               <li><a class="dropdown-item" href="/sand-dust-storm.php">SDS</a></li>
                <li><a class="dropdown-item" href="/sand-dust-storm.php">IbF</a></li>
                          </ul>
-          <ul class="dropdown-menu">
-
-              
-        </li>
-          <li class="nav-item dropdown">
+        <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Instruments
           </a>
