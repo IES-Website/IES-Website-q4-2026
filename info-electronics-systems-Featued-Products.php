@@ -312,7 +312,7 @@
                 <div class="product-card-img-placeholder"><i class="bi bi-cloud-sun-fill"></i></div>
                 <div class="product-card-body">
                     <span class="product-tag">Weather Station</span>
-                    <h4>Vantage Pro2™</h4>
+                    <h4>Vantage Pro2-Sku-6252M™</h4>
                     <p>Professional-grade wireless weather station measuring temperature, humidity, barometric pressure, wind speed and direction, rainfall, UV and solar radiation. Ideal for research, agriculture and early warning networks.</p>
                 </div>
                 <div class="product-card-footer">
@@ -359,8 +359,8 @@
             <div class="product-card">
                 <div class="product-card-img-placeholder"><i class="bi bi-cloud-rain-fill"></i></div>
                 <div class="product-card-body">
-                    <span class="product-tag">Sensor</span>
-                    <h4>Tipping Bucket Rain Gauge</h4>
+                    <span class="product-tag">Weather Station</span>
+                    <h4>Vantage Pro2 PLus-Sku-6262M</h4>
                     <p>High-accuracy tipping bucket rain gauge with 0.2 mm resolution. Designed for professional hydrometeorological networks, flood early warning systems and agricultural monitoring deployments in challenging field conditions.</p>
                 </div>
                 <div class="product-card-footer">
