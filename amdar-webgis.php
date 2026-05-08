@@ -313,7 +313,7 @@
             </div>
 
             <div class="slide">
-                <img src="images/amdar-flight-path-display.jpeg" alt="Product-3">
+                <img src="images/amdar-flight-path-display-crop.jpeg" alt="Product-3">
                 <h2 class="slide-desc">Flight Path Profiles</h2>
             </div>          
            
