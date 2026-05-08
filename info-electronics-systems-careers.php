@@ -307,9 +307,6 @@
                     <li>Remote sensing and satellite data processing</li>
                     <li>Environmental monitoring and sensor networks</li>
                     <li>Project management and technical coordination</li>
-                    <li>Quality assurance and software testing</li>
-                    <li>Business development and technical sales</li>
-                    <li>Data science, NWP modelling and visualization</li>
                 </ul>
             </div>
             <div class="col-lg-6">
@@ -324,11 +321,9 @@
                                     <i class="bi bi-code-slash me-2" style="color:#087990;"></i>Software
                                 </h6>
                                 <ul class="feature-list" style="font-size:0.88rem;">
-                                    <li>Python, Java, JavaScript, PHP</li>
-                                    <li>WebGIS / Leaflet / OpenLayers</li>
-                                    <li>PostgreSQL / PostGIS</li>
-                                    <li>Linux server environments</li>
-                                    <li>REST APIs and data pipelines</li>
+                                    <li>OGC</li>
+                                    <li>WebGIS</li>
+                                    <li>OpenLayers</li>
                                 </ul>
                             </div>
                             <div class="col-sm-6">
@@ -336,11 +331,9 @@
                                     <i class="bi bi-cloud-sun me-2" style="color:#087990;"></i>Met &amp; Science
                                 </h6>
                                 <ul class="feature-list" style="font-size:0.88rem;">
-                                    <li>GRIB / BUFR / NetCDF formats</li>
-                                    <li>WMO / ICAO data standards</li>
-                                    <li>NWP model output processing</li>
-                                    <li>Satellite and radar data ingest</li>
-                                    <li>AWS / sensor network integration</li>
+                                    <li>WMO data standards</li>
+                                    <li>ICAO data standards</li>
+                                    <li>AWS network integration</li>
                                 </ul>
                             </div>
                         </div>
@@ -376,7 +369,7 @@
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development</span>
-                        <h4>Full-Stack Web Developer</h4>
+                        <h4>Full-Stack Developer / Software Development Manager for IES Canada</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
@@ -384,14 +377,11 @@
                             <span><i class="bi bi-clock-fill"></i> Full-Time</span>
                             <span><i class="bi bi-building"></i> On-Site / Hybrid</span>
                         </div>
-                        <p>Design, develop and maintain web-based GIS and meteorological data visualization applications. You'll work across the full stack — from server-side data processing pipelines to front-end mapping interfaces — contributing to products deployed by national weather services worldwide.</p>
+                        <p>As we respond to customer project bids, the candidate must demonstrate not only strong development capabilities, but also the ability to accurately estimate the effort required for project delivery. 
+                            This includes a solid understanding of project estimation methodologies and proven experience in applying project management best practices.</p>
                         <div class="job-skills">
-                            <span class="skill-chip">Python</span>
-                            <span class="skill-chip">JavaScript</span>
-                            <span class="skill-chip">PHP</span>
-                            <span class="skill-chip">PostgreSQL</span>
-                            <span class="skill-chip">WebGIS</span>
-                            <span class="skill-chip">Linux</span>
+                            <span class="skill-chip">Sr. Level Full-Stack</span>
+                    
                         </div>
                     </div>
                     <div class="job-card-footer">
@@ -404,7 +394,7 @@
             </div>
 
             <!-- JOB 2 -->
-            <div class="col-lg-6">
+            <!--div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Meteorology &amp; Science</span>
@@ -435,7 +425,7 @@
             </div>
 
             <!-- JOB 3 -->
-            <div class="col-lg-6">
+            <!--div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Business Development</span>
@@ -465,7 +455,7 @@
             </div>
 
             <!-- JOB 4 — INTERNSHIP -->
-            <div class="col-lg-6">
+            <!---div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development — Internship</span>
@@ -529,8 +519,8 @@
                 <div class="process-step">
                     <div class="step-number">1</div>
                     <div>
-                        <h6>Application Review</h6>
-                        <p>We review every application carefully. If your background is a good match, we'll reach out within 1–2 weeks.</p>
+                        <h6>Application Screening</h6>
+                        <p>We screen your application carefully. If your expereinces are a good match, we'll short-list you and contact you.</p>
                     </div>
                 </div>
             </div>
@@ -538,8 +528,8 @@
                 <div class="process-step">
                     <div class="step-number">2</div>
                     <div>
-                        <h6>Initial Conversation</h6>
-                        <p>A short call or video meeting with the hiring manager to discuss your background, the role and mutual fit.</p>
+                        <h6>Stage 1- Assessment</h6>
+                        <p>We will also ask you to provide more details regarding your application so we can further assess your applications</p>
                     </div>
                 </div>
             </div>
@@ -548,7 +538,7 @@
                     <div class="step-number">3</div>
                     <div>
                         <h6>Technical Interview</h6>
-                        <p>A technical discussion or practical exercise relevant to the role — focused on real problems, not puzzles.</p>
+                        <p>If your expereinces match the role. You will be invited for a technical discussion with members of software development team</p>
                     </div>
                 </div>
             </div>
