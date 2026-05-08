@@ -303,18 +303,18 @@
         </div>
                      <div class="slider">
             <div class="slide active">
-                <img src="/images/amdar-gui.jpg" alt="Product-1">
-                <h2 class="slide-desc">Messages-Generation</h2>
+                <img src="images/amdar-msg-generation.jpeg" alt="Product-1">
+                <h2 class="slide-desc">Messages Generation</h2>
             </div>
 
             <div class="slide">
-                <img src="/images/amdar-gui2.png" alt="Product-2">
-                <h2 class="slide-desc">Interactive-Display</h2>
+                <img src="images/amdar-msg-stats.jpeg" alt="Product-2">
+                <h2 class="slide-desc">Message Statistics</h2>
             </div>
 
             <div class="slide">
-                <img src="/images/" alt="Product-3">
-                <h2 class="slide-desc">Messages-Statistics</h2>
+                <img src="images/amdar-flight-path-display.jpeg" alt="Product-3">
+                <h2 class="slide-desc">Flight Path Profiles</h2>
             </div>          
            
             <button class="slide-btn prev">&#10094;</button>
