@@ -116,29 +116,29 @@
 
                 <!-- ════ SLIDE 1 — REPLACE src with your uploaded image ════ -->
                 <div class="carousel-item active">
-                    <img src="/images/amdar-system.jpg"
+                    <img src="images/amdar-msg-generation.jpeg"
                          class="d-block w-100"
                          alt="AMDAR System"
                          onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:420px;border-radius:0;\'><i class=\'bi bi-image\'></i><span>Replace src with your image path</span><small>/images/amdar-system.jpg</small></div>'">
                     <div class="carousel-caption d-none d-md-block">
-                        <h5>AMDAR Ground Processing System</h5>
+                        <h5>Message Monitoring</h5>
                         <p>Automated collection and processing of aircraft meteorological observations</p>
                     </div>
                 </div>
 
                 <div class="carousel-item">
-                    <img src="/images/contentslide2.png" class="d-block w-100" alt="AMDAR BUFR Processing">
+                    <img src="images/amdar-msg-stats.jpeg" class="d-block w-100" alt="AMDAR BUFR Processing">
                     <div class="carousel-caption d-none d-md-block">
-                        <h5>BUFR / FM24 Encoding &amp; Distribution</h5>
-                        <p>Compliant bulletin generation and multi-channel GTS distribution</p>
+                        <h5>Message Statistics</h5>
+                        <p>Quality Management</p>
                     </div>
                 </div>
 
                 <div class="carousel-item">
-                    <img src="/images/contentslide1.png" class="d-block w-100" alt="AMDAR WebGIS Display">
+                    <img src="images/amdar-flight-path-display.jpeg" class="d-block w-100" alt="AMDAR WebGIS Display">
                     <div class="carousel-caption d-none d-md-block">
-                        <h5>WebGIS Real-Time Display</h5>
-                        <p>Aircraft observations visualized alongside NWP and in-situ data</p>
+                        <h5></h5>Flight Profiles</h5>
+                        <p>Aircraft observations visualized alongside in-situ data</p>
                     </div>
                 </div>
 
