@@ -83,7 +83,7 @@
             <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="/amdar-webgis.php">AMDAR</a></li>
               <li><a class="dropdown-item" href="/sand-dust-storm.php">SDS</a></li>
-               <li><a class="dropdown-item" href="/sand-dust-storm.php">IbF</a></li>
+               <li><a class="dropdown-item" href="/ews-ibf.php">IbF</a></li>
                          </ul>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
