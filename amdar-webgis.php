@@ -96,7 +96,7 @@
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
             <h1 class="mb-0">AMDAR System</h1>
-            <span class="wmo-badge"><i class="bi bi-patch-check-fill"></i> WMO BUFR Compliant</span>
+            <span class="wmo-badge"><i class="bi bi-patch-check-fill"></i> WMO BUFR / FM42 Compliant</span>
         </div>
         <p class="lead">A fully automated Aircraft Meteorological Data Relay system — collecting, processing and distributing high-resolution atmospheric profile data from commercial aircraft directly into NWP models and operational forecasting workflows.</p>
     </div>
