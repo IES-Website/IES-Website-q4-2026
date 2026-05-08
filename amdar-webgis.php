@@ -116,7 +116,7 @@
 
                 <!-- ════ SLIDE 1 — REPLACE src with your uploaded image ════ -->
                 <div class="carousel-item active">
-                    <img src="images/amdar-msg-generation.jpeg"
+                    <img src="/images/amdar-msg-generation.jpeg"
                          class="d-block w-100"
                          alt="AMDAR System"
                          onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:420px;border-radius:0;\'><i class=\'bi bi-image\'></i><span>Replace src with your image path</span><small>/images/amdar-system.jpg</small></div>'">
@@ -127,7 +127,7 @@
                 </div>
 
                 <div class="carousel-item">
-                    <img src="images/amdar-msg-stats.jpeg" class="d-block w-100" alt="AMDAR BUFR Processing">
+                    <img src="/images/amdar-msg-stats.jpeg" class="d-block w-100" alt="AMDAR Stats">
                     <div class="carousel-caption d-none d-md-block">
                         <h5>Message Statistics</h5>
                         <p>Quality Management</p>
@@ -135,7 +135,7 @@
                 </div>
 
                 <div class="carousel-item">
-                    <img src="images/amdar-flight-path-display.jpeg" class="d-block w-100" alt="AMDAR WebGIS Display">
+                    <img src="/images/amdar-flight-path-display.jpeg" class="d-block w-100" alt="AMDAR Profile">
                     <div class="carousel-caption d-none d-md-block">
                         <h5></h5>Flight Profiles</h5>
                         <p>Aircraft observations visualized alongside in-situ data</p>
