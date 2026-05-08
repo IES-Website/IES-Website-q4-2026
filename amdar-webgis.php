@@ -129,7 +129,7 @@
                 <div class="carousel-item">
                     <img src="/images/contentslide2.png" class="d-block w-100" alt="AMDAR BUFR Processing">
                     <div class="carousel-caption d-none d-md-block">
-                        <h5>WMO BUFR Encoding &amp; Distribution</h5>
+                        <h5>BUFR / FM24 Encoding &amp; Distribution</h5>
                         <p>Compliant bulletin generation and multi-channel GTS distribution</p>
                     </div>
                 </div>
