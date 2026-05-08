@@ -303,7 +303,7 @@
         </div>
                      <div class="slider">
             <div class="slide active">
-                <img src="images/amdar-msg-generation2.jpeg" alt="Product-1">
+                <img src="images/amdar-msg-generation2.jpg" alt="Product-1">
                 <h2 class="slide-desc">Messages Generation</h2>
             </div>
 
