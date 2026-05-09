@@ -179,7 +179,6 @@
                     <i class="bi bi-tag-fill" style="color:#005baa;"></i> AWOS &nbsp;|&nbsp; Aviation &nbsp;|&nbsp; India
                 </div>
             </div>
-<-- KENYA -->
     <!-- KENYA AVIATION -->
 <div class="project-card">
     <div class="project-card-header">
