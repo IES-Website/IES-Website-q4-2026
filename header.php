@@ -97,8 +97,21 @@
            <li class="nav-item">
               <a class="nav-link" href="/news.php">News</a>
             </li>
-      </ul>
       
+      </ul>  <!-- end of nav links ul — already there -->
+
+      <!-- LANGUAGE TOGGLE — ADD THIS -->
+      <div class="d-flex align-items-center ms-lg-3 mt-2 mt-lg-0">
+        <a href="/index.php" 
+           class="lang-btn lang-active" 
+           title="English">EN</a>
+        <span style="color: rgba(255,255,255,0.3); margin: 0 4px;">|</span>
+        <a href="/fr/index.php" 
+           class="lang-btn" 
+           title="Français">FR</a>
+      </div>
+
+    </div>  <!-- end navbar collapse — already there -->
     </div>
   </div>
 </nav>
