@@ -101,7 +101,7 @@
       </ul>  <!-- end of nav links ul — already there -->
 
       <!-- LANGUAGE TOGGLE — ADD THIS -->
-      <div class="d-flex align-items-center ms-lg-3 mt-2 mt-lg-0">
+      <!--div class="d-flex align-items-center ms-lg-3 mt-2 mt-lg-0">
         <a href="/index.php" 
            class="lang-btn lang-active" 
            title="English">EN</a>
