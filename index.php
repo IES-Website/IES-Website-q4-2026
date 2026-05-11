@@ -48,7 +48,7 @@
         <h6 class="justify-text">We deliver advanced software engineering capabilities, 
             end‑to‑end systems integration, and value‑added reseller services tailored to your project requirements.
         </h6>          
-      <a href="/about-ies.php" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
+      <a href="/professional-services.php" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
 </div>
 
@@ -60,7 +60,7 @@
         <h3>Sensors & Instruments</h3>
         <H6 class="justify-text">We collaborate with leading global manufacturers of meteorological, hydrological, 
             and environmental monitoring technologies to ensure high‑end performance and long‑term value.</H6>
-        <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
+        <a href="/instruments-and-sensors.php" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
 </div>
 
@@ -72,7 +72,7 @@
         <h3>WebGIS Software</h3>
         <h6 class="justify-text">IES designs, develops, and customizes application software solutions for Meteorology, 
             Hydrology, Remote Sensing, Environmental Monitoring, and Early Warning Systems.</h6>
-       <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
+       <a href="/met-webgis.php" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
 </div>
 
