@@ -48,7 +48,7 @@
         <h6 class="justify-text">We deliver advanced software engineering capabilities, 
             end‑to‑end systems integration, and value‑added reseller services tailored to your project requirements.
         </h6>          
-      <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
+      <a href="/about-ies.php" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
     </div>
 </div>
 
