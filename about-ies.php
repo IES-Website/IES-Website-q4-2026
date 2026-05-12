@@ -289,7 +289,7 @@
 
     <!-- LinkedIn Icon -->
     <a  
-      href="https://www.linkedin.com/in/harinder-ahluwalia-54091713/"
+      href="https://www.linkedin.com/in/yong-wang-b6113216a/"
       class="linkedin-icon d-inline-block mt-1"
       target="_blank"
       rel="noopener noreferrer"
