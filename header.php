@@ -28,7 +28,7 @@
 function googleTranslateElementInit() {
     new google.translate.TranslateElement({
         pageLanguage: 'en',
-        includedLanguages: 'en,fr,es,zh-CN,hi',
+        includedLanguages: 'en,fr,es,zh-CN,hi,ru,ar',
         layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
         autoDisplay: false
     }, 'google_translate_element');
