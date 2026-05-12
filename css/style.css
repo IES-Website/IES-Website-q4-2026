@@ -688,5 +688,28 @@ header nav ul {
     color: #ffffff;
     background: rgba(255,255,255,0.12);
 }
+    /* Google Translate — navbar styling */
+#google_translate_element .goog-te-gadget-simple {
+    background: rgba(255,255,255,0.10) !important;
+    border: 1px solid rgba(255,255,255,0.22) !important;
+    border-radius: 20px !important;
+    padding: 3px 12px !important;
+}
+
+#google_translate_element .goog-te-gadget-simple a,
+#google_translate_element .goog-te-gadget-simple span {
+    color: #fff !important;
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+}
+
+#google_translate_element .goog-te-gadget-simple .goog-te-menu-value span {
+    color: rgba(255,255,255,0.60) !important;
+}
+
+/* Hide the "Powered by Google" text */
+.goog-logo-link { display: none !important; }
+.goog-te-gadget { font-size: 0 !important; }
     }
 }
