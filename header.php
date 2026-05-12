@@ -24,9 +24,8 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
-    <script>window.gtranslateSettings = {"default_language":"en","detect_browser_language":true,"languages":["en","fr","es","hi","zh-CN","ar","ru"],"wrapper_selector":".gtranslate_wrapper","flag_style":"3d"}</script>
+    <script>window.gtranslateSettings = {"default_language":"en","detect_browser_language":true,"languages":["en","fr","es","hi","zh-CN","ar","ru"],"wrapper_selector":".gtranslate_wrapper","flag_style":"3d","alt_flags":{"en":"canada","fr":"quebec"}}</script>
 <script src="https://cdn.gtranslate.net/widgets/latest/flags.js" defer></script>
-    
 <!--script type="text/javascript">
 function googleTranslateElementInit() {
     new google.translate.TranslateElement({
