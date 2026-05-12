@@ -27,14 +27,14 @@
                 <h3>Useful Links</h3>
 
                 <ul class="footer-links" style="color: #dddd;">
-                    <li><a href="/info-electronics-systems-downloads.php"><i class=""></i> Downloads</a></li>
-                    <li><a href="/info-electronics-systems-sitemap.php"><i class=""></i> Site Map</a></li>
-                    <li><a href="https://webmail.easyhosting.com/#/login"><i class=""></i> Webmail</a></li>
-                    <li><a href="/admin/" target="_blank"><i class="t"></i> IES Login</a></li>
-                    <li><a href="#" class="termly-display-preferences"><i class=""></i> Preferences</a></li>
+                    <li><a href="/info-electronics-systems-downloads.php"><i class=""></i>Downloads</a></li>
+                    <li><a href="/info-electronics-systems-sitemap.php"><i class=""></i>Site Map</a></li>
+					<li><a href="http://www.info-electronics.com/French/index.html"><i class=""></i>Legacy site-IES FR</a></li>
+					<li><a href="https://www.info-electronics.co.in/contactus.html" target="_blank"><i class="t"></i>Legacy site-IES India</a></li>
+					 <li><a href="#" class="termly-display-preferences"><i class=""></i> Preferences</a></li>
                     <li><a href="/info-electronics-systems-cookies.php"><i class=""></i> Cookies</a></li>
-                    <li><a href="/info-electronics-systems-privacy-policy.php"><i class=""></i> Privacy Notice</a></li>
-					<li><a href="http://www.info-electronics.com/French/index.html"><i class=""></i>Legacy-FR</a></li>
+                    <li><a href="http://www.info-electronics.com/info-electronics-systems-privacy-policy.php"></i> Privacy Notice</a></li>
+					<li><a href="https://webmail.easyhosting.com/#/login"><i class=""></i> Webmail</a></li>
                 </ul>
                            </div>
 
