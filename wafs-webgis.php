@@ -119,7 +119,7 @@
                 </ul>
             </div>
             <div class="col-lg-6 order-lg-1">
-                <img src="#" alt="Flight Plan Module" class="img-fluid rounded shadow-sm">
+                <img src="images/wafs-fm.png" alt="Flight Plan Module" class="img-fluid rounded shadow-sm">
             </div>
         </div>
     </div>
