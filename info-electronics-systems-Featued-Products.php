@@ -360,7 +360,7 @@
                 <div class="product-card-img-placeholder"><i class="bi bi-cloud-rain-fill"></i></div>
                 <div class="product-card-body">
                     <span class="product-tag">Weather Station</span>
-                    <h4>Vantage Pro2 PLus-Sku-6262M</h4>
+                    <h4>Vantage Pro2 Plus-Sku-6262M</h4>
                     <p>High-accuracy tipping bucket rain gauge with 0.2 mm resolution. Designed for professional hydrometeorological networks, flood early warning systems and agricultural monitoring deployments in challenging field conditions.</p>
                 </div>
                 <div class="product-card-footer">
