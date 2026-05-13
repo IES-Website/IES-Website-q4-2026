@@ -423,12 +423,19 @@
                      SECOND IMAGE PLACEHOLDER
                      Replace with your uploaded image when ready
                 ════════════════════════════════════════════════════ -->
-                
-                <div class="img-placeholder">
+
+                <img src="images/SWM-Image.png"
+                     class="img-fluid rounded shadow-sm"
+                     alt="Sand and dust WebGIS"
+                 style="height:400px; width:100%; object-fit:cover;">
+                 
+
+                <!--div class="img-placeholder">
                     <i class="bi bi-image"></i>
                     <span>Upload a second image here</span>
-                    <small>Replace this div with: &lt;img src="images/SWM-Image.png" class="img-fluid rounded shadow-sm"&gt;</small>
-                </div>
+                    <small>Replace this div with: &lt;img src="images/SWM-Image.png" 
+                        class="img-fluid rounded shadow-sm"&gt;</small>
+            </div-->
 
             </div>
         </div>
