@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block admin and private areas
+Disallow: /admin/
+Disallow: /send-mail.php
+
+# Sitemap
+Sitemap: https://www.info-electronics.com/sitemap.xml
