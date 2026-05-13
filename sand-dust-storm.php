@@ -423,10 +423,11 @@
                      SECOND IMAGE PLACEHOLDER
                      Replace with your uploaded image when ready
                 ════════════════════════════════════════════════════ -->
+                
                 <div class="img-placeholder">
                     <i class="bi bi-image"></i>
                     <span>Upload a second image here</span>
-                    <small>Replace this div with: &lt;img src="/images/YOUR-IMAGE.jpg" class="img-fluid rounded shadow-sm"&gt;</small>
+                    <small>Replace this div with: &lt;img src="images/SWM-Image.png" class="img-fluid rounded shadow-sm"&gt;</small>
                 </div>
 
             </div>
