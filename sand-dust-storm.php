@@ -429,7 +429,7 @@
                      alt="Sand and dust WebGIS"
                  style="height:400px; width:100%; object-fit:cover;">
                  
-
+                                                 </div>
                 <!--div class="img-placeholder">
                     <i class="bi bi-image"></i>
                     <span>Upload a second image here</span>
