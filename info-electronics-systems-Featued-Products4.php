@@ -208,7 +208,7 @@
             </ol>
         </nav>
         <h1 class="mb-3">Featured Products</h1>
-        <p class="lead">A curated selection of our partners' most popular instruments and sensors — covering weather monitoring, atmospheric profiling, solar radiation, air quality and, agriculture & horticulture, and early warning. </p>
+        <p class="lead">Instruments and sensors, covering meteorology, hydrometeorology, atmospheric profiling, solar radiation, air quality, ag‑horti applications, and early warning systems. </p>
     </div>
 </section>
 
