@@ -162,7 +162,7 @@
         box-shadow: 0 12px 32px rgba(0,50,100,0.16); color: inherit;
     }
     .partner-overview-card img {
-        height: 40px; width: auto; object-fit: contain;
+        height: 72px; width: auto; object-fit: contain;
         display: block; margin-bottom: 16px;
     }
     .partner-overview-card h5 { font-size: 0.97rem; font-weight: 700; color: #052c65; margin-bottom: 6px; }
