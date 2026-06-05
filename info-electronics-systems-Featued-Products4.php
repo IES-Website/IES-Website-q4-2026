@@ -924,7 +924,7 @@
                         <div class="product-card-body">
                             <span class="product-tag">Boundary Layer Profiler</span>
                             <h4>Radar Wind Profiler</h4>
-                            <p>High-Performance boundary layer radar wind profiler for aviation, severe weather forecasting, and atmospheric research networks.p>
+                            <p>High-Performance boundary layer radar wind profiler for aviation, severe weather forecasting, and atmospheric research networks.<p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
