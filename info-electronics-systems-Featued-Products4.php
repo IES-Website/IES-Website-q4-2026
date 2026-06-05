@@ -100,7 +100,7 @@
         margin-bottom: 10px; line-height: 1.3;
     }
     .product-card-body p {
-        font-size: 0.88rem; color: #556; line-height: 1.65; margin: 0;
+        font-size: 0.88rem; color: #556; line-height: 1.65; margin: 0; text-align: justify;  
     }
 
     .product-card-footer {
@@ -127,6 +127,7 @@
     .feature-list li {
         padding: 9px 0 9px 30px; position: relative;
         font-size: 0.93rem; border-bottom: 1px solid #edf3f8; color: #333;
+		 text-align: left;
     }
     .feature-list li:last-child { border-bottom: none; }
     .feature-list li::before {
@@ -165,7 +166,7 @@
         display: block; margin-bottom: 16px;
     }
     .partner-overview-card h5 { font-size: 0.97rem; font-weight: 700; color: #052c65; margin-bottom: 6px; }
-    .partner-overview-card p { font-size: 0.85rem; color: #556; line-height: 1.6; margin: 0; }
+    .partner-overview-card p { font-size: 0.85rem; color: #556; line-height: 1.6; margin: 0; text-align: justify; }
 
     /* ── APP CHIPS ── */
     .app-chip {
