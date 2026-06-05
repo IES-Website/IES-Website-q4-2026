@@ -59,7 +59,7 @@
     /* ── PARTNER LOGO STRIP ── */
     .partner-logo-wrap {
         background: #fff; border: 2px solid #dce8f0; border-radius: 10px;
-        padding: 16px 24px; display: inline-flex; align-items: center;
+        padding: 24px 32px; display: inline-flex; align-items: center;
         justify-content: center; margin-bottom: 20px;
         box-shadow: 0 2px 10px rgba(0,50,100,0.07);
     }
