@@ -64,7 +64,7 @@
         box-shadow: 0 2px 10px rgba(0,50,100,0.07);
     }
     .partner-logo-wrap img {
-        height: 48px; width: auto; object-fit: contain; display: block;
+        height: 64px; width: auto; object-fit: contain; display: block;
     }
 
     /* ── PRODUCT CARDS ── */
