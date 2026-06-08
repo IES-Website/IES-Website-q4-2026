@@ -551,9 +551,9 @@
                     <div class="product-card">
                         <div class="product-card-img-placeholder"><i class="bi bi-wind"></i></div>
                         <div class="product-card-body">
-                            <span class="product-tag">Airflow</span>
+                            <span class="product-tag">Modular AWOS</span>
                             <h4>OSI Ultrasonic Wind Sensor</h4>
-                            <p>No-moving-parts ultrasonic anemometer for wind speed and direction measurement. Ideal for aviation, AWOS deployments and harsh environments where mechanical sensors would require frequent maintenance.</p>
+                            <p>Modular, airport‑grade AWOS delivering reliable visibility, cloud, wind, and pressure intelligence for safer operations.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
