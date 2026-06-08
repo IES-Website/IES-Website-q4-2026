@@ -65,7 +65,7 @@ function googleTranslateElementInit() {
           <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="/about-ies.php">About IES</a></li>
             <li><a class="dropdown-item" href="/projects.php">Projects</a></li>
-              <li><a class="dropdown-item" href="info-electronics-systems-careers.php">Careers</a></li>
+              <li><a class="dropdown-item" href="/info-electronics-systems-careers.php">Careers</a></li>
              <li><a class="dropdown-item" href="/info-electronics-systems-contact-us.php">Contact US</a></li>
                           <li><hr class="dropdown-divider"></li>
             <li><a class="dropdown-item" href="/info-electronics-systems-downloads.php">Brochures</a></li>
@@ -76,8 +76,8 @@ function googleTranslateElementInit() {
             Services
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="/professional-services.php"">Pro Services</a></li>
-              <li><a class="dropdown-item" href="/commercial-services.php"">Commercial Services</a></li>
+            <li><a class="dropdown-item" href="/professional-services.php">Pro Services</a></li>
+              <li><a class="dropdown-item" href="/commercial-services.php">Commercial Services</a></li>
           </ul>
         </li>         
            <li class="nav-item dropdown">
