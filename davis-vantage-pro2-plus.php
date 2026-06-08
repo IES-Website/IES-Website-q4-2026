@@ -1,4 +1,4 @@
-<?php require(dirname(__DIR__) . '/header.php'); ?>
+<?php include 'header.php'; ?>
 
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
@@ -138,6 +138,6 @@
     </div>
 </section>
 
-<?php require(dirname(__DIR__) . '/footer.php'); ?>
+<?php include 'footer.php'; ?>
 
 
