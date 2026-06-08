@@ -318,8 +318,8 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/products/davis/davis-vantage-pro2.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
