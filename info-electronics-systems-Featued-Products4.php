@@ -664,7 +664,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
-                            <a href="/eko-ms40-pyranometer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
+                            <a href="/eko-ms80-pyranometer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -673,7 +673,7 @@
                         <div class="product-card-img-placeholder"><i class="bi bi-brightness-high-fill" style="color:#d97706;"></i></div>
                         <div class="product-card-body">
                             <span class="product-tag">Pyrheliometer</span>
-                            <h4>MS-57 Pyrheliometer</h4>
+                            <h4>Pyrheliometer</h4>
                             <p>World Meteorological Organization (WMO) secondary standard pyrheliometer for direct normal irradiance (DNI) measurement. Essential for Concentrated Solar Power (CSP) site assessment and climate observation networks.</p>
                         </div>
                         <div class="product-card-footer">
