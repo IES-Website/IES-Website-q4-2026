@@ -336,7 +336,7 @@
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
                     <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
@@ -351,8 +351,8 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/davis-leaf-soil-station.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
@@ -367,8 +367,8 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/davis-airlink-aq.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View product
                     </a>
                 </div>
             </div>
@@ -382,8 +382,8 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/davis-vantage-pro2.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
@@ -462,8 +462,8 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Lufft</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/lufft-soni-snow-sensor.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
@@ -478,8 +478,8 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Lufft</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/lufft-chm-ceilometer.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
@@ -539,11 +539,11 @@
                         <div class="product-card-body">
                             <span class="product-tag">Visibility</span>
                             <h4>OWI-430 Present Weather &amp; Visibility Sensor</h4>
-                            <p>Optical present weather sensor measuring visibility, precipitation type and intensity. FAA-qualified for ASOS/AWOS use. Detects rain, drizzle, snow, freezing rain and mixed precipitation.</p>
+                            <p>Optical present weather sensor measuring visibility, precipitation type and intensity.Reports NWS/WMO weather type codes. Detects rain, drizzle, snow, freezing rain and mixed precipitation.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/osi-owi430.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -566,12 +566,12 @@
                         <div class="product-card-img-placeholder"><i class="bi bi-airplane-engines"></i></div>
                         <div class="product-card-body">
                             <span class="product-tag">Aviation / AWOS</span>
-                            <h4>OSI AWOS Sensor Suite</h4>
+                            <h4>OSI FAA AWOS </h4>
                             <p>Complete Automated Weather Observation System sensor package for airport and heliport meteorology. Measures all ICAO-required parameters for METAR generation and aeronautical weather services.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/osi-awos-av.php " class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 		<!--PRODUCT 4-->            
@@ -599,7 +599,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/osi-loa005.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -612,6 +612,7 @@
                     <p>IES has deployed OSI-based AWOS sensor suites across 10 heliport sites in India — providing precise, ICAO-compliant weather observations for safe aviation operations in diverse terrain and climate conditions.</p>
                     <ul class="feature-list mt-3">
                         <li>FAA and ICAO compliant sensor designs</li>
+						<li>Reports NWS/WMO weather codes</li>
                         <li>Proven in tropical, desert and mountain climates</li>
                         <li>Compatible with IES WebGIS data display</li>
                         <li>Minimal maintenance no-moving-parts designs</li>
@@ -663,7 +664,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/eko-ms40-pyranometer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -691,7 +692,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/eko-str21g-solar-tracker.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -705,7 +706,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/eko-ms60-pyranometer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 <!--PRODUCT 5-->            
@@ -718,8 +719,8 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">EKO Instruments</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/eko-ms40-pyranometer.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
@@ -815,7 +816,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/picarro-g2401-analyzer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -829,7 +830,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/picarro-l2140i-isotope-analyzer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -843,7 +844,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/picarro-g2509-analyzer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -857,7 +858,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/picarro-g2201i-analyzer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -901,7 +902,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/radiometrics-mp3000a.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -915,7 +916,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/radiometrics-vad-bl-profiler.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -929,7 +930,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/radiometrics-xbs-bl-profiler.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -943,7 +944,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/radiometrics-awp4500-sodar.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -1023,11 +1024,11 @@
                             <span class="product-tag">Hydrological Sensor</span>
                             <h4>Atmospheric Precipitation Sensor</h4>
                             <p>Heated high precision weighing precipitation gauge for accurate measurement of rain, snow, and mixed precipitation in all environmental conditions.
-<p>
+						<p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -1041,7 +1042,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/siap-micros-t043-extreme-rain-sensor.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -1105,7 +1106,7 @@
     <div class="container text-center">
         <h2 class="mb-3">Looking for a Specific Product?</h2>
         <p class="mb-4" style="max-width:560px; margin:0 auto 32px;">
-            Contact us to request datasheets, pricing or technical specifications for any product listed here, or to discuss a custom monitoring solution for your project.
+            Contact us to request pricing or technical specifications for any product listed here, or to discuss a custom monitoring solution for your project.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
             <a href="/info-electronics-systems-contact-us.php" class="btn-cta-white">
