@@ -659,7 +659,7 @@
                         <div class="product-card-img-placeholder"><i class="bi bi-sun-fill" style="color:#d97706;"></i></div>
                         <div class="product-card-body">
                             <span class="product-tag">Pyranometer</span>
-                            <h4>MS-80 Pyranometer</h4>
+                            <h4>Premium Pyranometer</h4>
                             <p>Secondary standard pyranometer for global solar radiation measurement. ISO 9060:2018 Class A compliant. Used in climate research, solar energy assessment and professional weather stations requiring the highest accuracy.</p>
                         </div>
                         <div class="product-card-footer">
