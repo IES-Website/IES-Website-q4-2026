@@ -552,7 +552,7 @@
                         <div class="product-card-img-placeholder"><i class="bi bi-wind"></i></div>
                         <div class="product-card-body">
                             <span class="product-tag">Modular AWOS</span>
-                            <h4>OSI Ultrasonic Wind Sensor</h4>
+                            <h4>Aviation Grade Sensors</h4>
                             <p>Modular, airport‑grade AWOS delivering reliable visibility, cloud, wind, and pressure intelligence for safer operations.</p>
                         </div>
                         <div class="product-card-footer">
