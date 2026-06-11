@@ -335,7 +335,7 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
+                    <a href=" /davis-enviromonitor-gateway.php" class="btn-enquire">
                         <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
@@ -410,7 +410,7 @@
                 <img src="/images/partners/lufft.jpg" alt="Lufft">
             </div>
             <div>
-                <span class="sec-label">Precision Climate Instruments</span>
+                <span class="sec-label">Precision Environment Monitoring Instruments</span>
                 <h2 class="mb-1">Lufft</h2>
                 <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
                     Manufacturer of precision meteorological sensors renowned for reliability in harsh conditions from compact weather stations to road weather, visibility and ceilometer systems.
@@ -425,7 +425,7 @@
                 <div class="product-card-img-placeholder"><i class="bi bi-asterisk"></i></div>
                 <div class="product-card-body">
                     <span class="product-tag">Compact Weather Station</span>
-                    <h4>WS Series — Compact Weather Sensor</h4>
+                    <h4>WS Series 600 — Compact Weather Sensor</h4>
                     <p>All-in-one compact weather sensors measuring multi-parameters in a single compact housing. <p>
                 </div>
                 <div class="product-card-footer">
@@ -446,7 +446,7 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Lufft</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
+                    <a href=" /lufft-nirs31-umb.php" class="btn-enquire">
                         <i class="bi bi-envelope"></i> Enquire
                     </a>
                 </div>
@@ -487,14 +487,14 @@
 <div class="product-card">
                 <div class="product-card-img-placeholder"><i class="bi bi-flower1"></i></div>
                 <div class="product-card-body">
-                    <span class="product-tag">Visibility Station</span>
+                    <span class="product-tag">Visibility Sensor</span>
                     <h4>Visibility Sensor</h4>
  <p>Compact, reliable visibility sensor designed for short range applications up to 2 km. It delivers accurate visibility measurements. < p>
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/lufft-vs2k.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
@@ -678,7 +678,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/eko-ms57-pyrheliometer.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
                         </div>
                     </div>
 
