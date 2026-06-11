@@ -430,8 +430,8 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Lufft</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/lufft-ws600.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
@@ -557,7 +557,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="/osi-m-awos-432.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
