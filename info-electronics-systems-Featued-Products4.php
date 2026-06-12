@@ -584,8 +584,8 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
-                    <a href="/info-electronics-systems-contact-us.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                    <a href="/osi-hazmet100.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
@@ -1009,11 +1009,11 @@
                         <div class="product-card-body">
                             <span class="product-tag">Data Logger</span>
                             <h4>DATALOG Multi-Channel Datalogger</h4>
-                            <p>Ruggedized multi-channel datalogger for hydrometeorological stations. Programmable sampling intervals, onboard storage, multiple communication interfaces (serial, GSM, PSTN, radio, satellite) and low-power design for solar-powered remote sites.</p>
+                            <p>Ruggedized data acquisition and transmission system for long-term use in harsh environmental conditions.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href=" /siap-micros-e021-megasum.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -1022,13 +1022,13 @@
                         <div class="product-card-img-placeholder"><i class="bi bi-droplet-half"></i></div>
                         <div class="product-card-body">
                             <span class="product-tag">Hydrological Sensor</span>
-                            <h4>Atmospheric Precipitation Sensor</h4>
-                            <p>Heated high precision weighing precipitation gauge for accurate measurement of rain, snow, and mixed precipitation in all environmental conditions.
+                            <h4>Precipitation Sensor</h4>
+                            <p>Heated high-precision weighing precipitation gauge for accurate measurement of rain, snow, and mixed precipitation in all environmental conditions.
 						<p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
+                            <a href="/siap-micros-t043-extreme-rain-sensor.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -1042,7 +1042,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/siap-micros-t043-extreme-rain-sensor.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
+                            <a href="/siap-t041-tpw-weighing-gauge.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
@@ -1057,7 +1057,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href=" /siap-011d-tbar-ultrasonic.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
 
