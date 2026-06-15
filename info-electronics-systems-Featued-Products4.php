@@ -309,7 +309,7 @@
         <div class="card-grid">
 
             <!-- PRODUCT 1 -->
-            <div class="product-card">
+            <!--div class="product-card"changed-2026-6-15>
                 <div class="product-card-img-placeholder"><i class="bi bi-cloud-sun-fill"></i></div>
                 <div class="product-card-body">
                     <span class="product-tag">Weather Station</span>
@@ -322,7 +322,30 @@
                         <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
-            </div>
+		</div-->
+			
+<div class="product-card">
+    <div class="product-card-img">
+        <img src="images/davis/davis-6252m.png" alt="Davis Vantage Pro2 Plus" />
+    </div>
+
+    <div class="product-card-body">
+        <span class="product-tag">Weather Station</span>
+        <h4>Vantage Pro2 Plus™</h4>
+        <p>
+            Advanced, wireless weather stations measuring temperature, humidity, barometric pressure,
+            wind speed and direction, rainfall, UV and solar radiation. Ideal for research,
+            agriculture and early warning networks.
+        </p>
+    </div>
+
+    <div class="product-card-footer">
+        <span class="partner-name">Davis Instruments</span>
+        <a href="/davis-vantage-pro2.php" class="btn-enquire">
+            <i class="bi bi-envelope"></i> View Product
+        </a>
+    </div>
+</div>	
 
             <!-- PRODUCT 2 -->
             <div class="product-card">
