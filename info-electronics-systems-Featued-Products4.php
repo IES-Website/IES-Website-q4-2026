@@ -326,7 +326,7 @@
 			
 <div class="product-card">
     <div class="product-card-img">
-        <img src="images/davis/davis-6252m.png" alt="Davis Vantage Pro2 Plus" />
+        <img src="images/davis/davis-6262m.png" alt="Davis Vantage Pro2 Plus" />
     </div>
 
     <div class="product-card-body">
@@ -349,7 +349,9 @@
 
             <!-- PRODUCT 2 -->
             <div class="product-card">
-                <div class="product-card-img-placeholder"><i class="bi bi-wifi"></i></div>
+				 <div class="product-card-img">
+        				<img src="images/davis/davis-6803.png" alt="Enviromonitor" />
+              
                 <div class="product-card-body">
                     <span class="product-tag">IoT Gateway</span>
                     <h4>EnviroMonitor™ Gateway</h4>
@@ -366,7 +368,9 @@
 
             <!-- PRODUCT 3 -->
             <div class="product-card">
-                <div class="product-card-img-placeholder"><i class="bi bi-flower1"></i></div>
+                <!--div class="product-card-img-placeholder"><i class="bi bi-flower1"></i></div-->
+				<div class="product-card-img">
+        				<img src="images/davis/davis-6345.png" alt="Soil Station" />
                 <div class="product-card-body">
                     <span class="product-tag">Agricultural Station</span>
                     <h4>Leaf &amp; Soil Station</h4>
@@ -382,7 +386,10 @@
 
             <!-- PRODUCT 4 -->
             <div class="product-card">
-                <div class="product-card-img-placeholder"><i class="bi bi-cloud-rain-fill"></i></div>
+                <!--div class="product-card-img-placeholder"><i class="bi bi-cloud-rain-fill"></i></div-->
+				<div class="product-card-img">
+        				<img src="images/davis/davis-7210.png" alt="Soil Station" />
+				
                 <div class="product-card-body">
                     <span class="product-tag">Sensor</span>
                     <h4>AirLink-Indoor/Outdoor Air Quality</h4>
@@ -397,7 +404,10 @@
             </div>
 <!--PRODUCT 5-->            
 <div class="product-card">
-                <div class="product-card-img-placeholder"><i class="bi bi-flower1"></i></div>
+                <!--div class="product-card-img-placeholder"><i class="bi bi-flower1"></i></div-->
+				<div class="product-card-img">
+        				<img src="images/davis/davis-6252m.png" alt="Ag Station" />
+				
                 <div class="product-card-body">
                     <span class="product-tag">Agricultural Station</span>
                     <h4>Vantage Pro2</h4>
