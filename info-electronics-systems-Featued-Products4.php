@@ -595,7 +595,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="osi-owi430.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
@@ -611,7 +611,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="#" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
+                            <a href="osi-hazmet100.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
@@ -627,7 +627,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="#" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="osi-awos-av.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
                         </div>
                     </div>
  					<!-- PRODUCT 4 -->
@@ -642,7 +642,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="#" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
+                            <a href="osi-m-awos-432.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
@@ -658,7 +658,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="#" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
+                            <a href="osi-loa005.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
