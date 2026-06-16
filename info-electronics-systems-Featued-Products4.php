@@ -585,11 +585,13 @@
  
                     <!-- PRODUCT 1 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-eye"></i></div>
+                        <div class="product-card-img">
+         				<img src="images/Osi/OSI-430-DSP-WIVIS.png " alt="Visiibility" />
+						</div>
                         <div class="product-card-body">
                             <span class="product-tag">Visibility</span>
                             <h4>OWI-430 — Present Weather &amp; Visibility Sensor</h4>
-                            <p>Optical present weather sensor measuring visibility, precipitation type and intensity. FAA-qualified for ASOS/AWOS use. Detects rain, drizzle, snow, freezing rain and mixed precipitation.</p>
+                            <p>Optical present weather sensor measuring visibility, precipitation type and intensity. Detects rain, drizzle, snow, freezing rain and mixed precipitation.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
@@ -599,43 +601,64 @@
  
                     <!-- PRODUCT 2 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-wind"></i></div>
+                         <div class="product-card-img">
+         				<img src="images/Osi/OSI-HazMET100.png" alt="Portable Weather Station" />
+						</div>
                         <div class="product-card-body">
-                            <span class="product-tag">Airflow</span>
-                            <h4>OSI Ultrasonic Wind Sensor</h4>
-                            <p>No-moving-parts ultrasonic anemometer for wind speed and direction measurement. Ideal for aviation, AWOS deployments and harsh environments where mechanical sensors would require frequent maintenance.</p>
+                            <span class="product-tag">Portable SAM</span>
+                            <h4>Portable SAM (Station for Atmospheric Measurement)</h4>
+                            <p> Rapid‑deploy atmospheric monitoring system engineered for emergency response</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="#" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 3 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-airplane-engines"></i></div>
+                        <div class="product-card-img">
+         				<img src="images/Osi/OSI-AWOS AV.png" alt="FAA AWOS" />
+						</div>
                         <div class="product-card-body">
-                            <span class="product-tag">Aviation / AWOS</span>
-                            <h4>OSI AWOS Sensor Suite</h4>
-                            <p>Complete Automated Weather Observation System sensor package for airport and heliport meteorology. Measures all ICAO-required parameters for METAR generation and aeronautical weather services.</p>
+                            <span class="product-tag">FAA AWOS</span>
+                            <h4>OSI AWOS</h4>
+                            <p>Complete Automated Weather Observation System sensor package for airport and heliport meteorology. Measures all ICAO-required parameters.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="#" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 					<!-- PRODUCT 4 -->
+                    <div class="product-card">
+                        <div class="product-card-img">
+         				<img src="images/Osi/OSI-MAWOS.png" alt="Modular AWOS" />
+						</div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Modular AWOS</span>
+                            <h4>Modular AWOS</h4>
+                            <p>Modular AWOS engineered to support airports and heliports with dependable, real‑time aviation weather intelligence.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">OSI</span>
+                            <a href="#" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
-                    <!-- PRODUCT 4 -->
+                    <!-- PRODUCT 5 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-activity"></i></div>
+                         <div class="product-card-img">
+         				<img src="images/Osi/OSI-LOA-005.png" alt="Turbulance" />
+						</div>
                         <div class="product-card-body">
                             <span class="product-tag">Turbulence</span>
                             <h4>OSI Turbulence Detection System</h4>
-                            <p>Optical turbulence sensor for detecting low-level wind shear and atmospheric turbulence near runways. Provides early warning alerts for aviation safety in critical approach and departure corridors.</p>
+                            <p>Optical turbulence sensor for detecting low-level wind shear and atmospheric turbulence near runways.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="#" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
