@@ -223,13 +223,13 @@
 <!-- ═══ STICKY FILTER NAV ════════════════════════════════════════════ -->
 <nav class="filter-nav">
     <div class="filter-nav-inner">
-        <a class="filter-tab active" href="#davis">   <i class="bi bi-cloud-sun"></i>      Davis Instruments</a>
+        <a class="filter-tab active" href="#davis">   <i class="bi bi-cloud-sun"></i>Davis Instruments</a>
         <a class="filter-tab"        href="#lufft">   <i class="bi bi-thermometer-half"></i> Lufft</a>
-        <a class="filter-tab"        href="#osi">     <i class="bi bi-eye"></i>             OSI</a>
-        <a class="filter-tab"        href="#eko">     <i class="bi bi-sun"></i>             EKO Instruments</a>
-        <a class="filter-tab"        href="#picarro"> <i class="bi bi-wind"></i>            Picarro</a>
-        <a class="filter-tab"        href="#rdx">     <i class="bi bi-broadcast-pin"></i>  Radiometrics</a>
-        <a class="filter-tab"        href="#siap">    <i class="bi bi-hdd-network"></i>    SIAP+MICROS</a>
+        <a class="filter-tab"        href="#osi">     <i class="bi bi-eye"></i>OSI</a>
+        <a class="filter-tab"        href="#eko">     <i class="bi bi-sun"></i>EKO Instruments</a>
+        <a class="filter-tab"        href="#picarro"> <i class="bi bi-wind"></i>Picarro</a>
+        <a class="filter-tab"        href="#rdx">     <i class="bi bi-broadcast-pin"></i>Radiometrics</a>
+        <a class="filter-tab"        href="#siap">    <i class="bi bi-hdd-network"></i>SIAP+MICROS</a>
     </div>
 </nav>
 
@@ -332,7 +332,7 @@
 			
 <div class="product-card">
     <div class="product-card-img">
-        <img src="images/davis/davis-6262m.png" alt="Davis Vantage Pro2 Plus" />
+        <img src="images/Davis-Instruments/Davis-6262M.png" alt="Davis Vantage Pro2 Plus" />
     </div>
 
     <div class="product-card-body">
@@ -356,7 +356,7 @@
             <!-- PRODUCT 2 -->
             <div class="product-card">
 				 <div class="product-card-img">
-         				<img src="images/davis/davis-6803.png" alt="Enviromonitor" />
+         				<img src=" images/Davis-Instruments/Davis-6803.png" alt="Enviromonitor" />
               </div>
                 <div class="product-card-body">
                     <span class="product-tag">IoT Gateway</span>
@@ -376,7 +376,7 @@
             <div class="product-card">
                 <!--div class="product-card-img-placeholder"><i class="bi bi-flower1"></i></div-->
 				<div class="product-card-img">
-         				<img src="images/davis/davis-6345.png" alt="Soil Station" />
+         				<img src=" images/Davis-Instruments/Davis-6345.png" alt="Soil Station" />
 					</div>
                 <div class="product-card-body">
                     <span class="product-tag">Agricultural Station</span>
@@ -395,7 +395,7 @@
             <div class="product-card">
                 <!--div class="product-card-img-placeholder"><i class="bi bi-cloud-rain-fill"></i></div-->
 				<div class="product-card-img">
-         				<img src="images/davis/davis-7210.png" alt="Soil Station" />
+         				<img src="images/Davis-Instruments/Davis-7210.png" alt="Air Quality" />
 				</div>
                 <div class="product-card-body">
                     <span class="product-tag">Sensor</span>
@@ -409,11 +409,12 @@
                     </a>
                 </div>
             </div>
+
 <!--PRODUCT 5-->            
 <div class="product-card">
                 <!--div class="product-card-img-placeholder"><i class="bi bi-flower1"></i></div-->
 				<div class="product-card-img">
-         				<img src="images/davis/davis-6252m.png" alt="Ag Station" />
+         				<img src=" images/Davis-Instruments/Davis-6252M.png" alt="Ag Station" />
 				</div>
                 <div class="product-card-body">
                     <span class="product-tag">Agricultural Station</span>
