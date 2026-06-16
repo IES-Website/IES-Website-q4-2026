@@ -463,7 +463,9 @@
 
             <!-- PRODUCT 1 -->
             <div class="product-card">
-                <div class="product-card-img-placeholder"><i class="bi bi-asterisk"></i></div>
+                <div class="product-card-img">
+         				<img src=" images/Lufft/Lufft-WS600.png" alt="Compact Weather Station" />
+				</div>
                 <div class="product-card-body">
                     <span class="product-tag">Compact Weather Station</span>
                     <h4>WS Series 600 — Compact Weather Sensor</h4>
@@ -479,7 +481,9 @@
 
             <!-- PRODUCT 2 -->
             <div class="product-card">
-                <div class="product-card-img-placeholder"><i class="bi bi-eye-fill"></i></div>
+                <div class="product-card-img">
+         				<img src=" images/Lufft/Lufft-NIRS31.png" alt="Road Sensor" />
+				</div>
                 <div class="product-card-body">
                     <span class="product-tag">Road Sensor</span>
                     <h4>Road Condition Sensor</h4>
@@ -488,17 +492,19 @@
                 <div class="product-card-footer">
                     <span class="partner-name">Lufft</span>
                     <a href=" /lufft-nirs31-umb.php" class="btn-enquire">
-                        <i class="bi bi-envelope"></i> Enquire
+                        <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
             </div>
 
             <!-- PRODUCT 3 -->
             <div class="product-card">
-                <div class="product-card-img-placeholder"><i class="bi bi-snow2"></i></div>
+                <div class="product-card-img">
+         				<img src=" images/Lufft/Lufft-SHM 30_31.png" alt="Snow Depth" />
+				</div>
                 <div class="product-card-body">
                     <span class="product-tag">Snow Depth Sensor</span>
-                    <h4>SONI Ultrasonic Snow Depth Sensor</h4>
+                    <h4>Ultrasonic Snow Depth Sensor</h4>
                     <p>Non-contact ultrasonic sensor for precise snow depth measurement. Automatic temperature compensation ensures accuracy across wide temperature ranges. Used in avalanche warning s[...]
                 </div>
                 <div class="product-card-footer">
@@ -511,7 +517,9 @@
 
             <!-- PRODUCT 4 -->
             <div class="product-card">
-                <div class="product-card-img-placeholder"><i class="bi bi-cloud-fill"></i></div>
+                <div class="product-card-img">
+         				<img src=" images/Lufft/Lufft-CHM 8K _ 15.png" alt="Ceilometer" />
+				</div>
                 <div class="product-card-body">
                     <span class="product-tag">Ceilometer</span>
                     <h4>CHM 15k — Nimbus Ceilometer</h4>
@@ -524,7 +532,23 @@
                     </a>
                 </div>
             </div>
-
+ <!-- PRODUCT 5 -->
+            <div class="product-card">
+                <div class="product-card-img">
+         				<img src=" images/Lufft/Lufft-VS2k.png" alt="Visiibility" />
+				</div>
+                <div class="product-card-body">
+                    <span class="product-tag">Visibility Sensor</span>
+                    <h4>Ultrasonic Snow Depth Sensor</h4>
+                    <p>Compact, reliable visibility sensor designed for short‑range applications up to 2km. It delivers accurate visibility measurements </p>
+                </div>
+                <div class="product-card-footer">
+                    <span class="partner-name">Lufft</span>
+                    <a href="/lufft-soni-snow-sensor.php" class="btn-enquire">
+                        <i class="bi bi-envelope"></i> View Product
+                    </a>
+                </div>
+            </div>
         </div>
 
         <div class="mt-4 text-end">
