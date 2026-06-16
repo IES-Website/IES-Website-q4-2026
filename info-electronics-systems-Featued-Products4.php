@@ -536,3 +536,603 @@
     </div>
 </section>
 
+<!-- ═══════════════════════════════════════════════════════════════════
+     OSI — OPTICAL SCIENTIFIC INC.
+════════════════════════════════════════════════════════════════════ -->
+<section class="product-section" id="osi">
+    <div class="container">
+        <div class="accent-bar"></div>
+        <div class="d-flex align-items-center gap-4 flex-wrap mb-4">
+            <div class="partner-logo-wrap">
+                <img src="/images/partners/osi.jpg" alt="Optical Scientific Inc.">
+            </div>
+            <div>
+                <span class="sec-label">Optical Meteorological Instruments</span>
+                <h2 class="mb-1">Optical Scientific Inc. (OSI)</h2>
+                <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
+                    Developer of advanced optical instruments for aviation, AWOS, visibility, precipitation, airflow and turbulence measurement — trusted by meteorological organizations and airports worldwide.
+                </p>
+            </div>
+        </div>
+ 
+        <div class="row g-4 align-items-start">
+            <div class="col-lg-7">
+                <div class="card-grid" style="grid-template-columns: 1fr 1fr;">
+ 
+                    <!-- PRODUCT 1 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-eye"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Visibility</span>
+                            <h4>OWI-430 — Present Weather &amp; Visibility Sensor</h4>
+                            <p>Optical present weather sensor measuring visibility, precipitation type and intensity. FAA-qualified for ASOS/AWOS use. Detects rain, drizzle, snow, freezing rain and mixed precipitation.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">OSI</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 2 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-wind"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Airflow</span>
+                            <h4>OSI Ultrasonic Wind Sensor</h4>
+                            <p>No-moving-parts ultrasonic anemometer for wind speed and direction measurement. Ideal for aviation, AWOS deployments and harsh environments where mechanical sensors would require frequent maintenance.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">OSI</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 3 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-airplane-engines"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Aviation / AWOS</span>
+                            <h4>OSI AWOS Sensor Suite</h4>
+                            <p>Complete Automated Weather Observation System sensor package for airport and heliport meteorology. Measures all ICAO-required parameters for METAR generation and aeronautical weather services.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">OSI</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 4 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-activity"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Turbulence</span>
+                            <h4>OSI Turbulence Detection System</h4>
+                            <p>Optical turbulence sensor for detecting low-level wind shear and atmospheric turbulence near runways. Provides early warning alerts for aviation safety in critical approach and departure corridors.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">OSI</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="card" style="border-left: 5px solid #005baa;">
+                    <div class="card-icon"><i class="bi bi-airplane" style="font-size:40px; color:#005baa;"></i></div>
+                    <h3>AWOS &amp; Aviation Meteorology</h3>
+                    <p>IES has deployed OSI-based AWOS sensor suites across 10 heliport sites in India — providing precise, ICAO-compliant weather observations for safe aviation operations in diverse terrain and climate conditions.</p>
+                    <ul class="feature-list mt-3">
+                        <li>FAA and ICAO compliant sensor designs</li>
+                        <li>Proven in tropical, desert and mountain climates</li>
+                        <li>Compatible with IES WebGIS data display</li>
+                        <li>Minimal maintenance no-moving-parts designs</li>
+                    </ul>
+                </div>
+                <div class="mt-3 text-end">
+                    <a href="https://www.opticalscientific.com" target="_blank" rel="noopener"
+                       class="btn-enquire" style="font-size:0.88rem;">
+                        <i class="bi bi-box-arrow-up-right"></i> Visit OSI Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ 
+ 
+<!-- ═══════════════════════════════════════════════════════════════════
+     EKO INSTRUMENTS
+════════════════════════════════════════════════════════════════════ -->
+<section class="product-section" id="eko">
+    <div class="container">
+        <div class="accent-bar"></div>
+        <div class="d-flex align-items-center gap-4 flex-wrap mb-4">
+            <div class="partner-logo-wrap">
+                <img src="/images/partners/eko.jpg" alt="EKO Instruments">
+            </div>
+            <div>
+                <span class="sec-label">Solar Radiation Measurement</span>
+                <h2 class="mb-1">EKO Instruments</h2>
+                <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
+                    High-accuracy solar radiation measurement equipment for meteorology, agricultural research and renewable energy resource assessment — compliant with WMO and ISO 9060 standards.
+                </p>
+            </div>
+        </div>
+ 
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+                <div class="card-grid">
+ 
+                    <!-- PRODUCT 1 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-sun-fill" style="color:#d97706;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Pyranometer</span>
+                            <h4>MS-80 Pyranometer</h4>
+                            <p>Secondary standard pyranometer for global solar radiation measurement. ISO 9060:2018 Class A compliant. Used in climate research, solar energy assessment and professional weather stations requiring the highest accuracy.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">EKO Instruments</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 2 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-brightness-high-fill" style="color:#d97706;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Pyrheliometer</span>
+                            <h4>MS-57 Pyrheliometer</h4>
+                            <p>World Meteorological Organization (WMO) secondary standard pyrheliometer for direct normal irradiance (DNI) measurement. Essential for Concentrated Solar Power (CSP) site assessment and climate observation networks.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">EKO Instruments</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 3 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-lightning-charge-fill" style="color:#d97706;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Solar Tracker</span>
+                            <h4>STR-22G Solar Tracker</h4>
+                            <p>Two-axis solar tracker for pyrheliometer and shaded pyranometer mounting. GPS-synchronized tracking with high positional accuracy. Designed for unattended long-term deployment at remote monitoring stations.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">EKO Instruments</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 4 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-graph-up" style="color:#d97706;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">PAR Sensor</span>
+                            <h4>ML-020 PAR Quantum Sensor</h4>
+                            <p>Photosynthetically Active Radiation (PAR) quantum sensor for agricultural and ecological applications. Measures light in the 400–700 nm waveband critical for plant growth modelling and crop yield forecasting.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">EKO Instruments</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <span class="sec-label">Applications</span>
+                <h2>Where EKO Instruments Are Used</h2>
+                <p class="text-muted mb-4">EKO solar radiation instruments serve a wide range of industries and research disciplines where accurate solar energy measurement is critical.</p>
+                <div class="mb-4">
+                    <span class="app-chip"><i class="bi bi-sun"></i> Climate Monitoring</span>
+                    <span class="app-chip"><i class="bi bi-lightning-charge"></i> Solar Energy (PV &amp; CSP)</span>
+                    <span class="app-chip"><i class="bi bi-flower1"></i> Crop Management</span>
+                    <span class="app-chip"><i class="bi bi-tree"></i> Ecology Research</span>
+                    <span class="app-chip"><i class="bi bi-thermometer-sun"></i> Evapotranspiration</span>
+                    <span class="app-chip"><i class="bi bi-building"></i> Building Energy Modelling</span>
+                </div>
+                <div style="border-radius:10px; overflow:hidden; box-shadow:0 3px 16px rgba(0,50,100,0.09);">
+                    <table class="spec-table">
+                        <thead><tr><th>Parameter</th><th>Instrument Type</th></tr></thead>
+                        <tbody>
+                            <tr><td>Global Horizontal Irradiance (GHI)</td><td>Pyranometer</td></tr>
+                            <tr><td>Direct Normal Irradiance (DNI)</td><td>Pyrheliometer + Tracker</td></tr>
+                            <tr><td>Diffuse Horizontal Irradiance (DHI)</td><td>Shaded Pyranometer</td></tr>
+                            <tr><td>Photosynthetically Active Radiation</td><td>PAR Quantum Sensor</td></tr>
+                            <tr><td>Reflected Solar Radiation</td><td>Albedometer</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="mt-3 text-end">
+                    <a href="https://www.eko-instruments.com" target="_blank" rel="noopener"
+                       class="btn-enquire" style="font-size:0.88rem;">
+                        <i class="bi bi-box-arrow-up-right"></i> Visit EKO Instruments Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ 
+ 
+<!-- ═══════════════════════════════════════════════════════════════════
+     PICARRO
+════════════════════════════════════════════════════════════════════ -->
+<section class="product-section" id="picarro">
+    <div class="container">
+        <div class="accent-bar"></div>
+        <div class="d-flex align-items-center gap-4 flex-wrap mb-4">
+            <div class="partner-logo-wrap">
+                <img src="/images/partners/picarro.jpg" alt="Picarro Inc.">
+            </div>
+            <div>
+                <span class="sec-label">Gas Analysis &amp; Trace Detection</span>
+                <h2 class="mb-1">Picarro Inc.</h2>
+                <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
+                    Manufacturer of Cavity Ring-Down Spectroscopy (CRDS) analyzers for greenhouse gas monitoring, stable isotope analysis and industrial emissions measurement — with parts-per-billion sensitivity.
+                </p>
+            </div>
+        </div>
+ 
+        <div class="row g-5 align-items-start">
+            <div class="col-lg-5">
+                <span class="sec-label">Technology</span>
+                <h3>Cavity Ring-Down Spectroscopy (CRDS)</h3>
+                <div class="overview-highlight mb-4" style="border-left-color:#198754; background:#eafaf0;">
+                    Picarro analyzers use <strong>laser-based CRDS technology</strong> to measure gas concentrations with unmatched precision — detecting molecules at parts-per-billion and parts-per-trillion levels without consumables, calibration gas or complex maintenance procedures.
+                </div>
+                <ul class="feature-list">
+                    <li>Parts-per-billion (ppb) and parts-per-trillion (ppt) sensitivity</li>
+                    <li>No consumables or carrier gases required</li>
+                    <li>Minimal calibration and maintenance</li>
+                    <li>Continuous, unattended long-term operation</li>
+                    <li>Simultaneous multi-gas measurement</li>
+                    <li>Portable and rack-mount form factors available</li>
+                </ul>
+                <div class="mt-3 text-end">
+                    <a href="https://www.picarro.com" target="_blank" rel="noopener"
+                       class="btn-enquire" style="font-size:0.88rem;">
+                        <i class="bi bi-box-arrow-up-right"></i> Visit Picarro Website
+                    </a>
+                </div>
+            </div>
+ 
+            <div class="col-lg-7">
+                <div class="card-grid">
+ 
+                    <!-- PRODUCT 1 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-wind" style="color:#198754;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Greenhouse Gas Analyzer</span>
+                            <h4>G2301 — CO₂ / CH₄ / H₂O Analyzer</h4>
+                            <p>Simultaneous measurement of carbon dioxide, methane and water vapor. WMO-compatible precision for atmospheric monitoring networks, flux tower deployments and greenhouse gas compliance reporting.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">Picarro</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 2 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-droplet" style="color:#198754;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Isotope Analyzer</span>
+                            <h4>L2140-i — Water Isotope Analyzer</h4>
+                            <p>High-precision liquid and vapor water isotope analyzer (δ¹⁸O, δD, δ¹⁷O). Used for hydrology, paleoclimate research, atmospheric water cycle studies and source partitioning applications.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">Picarro</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 3 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-broadcast" style="color:#198754;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Emissions Monitoring</span>
+                            <h4>G4302 — N₂O / CO Emissions Analyzer</h4>
+                            <p>Simultaneous nitrous oxide and carbon monoxide measurement for industrial stack monitoring, agricultural emissions studies and urban air quality research. Meets EPA performance specifications.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">Picarro</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 4 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-geo-alt-fill" style="color:#198754;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Mobile / Survey</span>
+                            <h4>Surveyor — Mobile Gas Mapping System</h4>
+                            <p>Vehicle-mounted gas detection and mapping system. Combines CRDS analyzer with GPS to produce high-resolution geospatial maps of gas concentrations — used for pipeline leak surveys and urban greenhouse gas mapping.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">Picarro</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ 
+ 
+<!-- ═══════════════════════════════════════════════════════════════════
+     RADIOMETRICS CORPORATION
+════════════════════════════════════════════════════════════════════ -->
+<section class="product-section" id="rdx">
+    <div class="container">
+        <div class="accent-bar"></div>
+        <div class="d-flex align-items-center gap-4 flex-wrap mb-4">
+            <div class="partner-logo-wrap">
+                <img src="/images/partners/rdx.jpg" alt="Radiometrics Corporation">
+            </div>
+            <div>
+                <span class="sec-label">Atmospheric Profiling</span>
+                <h2 class="mb-1">Radiometrics Corporation (RDX)</h2>
+                <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
+                    World-leading manufacturer of microwave radiometers and RAPTOR® radar wind profilers for boundary layer and tropospheric atmospheric profiling — used by military, aviation and meteorological organizations globally.
+                </p>
+            </div>
+        </div>
+ 
+        <div class="row g-5 align-items-start">
+            <div class="col-lg-7">
+                <div class="card-grid">
+ 
+                    <!-- PRODUCT 1 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-broadcast-pin" style="color:#6f42c1;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Microwave Radiometer</span>
+                            <h4>MP-3000A Microwave Profiler</h4>
+                            <p>35-channel passive microwave radiometer producing continuous temperature, humidity and liquid water profiles through the full troposphere. Provides sounding data at high temporal resolution without radiosondes — ideal for nowcasting and NWP data assimilation.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">Radiometrics</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 2 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-reception-4" style="color:#6f42c1;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Radar Wind Profiler</span>
+                            <h4>RAPTOR® Radar Wind Profiler</h4>
+                            <p>Boundary layer and lower tropospheric radar wind profiler measuring horizontal wind speed and direction profiles up to 4 km altitude. Used for aviation weather support, NWP model validation and severe weather monitoring.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">Radiometrics</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 3 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-layers-fill" style="color:#6f42c1;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Boundary Layer Profiler</span>
+                            <h4>TP/WVP-3000 Tropospheric Profiler</h4>
+                            <p>Combined temperature and water vapor profiler optimized for boundary layer applications including renewable energy siting, dispersion modelling and urban heat island research.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">Radiometrics</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 4 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-wind" style="color:#6f42c1;"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Wind Energy</span>
+                            <h4>WP-3100 Wind Profiling Radiometer</h4>
+                            <p>Purpose-built for wind energy resource assessment — provides continuous hub-height and rotor-swept-zone wind profiles without the cost and permitting challenges of tall met masts. Compliant with IEA Task 32 guidelines.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">Radiometrics</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="card" style="border-left: 5px solid #6f42c1;">
+                    <div class="card-icon"><i class="bi bi-award-fill" style="font-size:40px; color:#6f42c1;"></i></div>
+                    <h3>Notable IES Deployment</h3>
+                    <p>IES supplied a network of <strong>20 Radiometrics microwave atmospheric profiling radiometers</strong> to the Indian Air Force — one of the largest single-order deployments of this technology in the region, providing continuous upper-air profiling across strategic air bases.</p>
+                </div>
+                <div class="card mt-3">
+                    <div class="card-body" style="padding:20px;">
+                        <h5 style="color:#052c65; margin-bottom:12px;">Advantages Over Radiosondes</h5>
+                        <ul class="feature-list">
+                            <li>Continuous profiles — no balloon launches required</li>
+                            <li>No consumables or disposable sondes</li>
+                            <li>High temporal resolution (every 60 seconds)</li>
+                            <li>Fully unattended autonomous operation</li>
+                            <li>Lower long-term operational costs</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-3 text-end">
+                    <a href="https://www.radiometrics.com" target="_blank" rel="noopener"
+                       class="btn-enquire" style="font-size:0.88rem;">
+                        <i class="bi bi-box-arrow-up-right"></i> Visit Radiometrics Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ 
+ 
+<!-- ═══════════════════════════════════════════════════════════════════
+     SIAP+MICROS
+════════════════════════════════════════════════════════════════════ -->
+<section class="product-section" id="siap">
+    <div class="container">
+        <div class="accent-bar"></div>
+        <div class="d-flex align-items-center gap-4 flex-wrap mb-4">
+            <div class="partner-logo-wrap">
+                <img src="/images/partners/siapmicros.jpg" alt="SIAP+MICROS">
+            </div>
+            <div>
+                <span class="sec-label">Telemetry &amp; Data Acquisition</span>
+                <h2 class="mb-1">SIAP+MICROS</h2>
+                <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
+                    Specialist in hydrometeorological telemetry and data acquisition systems, compliant with WMO, ISO, CEI and EPA standards — providing robust data transmission infrastructure for national monitoring networks.
+                </p>
+            </div>
+        </div>
+ 
+        <div class="row g-5 align-items-start">
+            <div class="col-lg-6">
+                <div class="card-grid">
+ 
+                    <!-- PRODUCT 1 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-hdd-stack-fill"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Data Logger</span>
+                            <h4>DATALOG — Multi-Channel Datalogger</h4>
+                            <p>Ruggedized multi-channel datalogger for hydrometeorological stations. Programmable sampling intervals, onboard storage, multiple communication interfaces (serial, GSM, PSTN, radio, satellite) and low-power design for solar-powered remote sites.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">SIAP+MICROS</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 2 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-droplet-half"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Hydrological Sensor</span>
+                            <h4>Water Level Sensor &amp; Gauge</h4>
+                            <p>Pressure-based water level sensor for rivers, lakes and reservoirs. High accuracy, low drift, suitable for flood monitoring and early warning systems. Compatible with SIAP+MICROS dataloggers and telemetry systems.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">SIAP+MICROS</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 3 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-satellite-fill"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Satellite Telemetry</span>
+                            <h4>GOES / Meteosat Satellite Transmitter</h4>
+                            <p>Self-timed or interrogated satellite data transmitter for GOES and Meteosat DCS platforms. Ideal for remote hydrological and meteorological stations beyond cellular and radio coverage. Low power, high reliability.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">SIAP+MICROS</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                    <!-- PRODUCT 4 -->
+                    <div class="product-card">
+                        <div class="product-card-img-placeholder"><i class="bi bi-diagram-3-fill"></i></div>
+                        <div class="product-card-body">
+                            <span class="product-tag">Network Software</span>
+                            <h4>HydroDB — Hydrological Database &amp; SCADA</h4>
+                            <p>Central data management, archival and SCADA software for hydrometeorological station networks. Real-time data display, alarm management, historical query and report generation — fully compliant with WMO data exchange standards.</p>
+                        </div>
+                        <div class="product-card-footer">
+                            <span class="partner-name">SIAP+MICROS</span>
+                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <span class="sec-label">Standards Compliance</span>
+                <h2>Built for Professional Networks</h2>
+                <p class="text-muted mb-4">All SIAP+MICROS products are designed to comply with major international standards — ensuring interoperability across national hydrometeorological networks and WMO data exchange requirements.</p>
+ 
+                <div style="border-radius:10px; overflow:hidden; box-shadow:0 3px 16px rgba(0,50,100,0.09); margin-bottom:24px;">
+                    <table class="spec-table">
+                        <thead><tr><th>Standard</th><th>Application</th></tr></thead>
+                        <tbody>
+                            <tr><td>WMO Guidelines</td><td>Hydrometeorological data acquisition and exchange</td></tr>
+                            <tr><td>ISO 9000 Series</td><td>Quality management and product conformity</td></tr>
+                            <tr><td>CEI / IEC Standards</td><td>Electrical safety and electromagnetic compatibility</td></tr>
+                            <tr><td>EPA Methods</td><td>Environmental monitoring and emissions measurement</td></tr>
+                            <tr><td>GOES / Meteosat DCS</td><td>Satellite data collection system compatibility</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+ 
+                <ul class="feature-list">
+                    <li>Solar-powered designs for off-grid remote sites</li>
+                    <li>Multiple communication paths — GSM, radio, PSTN, satellite</li>
+                    <li>Configurable data acquisition intervals down to 1 second</li>
+                    <li>Redundant communication path switching</li>
+                    <li>Fully compatible with IES WebGIS data ingest platform</li>
+                </ul>
+ 
+                <div class="mt-3 text-end">
+                    <a href="https://www.siapmicros.com" target="_blank" rel="noopener"
+                       class="btn-enquire" style="font-size:0.88rem;">
+                        <i class="bi bi-box-arrow-up-right"></i> Visit SIAP+MICROS Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ 
+ 
+<!-- ═══ CTA ════════════════════════════════════════════════════════════ -->
+<section class="cta-band">
+    <div class="container text-center">
+        <h2 class="mb-3">Looking for a Specific Product?</h2>
+        <p class="mb-4" style="max-width:560px; margin:0 auto 32px;">
+            Contact us to request datasheets, pricing or technical specifications for any product listed here, or to discuss a custom monitoring solution for your project.
+        </p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a href="/info-electronics-systems-contact-us.php" class="btn-cta-white">
+                <i class="bi bi-envelope me-2"></i>Contact Us
+            </a>
+            <a href="/partners.php" class="btn-cta-outline">
+                <i class="bi bi-people me-2"></i>View All Partners
+            </a>
+        </div>
+    </div>
+</section>
+ 
+<script>
+// Highlight the active filter tab based on scroll position
+const tabs   = document.querySelectorAll('.filter-tab');
+const sections = document.querySelectorAll('.product-section[id]');
+ 
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            tabs.forEach(t => t.classList.remove('active'));
+            const active = document.querySelector(`.filter-tab[href="#${entry.target.id}"]`);
+            if (active) {
+                active.classList.add('active');
+                active.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+            }
+        }
+    });
+}, { rootMargin: '-30% 0px -60% 0px' });
+ 
+sections.forEach(s => observer.observe(s));
+</script>
+ 
+<?php include 'footer.php'; ?>
