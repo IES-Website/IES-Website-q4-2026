@@ -539,12 +539,12 @@
 				</div>
                 <div class="product-card-body">
                     <span class="product-tag">Visibility Sensor</span>
-                    <h4>Ultrasonic Snow Depth Sensor</h4>
+                    <h4>Compact Visibility Sensor</h4>
                     <p>Compact, reliable visibility sensor designed for short‑range applications up to 2km. It delivers accurate visibility measurements </p>
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Lufft</span>
-                    <a href="/lufft-soni-snow-sensor.php" class="btn-enquire">
+                    <a href="lufft-vs2k.php" class="btn-enquire">
                         <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
