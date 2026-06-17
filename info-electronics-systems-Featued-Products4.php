@@ -735,7 +735,7 @@
                         <div class="product-card-body">
                             <span class="product-tag">Pyrheliometer</span>
                             <h4>MS-57 Pyrheliometer</h4>
-                            <p>World Meteorological Organization (WMO) secondary standard pyrheliometer for direct normal irradiance (DNI) measurement. Essential for Concentrated Solar Power (CSP) site assessment and climate observation networks.</p>
+                            <p>World Meteorological Organization (WMO) pyrheliometer for direct normal irradiance (DNI) measurement.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
@@ -767,7 +767,7 @@
                         <div class="product-card-body">
                             <span class="product-tag">Pyranometer</span>
                             <h4>Pyranometer</h4>
-                            <p>ISO Class B pyranometer</p>
+                            <p>ISO Class B pyranometer, deployed in PV performance monitoring, provincial solar resource studies, and environmental research.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
