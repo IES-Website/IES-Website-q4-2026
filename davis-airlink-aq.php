@@ -22,7 +22,7 @@
     .spec-table tr:nth-child(even) td { background: #f4f8fc; }
     .partner-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff3cd; border: 1px solid #ffc107; border-radius: 6px; padding: 7px 14px; font-size: 0.82rem; font-weight: 700; color: #7a5800; margin-bottom: 16px; }
     .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: 2px dashed #87b8d8; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
-    .img-placeholder i { font-size: 2.5rem; color: #87b8d8; position: absolute;}
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
     .img-placeholder img { width: 100%; height: 100%; display: block; object-fit: cover; position: absolute; top: 0; left: 0; }
     .cta-band { background: linear-gradient(135deg, #052c65 0%, #005baa 100%); padding: 56px 0; }
     .cta-band h2 { color: #fff; }
