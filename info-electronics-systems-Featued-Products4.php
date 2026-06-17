@@ -527,7 +527,7 @@
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Lufft</span>
-                    <a href="/lufft-chm15k.php" class="btn-enquire">
+                    <a href="lufft-chm-ceilometer.php" class="btn-enquire">
                         <i class="bi bi-envelope"></i> View Product
                     </a>
                 </div>
@@ -876,16 +876,16 @@
                     <!-- PRODUCT 2 -->
                     <div class="product-card">
                         <div class="product-card-img">
-  							<img src="images/Picarro/Picarro-L2140.png " alt=" Isotope Analyzer " />
+  							<img src="images/Picarro/Picarro-L2140.png " alt=" Isotope & Gas Analyzer " />
 									</div>
                         <div class="product-card-body">
                             <span class="product-tag">Isotope Analyzer & Gas</span>
                             <h4>Isotope and Gas Concentration Analyzer</h4>
-                            <p>High-precision liquid and vapor water isotope analyzer (δ¹⁸O, δD, δ¹⁷O). Used for hydrology, paleoclimate research, atmospheric water cycle studies and source partitioning applications.</p>
+                            <p>High-precision liquid and vapor water isotope analyzer. Commonly used by Federal agencies and provincial Hydrology, climate adaptation, agricultural research networks. </p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="*" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
+                            <a href="picarro-l2140i-isotope-analyzer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
@@ -942,7 +942,7 @@
                 <span class="sec-label">Atmospheric Profiling</span>
                 <h2 class="mb-1">Radiometrics Corporation (RDX)</h2>
                 <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
-                    World-leading manufacturer of microwave radiometers and RAPTOR® radar wind profilers for boundary layer and tropospheric atmospheric profiling — used by military, aviation and meteorological organizations globally.
+                    World-leading top-tier manufacturer of microwave radiometers and RAPTOR radar wind profilers for boundary layer and tropospheric atmospheric profiling — used by military, aviation and meteorological organizations globally.
                 </p>
             </div>
         </div>
@@ -959,7 +959,7 @@
                         <div class="product-card-body">
                             <span class="product-tag">Microwave Radiometer</span>
                             <h4>MP-3000A Microwave Profiler</h4>
-                            <p>35-channel passive microwave radiometer producing continuous temperature, humidity and liquid water profiles through the full troposphere. Provides sounding data at high temporal resolution without radiosondes — ideal for nowcasting and NWP data assimilation.</p>
+                            <p>35-channel passive microwave radiometer producing continuous temperature, humidity and liquid water profiles through the full troposphere.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
