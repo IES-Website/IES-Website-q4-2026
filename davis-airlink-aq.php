@@ -11,6 +11,7 @@
     .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,0.35); }
     .sec-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #087990; display: block; margin-bottom: 6px; }
     .overview-highlight { border-left: 5px solid #005baa; background: #eaf4fb; border-radius: 0 8px 8px 0; padding: 22px 26px; font-size: 1rem; line-height: 1.75; color: #222; }
+    .img-placeholder img { width: 100%; height: auto; display: block; }
     .feature-list { list-style: none; padding: 0; margin: 0; }
     .feature-list li { padding: 9px 0 9px 30px; position: relative; font-size: 0.93rem; border-bottom: 1px solid #edf3f8; color: #333; }
     .feature-list li:last-child { border-bottom: none; }
