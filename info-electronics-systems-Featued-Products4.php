@@ -1072,57 +1072,68 @@
  
                     <!-- PRODUCT 1 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-hdd-stack-fill"></i></div>
+                       <div class="product-card-img">
+  						<img src="images/Siap-Micros/SIAP+MICROS-e021-MegaSUM.png  " alt="Datalogger" />
+							</div>
+
                         <div class="product-card-body">
                             <span class="product-tag">Data Logger</span>
                             <h4>DATALOG — Multi-Channel Datalogger</h4>
-                            <p>Ruggedized multi-channel datalogger for hydrometeorological stations. Programmable sampling intervals, onboard storage, multiple communication interfaces (serial, GSM, PSTN, radio, satellite) and low-power design for solar-powered remote sites.</p>
+                            <p>Ruggedized multi-channel datalogger designed for long-term use in harsh environmental conditions.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="siap-micros-e021-megasum.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 2 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-droplet-half"></i></div>
+                        <div class="product-card-img">
+ 					 <img src=" images/Siap-Micros/SIAP+MICROS-  t041-TPW.png " alt="Precipitation gauge" />
+						</div>
+
                         <div class="product-card-body">
                             <span class="product-tag">Hydrological Sensor</span>
-                            <h4>Water Level Sensor &amp; Gauge</h4>
-                            <p>Pressure-based water level sensor for rivers, lakes and reservoirs. High accuracy, low drift, suitable for flood monitoring and early warning systems. Compatible with SIAP+MICROS dataloggers and telemetry systems.</p>
+                            <h4>Precipitation weighing rain & snow gauge</h4>
+                            <p>Heated high‑precision weighing precipitation gauge for accurate measurement of rain, snow, and mixed precipitation in all environmental conditions.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="siap-t041-tpw-weighing-gauge.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 3 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-satellite-fill"></i></div>
+                        <div class="product-card-img">
+  						<img src=" images/Siap-Micros/SIAP+MICROS- t043.png " alt=" Precipitation Sensor" />
+							</div>
+
                         <div class="product-card-body">
-                            <span class="product-tag">Satellite Telemetry</span>
-                            <h4>GOES / Meteosat Satellite Transmitter</h4>
-                            <p>Self-timed or interrogated satellite data transmitter for GOES and Meteosat DCS platforms. Ideal for remote hydrological and meteorological stations beyond cellular and radio coverage. Low power, high reliability.</p>
+                            <span class="product-tag">Atmospherical Precipitation Sensor </span>
+                            <h4>Atmospherical Precipitation Sensor </h4>
+                            <p>High‑precision tipping‑bucket rain gauge for accurate cumulative precipitation and intensity measurement in professional monitoring networks.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="siap-micros-t043-extreme-rain-sensor.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 4 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-diagram-3-fill"></i></div>
+                        <div class="product-card-img">
+  						<img src=" images/Siap-Micros/SIAP+MICROS- t011d.png " alt="Hydrometric Sensor" />
+							</div>
                         <div class="product-card-body">
-                            <span class="product-tag">Network Software</span>
-                            <h4>HydroDB — Hydrological Database &amp; SCADA</h4>
-                            <p>Central data management, archival and SCADA software for hydrometeorological station networks. Real-time data display, alarm management, historical query and report generation — fully compliant with WMO data exchange standards.</p>
+                            <span class="product-tag">Ultrasonic Hydrometric Sensor</span>
+                            <h4>Ultrasonic Hydrometric Sensor</h4>
+                            <p>High‑accuracy ultrasonic sensor for reliable, non‑contact water‑level measurement in hydrology and flood‑risk networks.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">SIAP+MICROS</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="siap-011d-tbar-ultrasonic.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
@@ -1139,7 +1150,6 @@
                         <tbody>
                             <tr><td>WMO Guidelines</td><td>Hydrometeorological data acquisition and exchange</td></tr>
                             <tr><td>ISO 9000 Series</td><td>Quality management and product conformity</td></tr>
-                            <tr><td>CEI / IEC Standards</td><td>Electrical safety and electromagnetic compatibility</td></tr>
                             <tr><td>EPA Methods</td><td>Environmental monitoring and emissions measurement</td></tr>
                             <tr><td>GOES / Meteosat DCS</td><td>Satellite data collection system compatibility</td></tr>
                         </tbody>
@@ -1149,10 +1159,8 @@
                 <ul class="feature-list">
                     <li>Solar-powered designs for off-grid remote sites</li>
                     <li>Multiple communication paths — GSM, radio, PSTN, satellite</li>
-                    <li>Configurable data acquisition intervals down to 1 second</li>
                     <li>Redundant communication path switching</li>
-                    <li>Fully compatible with IES WebGIS data ingest platform</li>
-                </ul>
+                 </ul>
  
                 <div class="mt-3 text-end">
                     <a href="https://www.siapmicros.com" target="_blank" rel="noopener"
