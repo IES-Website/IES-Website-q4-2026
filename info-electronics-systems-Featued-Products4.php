@@ -730,7 +730,7 @@
                     <!-- PRODUCT 2 -->
                     <div class="product-card">
                         <div class="product-card-img">
- 						 <img src="eko-ms57-pyrheliometer.php" alt="Pyrheliometer" />
+ 						 <img src="images/Eko/EKO-MS-57SH.png" alt="Pyrheliometer" />
 								</div>
                         <div class="product-card-body">
                             <span class="product-tag">Pyrheliometer</span>
