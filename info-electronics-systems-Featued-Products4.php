@@ -953,7 +953,9 @@
  
                     <!-- PRODUCT 1 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-broadcast-pin" style="color:#6f42c1;"></i></div>
+                        <div class="product-card-img">
+  						<img src="images/RDX/RDX- MP‑3000A.png " alt="Radiometer " />
+								</div>
                         <div class="product-card-body">
                             <span class="product-tag">Microwave Radiometer</span>
                             <h4>MP-3000A Microwave Profiler</h4>
@@ -961,49 +963,55 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="radiometrics-mp3000a.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 2 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-reception-4" style="color:#6f42c1;"></i></div>
+                       <div class="product-card-img">
+  						<img src="images/RDX/RDX- Raptor VAD‑BL.png " alt=" Wind Profiler " />
+							</div>
                         <div class="product-card-body">
                             <span class="product-tag">Radar Wind Profiler</span>
-                            <h4>RAPTOR® Radar Wind Profiler</h4>
-                            <p>Boundary layer and lower tropospheric radar wind profiler measuring horizontal wind speed and direction profiles up to 4 km altitude. Used for aviation weather support, NWP model validation and severe weather monitoring.</p>
+                            <h4>RAPTOR Radar Wind Profiler</h4>
+                            <p>High-Performance boundary layer radar wind profiler for aviation, severe weather forecasting, and atmospheric research networks.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="radiometrics-vad-bl-profiler.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 3 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-layers-fill" style="color:#6f42c1;"></i></div>
+						<div class="product-card-img">
+                        <img src="images/RDX/RDX-  AWP‑4500.png " alt=" Acoustic Wind Profiler" />
+							</div>
                         <div class="product-card-body">
-                            <span class="product-tag">Boundary Layer Profiler</span>
-                            <h4>TP/WVP-3000 Tropospheric Profiler</h4>
-                            <p>Combined temperature and water vapor profiler optimized for boundary layer applications including renewable energy siting, dispersion modelling and urban heat island research.</p>
+                            <span class="product-tag">Acoustic Wind Profiler</span>
+                            <h4>SODAR Wind Profiler</h4>
+                            <p>Premium doppler sodar wind profiler for boundary‑layer, hydromet agencies, and environmental monitoring programs.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="radiometrics-awp4500-sodar.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 4 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-wind" style="color:#6f42c1;"></i></div>
+						<div class="product-card-img">
+                        <img src="images/RDX/RDX- Raptor-XBS‑BL.png " alt=" Radar Wind Profiler" />
+							</div>
                         <div class="product-card-body">
-                            <span class="product-tag">Wind Energy</span>
-                            <h4>WP-3100 Wind Profiling Radiometer</h4>
-                            <p>Purpose-built for wind energy resource assessment — provides continuous hub-height and rotor-swept-zone wind profiles without the cost and permitting challenges of tall met masts. Compliant with IEA Task 32 guidelines.</p>
+                            <span class="product-tag">Radar Wind Profiler</span>
+                            <h4>Radar Wind Profiler</h4>
+                            <p>High‑resolution wind profiling for aviation, severe weather forecasting, and atmospheric research networks.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Radiometrics</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="radiometrics-xbs-bl-profiler.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
