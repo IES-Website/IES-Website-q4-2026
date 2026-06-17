@@ -70,7 +70,7 @@
                 <div class="img-placeholder">
                     <i class="bi bi-image"></i>
                     <span>Insert product image here</span>
-                    <small>Replace with: &lt;img src="/images/products/davis-airlink.jpg"&gt;</small>
+                    <small>Replace with: &lt;img src="images/Davis-Instruments/Davis-7210.png"&gt;</small>
                 </div>
             </div>
         </div>
