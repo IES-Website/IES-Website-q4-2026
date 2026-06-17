@@ -970,8 +970,8 @@
                     <!-- PRODUCT 2 -->
                     <div class="product-card">
                        <div class="product-card-img">
-  						<img src="images/RDX/RDX- Raptor VAD‑BL.png " alt=" Wind Profiler " />
-							</div>
+  						<img src=" images/RDX/RDX-  Raptor VAD‑BL.png " alt="Wind Profiler" />
+						</div>
                         <div class="product-card-body">
                             <span class="product-tag">Radar Wind Profiler</span>
                             <h4>RAPTOR Radar Wind Profiler</h4>
