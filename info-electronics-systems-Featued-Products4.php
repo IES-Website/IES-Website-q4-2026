@@ -859,57 +859,65 @@
  
                     <!-- PRODUCT 1 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-wind" style="color:#198754;"></i></div>
+                       <div class="product-card-img">
+  						<img src=" images/Picarro/Picarro-G2401.png" alt="Gas Analyzer" />
+							</div>
                         <div class="product-card-body">
-                            <span class="product-tag">Greenhouse Gas Analyzer</span>
-                            <h4>G2301 — CO₂ / CH₄ / H₂O Analyzer</h4>
-                            <p>Simultaneous measurement of carbon dioxide, methane and water vapor. WMO-compatible precision for atmospheric monitoring networks, flux tower deployments and greenhouse gas compliance reporting.</p>
+                            <span class="product-tag">Gas Concentration Analyzer</span>
+                            <h4>CO₂ / CH₄ / H₂O Analyzer</h4>
+                            <p>High‑precision CRDS analyzer for atmospheric research </p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="picarro-g2401-analyzer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 2 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-droplet" style="color:#198754;"></i></div>
+                        <div class="product-card-img">
+  							<img src="images/Picarro/Picarro-L2140.png " alt=" Isotope Analyzer " />
+									</div>
                         <div class="product-card-body">
                             <span class="product-tag">Isotope Analyzer</span>
-                            <h4>L2140-i — Water Isotope Analyzer</h4>
+                            <h4>Isotope and Gas Concentration Analyzer</h4>
                             <p>High-precision liquid and vapor water isotope analyzer (δ¹⁸O, δD, δ¹⁷O). Used for hydrology, paleoclimate research, atmospheric water cycle studies and source partitioning applications.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="images/Picarro/Picarro-L2140.png" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 3 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-broadcast" style="color:#198754;"></i></div>
+                        <div class="product-card-img">
+  							<img src="images/Picarro/Picarro-G2509.png " alt=" Gas Concentration Analyzer" />
+									</div>
                         <div class="product-card-body">
                             <span class="product-tag">Emissions Monitoring</span>
-                            <h4>G4302 — N₂O / CO Emissions Analyzer</h4>
-                            <p>Simultaneous nitrous oxide and carbon monoxide measurement for industrial stack monitoring, agricultural emissions studies and urban air quality research. Meets EPA performance specifications.</p>
+                            <h4>N₂O / CO Emissions Analyzer</h4>
+                            <p>Multi‑species CRDS analyzer for livestock emissions monitoring and agricultural GHG research.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="picarro-g2509-analyzer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 4 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-geo-alt-fill" style="color:#198754;"></i></div>
+                       <div class="product-card-img">
+  							<img src="images/Picarro/Picarro-G2201.png " alt=" Isotopic Analyzer" />
+									</div>
                         <div class="product-card-body">
-                            <span class="product-tag">Mobile / Survey</span>
-                            <h4>Surveyor — Mobile Gas Mapping System</h4>
-                            <p>Vehicle-mounted gas detection and mapping system. Combines CRDS analyzer with GPS to produce high-resolution geospatial maps of gas concentrations — used for pipeline leak surveys and urban greenhouse gas mapping.</p>
+                            <span class="product-tag">Isotopic Analyzer</span>
+                            <h4>Isotopic Analyzer</h4>
+                            <p>Isotopic analyzer for carbon cycle science, permafrost studies, and northern climate research.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="picarro-g2201i-analyzer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
