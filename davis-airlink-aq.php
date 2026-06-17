@@ -69,8 +69,10 @@
                 <!-- Replace this div with <img src="/images/products/davis-airlink.jpg" class="img-fluid rounded shadow-sm"> -->
                 <div class="img-placeholder">
                     <i class="bi bi-image"></i>
-                    <span>Insert product image here</span>
-                    <small>Replace with: &lt;img src="images/Davis-Instruments/Davis-7210.png"&gt;</small>
+                   
+                     <img src="images/Davis-Instruments/Davis-7210.png">
+                     <!--span>Insert product image here</span-->
+                    <!--small>Replace with: &lt;img src="images/Davis-Instruments/Davis-7210.png"&gt;</small-->
                 </div>
             </div>
         </div>
