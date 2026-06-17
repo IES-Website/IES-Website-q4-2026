@@ -713,21 +713,25 @@
  
                     <!-- PRODUCT 1 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-sun-fill" style="color:#d97706;"></i></div>
+                        <div class="product-card-img">
+  							<img src="images/Eko/EKO-MS80SH.png" alt="Pyranometer" />
+								</div>
                         <div class="product-card-body">
                             <span class="product-tag">Pyranometer</span>
                             <h4>MS-80 Pyranometer</h4>
-                            <p>Secondary standard pyranometer for global solar radiation measurement. ISO 9060:2018 Class A compliant. Used in climate research, solar energy assessment and professional weather stations requiring the highest accuracy.</p>
+                            <p>ISO 9060:2018 Class A compliant. Used in climate research, solar energy assessment and professional weather stations requiring the highest accuracy.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="eko-ms80-pyranometer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 2 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-brightness-high-fill" style="color:#d97706;"></i></div>
+                        <div class="product-card-img">
+ 						 <img src="eko-ms57-pyrheliometer.php" alt="Pyrheliometer" />
+								</div>
                         <div class="product-card-body">
                             <span class="product-tag">Pyrheliometer</span>
                             <h4>MS-57 Pyrheliometer</h4>
@@ -735,13 +739,15 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="eko-ms57-pyrheliometer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 3 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-lightning-charge-fill" style="color:#d97706;"></i></div>
+                        <div class="product-card-img">
+ 							 <img src="images/Eko/EKO-STR-21G-SH1.png" alt="Solar Tracker" />
+								</div>
                         <div class="product-card-body">
                             <span class="product-tag">Solar Tracker</span>
                             <h4>STR-22G Solar Tracker</h4>
@@ -749,21 +755,23 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="eko-str21g-solar-tracker.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
                     <!-- PRODUCT 4 -->
                     <div class="product-card">
-                        <div class="product-card-img-placeholder"><i class="bi bi-graph-up" style="color:#d97706;"></i></div>
+                       <div class="product-card-img">
+  						<img src="images/Eko/EKO-MS40S.png" alt="Solar Tracker" />
+								</div>
                         <div class="product-card-body">
-                            <span class="product-tag">PAR Sensor</span>
-                            <h4>ML-020 PAR Quantum Sensor</h4>
-                            <p>Photosynthetically Active Radiation (PAR) quantum sensor for agricultural and ecological applications. Measures light in the 400–700 nm waveband critical for plant growth modelling and crop yield forecasting.</p>
+                            <span class="product-tag">Pyranometer</span>
+                            <h4>Pyranometer</h4>
+                            <p>ISO Class B pyranometer</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">EKO Instruments</span>
-                            <a href="/info-electronics-systems-contact-us.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="eko-ms40-pyranometer.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
@@ -788,7 +796,6 @@
                             <tr><td>Global Horizontal Irradiance (GHI)</td><td>Pyranometer</td></tr>
                             <tr><td>Direct Normal Irradiance (DNI)</td><td>Pyrheliometer + Tracker</td></tr>
                             <tr><td>Diffuse Horizontal Irradiance (DHI)</td><td>Shaded Pyranometer</td></tr>
-                            <tr><td>Photosynthetically Active Radiation</td><td>PAR Quantum Sensor</td></tr>
                             <tr><td>Reflected Solar Radiation</td><td>Albedometer</td></tr>
                         </tbody>
                     </table>
