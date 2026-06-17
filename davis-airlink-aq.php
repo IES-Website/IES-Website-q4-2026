@@ -11,7 +11,6 @@
     .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,0.35); }
     .sec-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #087990; display: block; margin-bottom: 6px; }
     .overview-highlight { border-left: 5px solid #005baa; background: #eaf4fb; border-radius: 0 8px 8px 0; padding: 22px 26px; font-size: 1rem; line-height: 1.75; color: #222; }
-    .img-placeholder img { width: 100%; height: auto; display: block; }
     .feature-list { list-style: none; padding: 0; margin: 0; }
     .feature-list li { padding: 9px 0 9px 30px; position: relative; font-size: 0.93rem; border-bottom: 1px solid #edf3f8; color: #333; }
     .feature-list li:last-child { border-bottom: none; }
@@ -24,6 +23,7 @@
     .partner-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff3cd; border: 1px solid #ffc107; border-radius: 6px; padding: 7px 14px; font-size: 0.82rem; font-weight: 700; color: #7a5800; margin-bottom: 16px; }
     .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: 2px dashed #87b8d8; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
     .img-placeholder i { font-size: 2.5rem; color: #87b8d8; }
+    .img-placeholder img { width: 100%; height: auto; display: block; }
     .cta-band { background: linear-gradient(135deg, #052c65 0%, #005baa 100%); padding: 56px 0; }
     .cta-band h2 { color: #fff; }
     .cta-band p { color: rgba(255,255,255,0.80); }
@@ -70,7 +70,6 @@
                 <!-- Replace this div with <img src="/images/products/davis-airlink.jpg" class="img-fluid rounded shadow-sm"> -->
                 <div class="img-placeholder">
                     <i class="bi bi-image"></i>
-                   
                      <img src="images/Davis-Instruments/Davis-7210.png">
                      <!--span>Insert product image here</span-->
                     <!--small>Replace with: &lt;img src="images/Davis-Instruments/Davis-7210.png"&gt;</small-->
