@@ -320,7 +320,7 @@
                 <div class="product-card-body">
                     <span class="product-tag">Weather Station</span>
                     <h4>Vantage Pro2 Plus™</h4>
-                    <p>Advanced, wireless weather stations measuring temperature, humidity, barometric pressure, wind speed and direction, rainfall, UV and solar radiation. Ideal for research, agricul[...]
+                    <p>Advanced, wireless weather stations measuring temperature, humidity, barometric pressure, wind speed and direction, rainfall, UV and solar radiation. Ideal for professional research, and agricultural networks.
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
@@ -361,7 +361,7 @@
                 <div class="product-card-body">
                     <span class="product-tag">IoT Gateway</span>
                     <h4>EnviroMonitor™ Gateway</h4>
-                    <p>Cellular-connected IoT gateway that aggregates data from multiple Davis sensors and transmits to the cloud in real time. Supports remote configuration, automated alerts, and API[...]
+                    <p>Cellular-connected IoT gateway that aggregates data from multiple Davis sensors and transmits to the cloud in real time. 
 <p>
                 </div>
                 <div class="product-card-footer">
@@ -454,7 +454,7 @@
                 <span class="sec-label">Precision Environment Monitoring Instruments</span>
                 <h2 class="mb-1">Lufft</h2>
                 <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
-                    Manufacturer of precision meteorological sensors renowned for reliability in harsh conditions from compact weather stations to road weather, visibility and ceilometer systems.
+                    Manufacturer of top-tier, precision meteorological sensors renowned for reliability in harsh conditions from compact weather stations to road weather, visibility and ceilometer systems.
                 </p>
             </div>
         </div>
@@ -505,7 +505,7 @@
                 <div class="product-card-body">
                     <span class="product-tag">Snow Depth Sensor</span>
                     <h4>Ultrasonic Snow Depth Sensor</h4>
-                    <p>Non-contact ultrasonic sensor for precise snow depth measurement. Automatic temperature compensation ensures accuracy across wide temperature ranges. Used in avalanche warning s[...]
+                    <p>Non-contact ultrasonic sensor for precise snow depth measurement in apline environments. 
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Lufft</span>
@@ -523,7 +523,7 @@
                 <div class="product-card-body">
                     <span class="product-tag">Ceilometer</span>
                     <h4>CHM 15k — Nimbus Ceilometer</h4>
-                    <p>High-performance laser ceilometer measuring cloud base height up to 15 km, aerosol backscatter profiles and boundary layer height. Provides critical data for aviation meteorolog[...]
+                    <p>High-performance laser ceilometer measuring cloud base height up to 15 km, aerosol backscatter profiles and boundary layer height. Provides critical data for aviation meteorology.
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Lufft</span>
@@ -627,7 +627,7 @@
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
-                            <a href="osi-awos-av.php" class="btn-enquire"><i class="bi bi-envelope"></i> Enquire</a>
+                            <a href="osi-awos-av.php" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  					<!-- PRODUCT 4 -->
@@ -638,7 +638,7 @@
                         <div class="product-card-body">
                             <span class="product-tag">Modular AWOS</span>
                             <h4>Modular AWOS</h4>
-                            <p>Modular AWOS engineered to support airports and heliports with dependable, real‑time aviation weather intelligence.</p>
+                            <p>Modular AWOS engineered to support airports and heliports with reliable, real‑time aviation weather intelligence.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">OSI</span>
@@ -702,7 +702,7 @@
                 <span class="sec-label">Solar Radiation Measurement</span>
                 <h2 class="mb-1">EKO Instruments</h2>
                 <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
-                    High-accuracy solar radiation measurement equipment for meteorology, agricultural research and renewable energy resource assessment — compliant with WMO and ISO 9060 standards.
+                    Full range of	 high-accuracy solar radiation measurement equipment for meteorology, agricultural research and renewable energy resource assessment — compliant with WMO and ISO 9060 standards.
                 </p>
             </div>
         </div>
@@ -879,13 +879,13 @@
   							<img src="images/Picarro/Picarro-L2140.png " alt=" Isotope Analyzer " />
 									</div>
                         <div class="product-card-body">
-                            <span class="product-tag">Isotope Analyzer</span>
+                            <span class="product-tag">Isotope Analyzer & Gas</span>
                             <h4>Isotope and Gas Concentration Analyzer</h4>
                             <p>High-precision liquid and vapor water isotope analyzer (δ¹⁸O, δD, δ¹⁷O). Used for hydrology, paleoclimate research, atmospheric water cycle studies and source partitioning applications.</p>
                         </div>
                         <div class="product-card-footer">
                             <span class="partner-name">Picarro</span>
-                            <a href="images/Picarro/Picarro-L2140.png" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
+                            <a href="*" class="btn-enquire"><i class="bi bi-envelope"></i> View Product</a>
                         </div>
                     </div>
  
