@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#f3eeff;border:1px solid #6f42c1;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#3d1b7a;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
     .cta-band{background:linear-gradient(135deg,#3a1880 0%,#6f42c1 100%);padding:56px 0}
     .cta-band h2{color:#fff}.cta-band p{color:rgba(255,255,255,0.80)}
     .btn-cta-white{background:#fff;color:#3a1880;font-weight:700;border:none;padding:12px 32px;border-radius:6px;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
@@ -37,7 +38,7 @@
                 <li class="breadcrumb-item active">VAD BL</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Radiometrics</span>
+        <span class="partner-badge"><i class="bi bi-building"></i>  Wind Profiler</span>
         <h1 class="mb-3">VAD BL Radar Wind Profiler – Boundary Layer Profiling System</h1>
         <p class="lead">VAD-based Doppler radar wind profiling — enhanced accuracy for aviation, forecasting and environmental analysis.</p>
     </div>
@@ -54,7 +55,10 @@
                 <ul class="feature-list"><li>VAD-based wind profiling for enhanced accuracy</li><li>Continuous real-time atmospheric data</li><li>Reliable performance in complex weather conditions</li><li>Seamless integration with meteorological systems</li></ul>
             </div>
             <div class="col-lg-6">
-                <div class="img-placeholder"><i class="bi bi-image"></i><span>Insert product image here</span><small>Replace with: &lt;img src="/images/products/radiometrics-vad-bl-profiler.jpg"&gt;</small></div>
+                <div class="img-placeholder">
+                   <div class="img-placeholder">
+                     <img src="images/RDX/RDX-  Raptor VAD‑BL.png" class="img-fluid rounded shadow-sm"> 
+                </div>
             </div>
         </div>
     </div>
