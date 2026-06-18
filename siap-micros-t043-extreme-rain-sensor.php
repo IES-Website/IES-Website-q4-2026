@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#fff3cd;border:1px solid #ffc107;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#7a5800;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
     .cta-band{background:linear-gradient(135deg,#052c65 0%,#005baa 100%);padding:56px 0}
     .cta-band h2{color:#fff}.cta-band p{color:rgba(255,255,255,0.80)}
     .btn-cta-white{background:#fff;color:#052c65;font-weight:700;border:none;padding:12px 32px;border-radius:6px;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
@@ -37,7 +38,7 @@
                 <li class="breadcrumb-item active">t043 TP/TPUW</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> SIAP+MICROS</span>
+        <span class="partner-badge"><i class="bi bi-building"></i> Precipitation Sensor</span>
         <h1 class="mb-3">Extreme Climate Precipitation Sensor</h1>
         <p class="lead">Precision snow and precipitation measurement for extreme climates — mountain, arctic and harsh-environment monitoring.</p>
     </div>
@@ -54,7 +55,10 @@
                 <ul class="feature-list"><li>Designed for extreme winter and mountain environments</li><li>High measurement accuracy in snow and mixed precipitation</li><li>Reliable long-term performance in harsh climates</li><li>Supports both snow water equivalent and liquid precipitation</li></ul>
             </div>
             <div class="col-lg-6">
-                <div class="img-placeholder"><i class="bi bi-image"></i><span>Insert product image here</span><small>Replace with: &lt;img src="/images/products/siap-t043-extreme-rain-sensor.jpg"&gt;</small></div>
+                <div class="img-placeholder">
+                   <div class="img-placeholder">
+                     <img src="images/Siap-Micros/SIAP+MICROS- t043.png" class="img-fluid rounded shadow-sm"> 
+                </div>
             </div>
         </div>
     </div>
