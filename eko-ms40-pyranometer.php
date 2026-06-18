@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#fff8e1;border:1px solid #d97706;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#7a4000;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
     .cta-band{background:linear-gradient(135deg,#5a3000 0%,#d97706 100%);padding:56px 0}
     .cta-band h2{color:#fff}.cta-band p{color:rgba(255,255,255,0.80)}
     .btn-cta-white{background:#fff;color:#5a3000;font-weight:700;border:none;padding:12px 32px;border-radius:6px;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
@@ -37,7 +38,7 @@
                 <li class="breadcrumb-item active">MS-40</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> EKO Instruments</span>
+        <span class="partner-badge"><i class="bi bi-building"></i>Pyranometer</span>
         <h1 class="mb-3">MS-40 Pyranometer – Cost-Effective Solar Sensor</h1>
         <p class="lead">Affordable, reliable solar radiation monitoring — ISO Class C performance for basic and distributed applications.</p>
     </div>
@@ -54,7 +55,10 @@
                 <ul class="feature-list"><li>Budget-friendly solution for distributed networks</li><li>Reliable measurements for standard monitoring</li><li>Easy to install and maintain</li><li>Low operational cost for large-scale deployments</li></ul>
             </div>
             <div class="col-lg-6">
-                <div class="img-placeholder"><i class="bi bi-image"></i><span>Insert product image here</span><small>Replace with: &lt;img src="/images/products/eko-ms40-pyranometer.jpg"&gt;</small></div>
+                <div class="img-placeholder">
+                   <div class="img-placeholder">
+                     <img src=" images/Eko/EKO-MS40S.png " class="img-fluid rounded shadow-sm">
+                </div>
             </div>
         </div>
     </div>
