@@ -19,8 +19,9 @@
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#e8f0fe;border:1px solid #0d6efd;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#0d3ba3;margin-bottom:16px}
     .portable-badge{display:inline-flex;align-items:center;gap:8px;background:#d4edda;border:1px solid #28a745;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#155724;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
 
     /* Parameter cards */
     .param-card{background:#fff;border-radius:10px;box-shadow:0 3px 16px rgba(0,50,100,0.09);padding:22px 20px;height:100%;border-top:4px solid #0055a5;transition:transform 0.22s,box-shadow 0.22s}
@@ -69,7 +70,7 @@
             </ol>
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
-            <span class="partner-badge"><i class="bi bi-building"></i> Optical Scientific Inc. (OSI)</span>
+            <span class="partner-badge"><i class="bi bi-building">EWS Station</i> </span>
             <span class="portable-badge"><i class="bi bi-backpack2-fill"></i> Portable — Deploy Anywhere</span>
         </div>
         <h1 class="mb-3">HazMet100 Portable SAM</h1>
@@ -100,9 +101,8 @@
             <div class="col-lg-6">
                 <!-- Replace with: <img src="/images/products/osi-hazmet100.jpg" class="img-fluid rounded shadow-sm"> -->
                 <div class="img-placeholder">
-                    <i class="bi bi-image"></i>
-                    <span>Insert product image here</span>
-                    <small>Replace with: &lt;img src="/images/products/osi-hazmet100.jpg"&gt;</small>
+                     <div class="img-placeholder">
+                     <img src=" images/Osi/OSI-HazMET100.png" class="img-fluid rounded shadow-sm">
                 </div>
             </div>
         </div>
@@ -124,7 +124,7 @@
                 <h5>Wind Speed</h5>
                 <span class="param-tech">Ultrasonic</span>
                 <div class="param-range">0 – 90 mph</div>
-                <p>No moving parts — reliable measurement in rain, dust and extreme conditions. Covers tropical storm wind speeds for emergency response use.</p>
+                <p>Reliable measurement in rain, dust and extreme conditions. Covers tropical storm wind speeds for emergency response use.</p>
             </div>
 
             <div class="param-card">
