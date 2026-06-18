@@ -43,7 +43,7 @@
                 <li class="breadcrumb-item active">AirLink AQ</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Davis Instruments</span>
+        <span class="partner-badge"><i class="bi bi-building"></i>Air Quality Station</span>
         <h1 class="mb-3">AirLink PM2.5 Air Quality Monitor</h1>
         <p class="lead">Real-Time Indoor &amp; Outdoor Air Quality — compact, IoT-ready, and ideal for schools, smart buildings and public awareness programs.</p>
     </div>
