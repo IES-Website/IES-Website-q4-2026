@@ -381,7 +381,7 @@
                 <div class="product-card-body">
                     <span class="product-tag">Agricultural Station</span>
                     <h4>Leaf &amp; Soil Station</h4>
-                    <p>Measures soil temperature, soil moisture and leaf wetness — critical parameters for disease risk modelling, irrigation scheduling and crop management. Compatible with Vantage [...]
+                    <p>Measures soil temperature, soil moisture and leaf wetness — critical parameters for disease risk modelling, irrigation scheduling and crop management.
                 </div>
                 <div class="product-card-footer">
                     <span class="partner-name">Davis Instruments</span>
