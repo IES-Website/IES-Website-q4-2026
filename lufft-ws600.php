@@ -215,6 +215,7 @@
                 <h2>Where the WS600 Is Used</h2>
                 <p class="text-muted mt-3 mb-4">The WS600's six-in-one design and no-moving-parts construction make it the go-to compact sensor across a wide range of monitoring applications.</p>
                 <div class="mb-4">
+                    <span class="app-chip"><i class="bi bi-sign-turn-right"></i> Railways</span>
                     <span class="app-chip"><i class="bi bi-buildings"></i> Smart Cities</span>
                     <span class="app-chip"><i class="bi bi-sign-turn-right"></i> Road &amp; RWIS Networks</span>
                     <span class="app-chip"><i class="bi bi-airplane"></i> Aviation AWOS</span>
@@ -235,7 +236,7 @@
                             <li>Compatible with Lufft VS2k visibility sensor via shared UMB bus</li>
                             <li>Pairs with NIRS31-UMB road condition sensor for complete RWIS</li>
                             <li>Modbus, SDI-12 and analogue outputs available</li>
-                            <li>Data feeds directly into IES WebGIS geospatial display</li>
+                            <li>Data feeds directly into geospatial display</li>
                         </ul>
                     </div>
                 </div>
