@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#d4edda;border:1px solid #28a745;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#155724;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
     .cta-band{background:linear-gradient(135deg,#0d3b1e 0%,#1a6b35 100%);padding:56px 0}
     .cta-band h2{color:#fff}.cta-band p{color:rgba(255,255,255,0.80)}
     .btn-cta-white{background:#fff;color:#0d3b1e;font-weight:700;border:none;padding:12px 32px;border-radius:6px;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
@@ -34,11 +35,11 @@
                 <li class="breadcrumb-item"><a href="index.php">Home</a></li>
                 <li class="breadcrumb-item"><a href="instruments-and-sensors.php">Instruments &amp; Sensors</a></li>
                 <li class="breadcrumb-item"><a href="info-electronics-systems-Featued-Products.php">Solutions by Application</a></li>
-                <li class="breadcrumb-item active">SONI Snow Sensor</li>
+                <li class="breadcrumb-item active">Snow Sensor</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Lufft</span>
-        <h1 class="mb-3">SONI Ultrasonic Snow Depth Sensor</h1>
+        <span class="partner-badge"><i class="bi bi-building"></i> Snow Depth Sensor</span>
+        <h1 class="mb-3">SHM 31 Snow Depth Sensor</h1>
         <p class="lead">Reliable, maintenance-free snow depth measurement — no moving parts, high precision, proven in the most extreme winter environments.</p>
     </div>
 </section>
@@ -47,8 +48,9 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-6">
                 <span class="sec-label">Overview</span>
-                <h2>SONI Ultrasonic Snow Depth Sensor</h2>
-                <div class="overview-highlight mb-4">SONI delivers <strong>reliable snow depth measurements in extreme winter environments</strong> with maintenance-free ultrasonic technology. With no moving parts and automatic temperature compensation, it provides long-term accuracy wherever snow monitoring matters most.</div>
+                <h2>SHM 31 Snow Depth Sensor</h2>
+                <div class="overview-highlight mb-4">Lufft delivers <strong>accurate reliable snow depth measurements in extreme winter environments</strong> with maintenance-free laser-based, optoelectronic technology. 
+                    The sensor provides long-term millimetre-precise measurement of layers of snow – regardless of prevailing weather conditions.</div>
                 <h5 style="color:#052c65;font-weight:700;margin-bottom:12px;">Key Benefits</h5>
                 <ul class="feature-list">
                     <li>No moving parts — fully maintenance-free operation</li>
@@ -58,7 +60,10 @@
                 </ul>
             </div>
             <div class="col-lg-6">
-                <div class="img-placeholder"><i class="bi bi-image"></i><span>Insert product image here</span><small>Replace with: &lt;img src="/images/products/lufft-soni.jpg"&gt;</small></div>
+                <div class="img-placeholder">
+                    <div class="img-placeholder">
+                 <img src=" images/Lufft/Lufft-SHM 30_31.png " class="img-fluid rounded shadow-sm">
+                </div>
             </div>
         </div>
     </div>
@@ -88,7 +93,9 @@
                     <div class="card text-center" style="padding:22px;"><div class="card-icon"><i class="bi bi-mountain" style="font-size:36px;color:#1a6b35;"></i></div><h3 style="font-size:.95rem;">Alpine Monitoring</h3><p style="font-size:.84rem;">Continuous snow depth at remote mountain stations.</p></div>
                     <div class="card text-center" style="padding:22px;"><div class="card-icon"><i class="bi bi-snow2" style="font-size:36px;color:#1a6b35;"></i></div><h3 style="font-size:.95rem;">Ski Resorts</h3><p style="font-size:.84rem;">Real-time snow depth for operations and guest information.</p></div>
                     <div class="card text-center" style="padding:22px;"><div class="card-icon"><i class="bi bi-broadcast" style="font-size:36px;color:#1a6b35;"></i></div><h3 style="font-size:.95rem;">Weather Stations</h3><p style="font-size:.84rem;">Automated snow reporting for meteorological networks.</p></div>
-                    <div class="card text-center" style="padding:22px;"><div class="card-icon"><i class="bi bi-exclamation-triangle" style="font-size:36px;color:#1a6b35;"></i></div><h3 style="font-size:.95rem;">Avalanche Warning</h3><p style="font-size:.84rem;">Snow accumulation data for avalanche risk assessment systems.</p></div>
+                    <div class="card text-center" style="padding:22px;"><div class="card-icon"><i class="bi bi-exclamation-triangle" style="font-size:36px;color:#1a6b35;"></i></div><h3 style="font-size:.95rem;">Avalanche Warning</h3><p style="font-size:.84rem;">Snow accumulation data for avalanche risk assessment systems.</p>
+                    <div class="card text-center" style="padding:22px;"><div class="card-icon"><i class="bi bi-exclamation-triangle" style="font-size:36px;color:#1a6b35;"></i></div><h3 style="font-size:.95rem;">Road Weather Monitoring </h3><p style="font-size:.84rem;"> Can provide the necessary signals when snow and ice needs removing from roadways</p>
+                    </div>
                 </div>
             </div>
         </div>
