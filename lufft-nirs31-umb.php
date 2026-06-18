@@ -80,7 +80,7 @@
             <div class="col-lg-6">
               
                 <div class="img-placeholder">
-                    <i class="bi bi-image"></i>
+                   
                     <div class="img-placeholder">
                      <img src=" images/Lufft/Lufft-NIRS31.png " class="img-fluid rounded shadow-sm">
                 </div>
