@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#fff8e1;border:1px solid #d97706;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#7a4000;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+     .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+     .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+     .img-placeholder img { width: 100%; height: 100%; display: block;}
 
     /* ISO badge */
     .iso-badge{display:inline-flex;align-items:center;gap:8px;background:#fff8e1;border:1.5px solid #d97706;border-radius:6px;padding:8px 16px;font-size:.82rem;font-weight:700;color:#7a4000;margin-top:12px}
@@ -54,9 +55,10 @@
                 <li class="breadcrumb-item active">MS-57</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> EKO Instruments</span>
+        <span class="partner-badge"><i class="bi bi-building"></i>Pyrheliometer</span>
         <h1 class="mb-3">MS-57 Pyrheliometer</h1>
-        <p class="lead">Secondary standard pyrheliometer for direct normal irradiance (DNI) measurement — NMI-traceable calibration, sub-second response time and 200–4000 nm spectral range for the most demanding solar research and energy applications.</p>
+        <p class="lead">Pyrheliometer for direct normal irradiance (DNI) measurement — NMI-traceable calibration, sub-second response time and 200–4000 nm spectral range for the most demanding solar 
+            research and energy applications.</p>
     </div>
 </section>
 
@@ -82,11 +84,9 @@
                 <span class="iso-badge"><i class="bi bi-patch-check-fill"></i> WMO Secondary Standard Class — ISO 9060</span>
             </div>
             <div class="col-lg-6">
-                <!-- Replace with: <img src="/images/products/eko-ms57-pyrheliometer.jpg" class="img-fluid rounded shadow-sm"> -->
                 <div class="img-placeholder">
-                    <i class="bi bi-image"></i>
-                    <span>Insert product image here</span>
-                    <small>Replace with: &lt;img src="/images/products/eko-ms57-pyrheliometer.jpg"&gt;</small>
+                    <div class="img-placeholder">
+                     <img src=" images/Eko/EKO-MS-57SH.png " class="img-fluid rounded shadow-sm">
                 </div>
             </div>
         </div>
