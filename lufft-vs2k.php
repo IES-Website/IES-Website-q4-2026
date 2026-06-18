@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#d4edda;border:1px solid #28a745;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#155724;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
     /* Visibility range indicator */
     .range-bar{background:#eafaf0;border-radius:10px;padding:20px 24px;border:1px solid #b2dfc8;margin-top:16px}
     .range-bar .range-label{font-size:.78rem;font-weight:700;color:#0a4020;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px;display:block}
@@ -48,9 +49,9 @@
                 <li class="breadcrumb-item active">VS2k</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Lufft</span>
+        <span class="partner-badge"><i class="bi bi-building"></i> Visibility Sensor</span>
         <h1 class="mb-3">VS2k Visibility Sensor</h1>
-        <p class="lead">Compact, forward-scatter visibility measurement up to 2 km — reliable present weather detection for aviation, road safety and meteorological observation networks.</p>
+        <p class="lead">Compact, forward-scatter visibility measurement up to 2 km — reliable present weather detection for road and rail safety and meteorological observation networks.</p>
     </div>
 </section>
 
@@ -81,9 +82,8 @@
             <div class="col-lg-6">
                 <!-- Replace with: <img src="/images/products/lufft-vs2k.jpg" class="img-fluid rounded shadow-sm"> -->
                 <div class="img-placeholder">
-                    <i class="bi bi-image"></i>
-                    <span>Insert product image here</span>
-                    <small>Replace with: &lt;img src="/images/products/lufft-vs2k.jpg"&gt;</small>
+                 <div class="img-placeholder">
+                 <img src=" images/Lufft/Lufft-VS2k.png" class="img-fluid rounded shadow-sm">
                 </div>
             </div>
         </div>
@@ -152,6 +152,10 @@
                 <h3>Meteorological Networks</h3>
                 <p>Compact form factor and UMB interface make the VS2k easy to add to existing AWS installations, providing the visibility and present weather parameters required for WMO observation standards.</p>
             </div>
+             <div class="card-icon"><i class="bi bi-airplane" style="font-size:45px;color:#1a6b35;"></i></div>
+                <h3>Marine</h3>
+                <p>Integrates into Weather Station Systems to provide continuous visibility and present weather data for marine safety.</p>
+            </div>
         </div>
 
         <div class="row g-4 mt-2">
@@ -166,7 +170,7 @@
                             <li>Pairs directly with Lufft WS800 and WS600 compact sensors</li>
                             <li>Compatible with standard RWIS and AWS data acquisition systems</li>
                             <li>Data available via Modbus, SDI-12 and analogue outputs</li>
-                            <li>Integrates into IES WebGIS geospatial display</li>
+                            <li>Integrates into geospatial display</li>
                         </ul>
                     </div>
                 </div>
