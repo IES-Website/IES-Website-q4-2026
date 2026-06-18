@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#e0f4f7;border:1px solid #087990;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#004d5e;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
     .cta-band{background:linear-gradient(135deg,#004d5e 0%,#087990 100%);padding:56px 0}
     .cta-band h2{color:#fff}.cta-band p{color:rgba(255,255,255,0.80)}
     .btn-cta-white{background:#fff;color:#004d5e;font-weight:700;border:none;padding:12px 32px;border-radius:6px;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
@@ -37,7 +38,7 @@
                 <li class="breadcrumb-item active">G2201-i</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Picarro</span>
+        <span class="partner-badge"><i class="bi bi-building"></i> Isotopic Gas Analyzer</span>
         <h1 class="mb-3">G2201-i Isotopic Gas Analyzer</h1>
         <p class="lead">Detailed isotopic analysis of methane and CO₂ — supporting advanced carbon cycle and climate research.</p>
     </div>
@@ -54,8 +55,9 @@
                 <ul class="feature-list"><li>Isotopic measurement of CO₂ and CH₄</li><li>High precision ppb-level isotope analysis</li><li>Ideal for source attribution and carbon cycle research</li><li>Continuous unattended field deployment capability</li></ul>
             </div>
             <div class="col-lg-6">
-                <div class="img-placeholder"><i class="bi bi-image"></i><span>Insert product image here</span><small>Replace with: &lt;img src="/images/products/picarro-g2201i-analyzer.jpg"&gt;</small></div>
-            </div>
+                <div class="img-placeholder">
+                   <div class="img-placeholder">
+                         <img src="images/Picarro/Picarro-G2201.png" class="img-fluid rounded shadow-sm">
         </div>
     </div>
 </section>
