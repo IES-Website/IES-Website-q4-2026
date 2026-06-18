@@ -21,8 +21,9 @@
     .spec-table tr:last-child td { border-bottom: none; }
     .spec-table tr:nth-child(even) td { background: #f4f8fc; }
     .partner-badge { display: inline-flex; align-items: center; gap: 8px; background: #fff3cd; border: 1px solid #ffc107; border-radius: 6px; padding: 7px 14px; font-size: 0.82rem; font-weight: 700; color: #7a5800; margin-bottom: 16px; }
-    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: 2px dashed #87b8d8; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
-    .img-placeholder i { font-size: 2.5rem; color: #87b8d8; }
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
     .cta-band { background: linear-gradient(135deg, #052c65 0%, #005baa 100%); padding: 56px 0; }
     .cta-band h2 { color: #fff; }
     .cta-band p { color: rgba(255,255,255,0.80); }
@@ -42,7 +43,7 @@
                 <li class="breadcrumb-item active">Vantage Pro2</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Davis Instruments</span>
+        <span class="partner-badge"><i class="bi bi-building"></i> Field Grade Weather Station</span>
         <h1 class="mb-3">Vantage Pro2 Weather Station</h1>
         <p class="lead">Professional Weather Monitoring — accurate, rugged, and trusted across global deployments for agriculture, research, and municipal use.</p>
     </div>
@@ -66,11 +67,11 @@
                 </ul>
             </div>
             <div class="col-lg-6">
-                <!-- Replace this div with <img src="/images/products/davis-vantage-pro2.jpg" class="img-fluid rounded shadow-sm"> -->
+               <!-- Replace this div  with <img src="/images/products/davis-vantage-pro2.jpg" class="img-fluid rounded shadow-sm"> -->
                 <div class="img-placeholder">
-                    <i class="bi bi-image"></i>
-                    <span>Insert product image here</span>
-                    <small>Replace with: &lt;img src="/images/products/davis-vantage-pro2.jpg"&gt;</small>
+                    <div class="img-placeholder">
+                    
+                     <img src="images/Davis-Instruments/Davis-6252M.png" class="img-fluid rounded shadow-sm">
                 </div>
             </div>
         </div>
