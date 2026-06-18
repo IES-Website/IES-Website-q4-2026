@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#d4edda;border:1px solid #28a745;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#155724;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
     .cta-band{background:linear-gradient(135deg,#0d3b1e 0%,#1a6b35 100%);padding:56px 0}
     .cta-band h2{color:#fff}.cta-band p{color:rgba(255,255,255,0.80)}
     .btn-cta-white{background:#fff;color:#0d3b1e;font-weight:700;border:none;padding:12px 32px;border-radius:6px;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
@@ -37,7 +38,7 @@
                 <li class="breadcrumb-item active">CHM Ceilometer</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Lufft</span>
+        <span class="partner-badge"><i class="bi bi-building"></i>ceilometer</span>
         <h1 class="mb-3">CHM Cloud Height Sensor</h1>
         <p class="lead">High-performance LIDAR-based ceilometer — accurate cloud base detection, aerosol profiling and atmospheric boundary layer monitoring.</p>
     </div>
@@ -58,7 +59,10 @@
                 </ul>
             </div>
             <div class="col-lg-6">
-                <div class="img-placeholder"><i class="bi bi-image"></i><span>Insert product image here</span><small>Replace with: &lt;img src="/images/products/lufft-chm-ceilometer.jpg"&gt;</small></div>
+                <div class="img-placeholder">
+                    <div class="img-placeholder">
+                         <img src="images/Lufft/Lufft-CHM 8K _ 15.png " class="img-fluid rounded shadow-sm">
+                </div>
             </div>
         </div>
     </div>
