@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f5f0ff}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#f0ebff;border:1px solid #6f42c1;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#3d1f8c;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#ede8f8 0%,#d4c5f0 100%);border:2px dashed #9b7fd4;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#7a5ab5;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#9b7fd4}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
 
     /* Interface cards */
     .iface-card{background:#fff;border-radius:10px;box-shadow:0 3px 16px rgba(60,30,120,0.09);padding:22px 20px;height:100%;border-top:4px solid #5c3d99;transition:transform 0.22s,box-shadow 0.22s}
@@ -64,7 +65,7 @@
             </ol>
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
-            <span class="partner-badge"><i class="bi bi-building"></i> SIAP+MICROS</span>
+            <span class="partner-badge"><i class="bi bi-building"></i> Datalogger</span>
         </div>
         <h1 class="mb-3">e021 MegaSUM Datalogger</h1>
         <p class="lead">A high-performance 32-bit datalogger built for demanding environmental monitoring networks — combining a Cortex-M4 processor, flexible multi-protocol connectivity and industrial-grade ruggedness for reliable operation across the harshest field conditions.</p>
@@ -94,9 +95,8 @@
             <div class="col-lg-6">
                 <!-- Replace with: <img src="/images/products/siap-micros-e021-megasum.jpg" class="img-fluid rounded shadow-sm"> -->
                 <div class="img-placeholder">
-                    <i class="bi bi-image"></i>
-                    <span>Insert product image here</span>
-                    <small>Replace with: &lt;img src="/images/products/siap-micros-e021-megasum.jpg"&gt;</small>
+                   <div class="img-placeholder">
+                     <img src="images/Siap-Micros/SIAP+MICROS-e021-MegaSUM.png" class="img-fluid rounded shadow-sm">
                 </div>
             </div>
         </div>
