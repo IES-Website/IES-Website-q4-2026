@@ -21,8 +21,9 @@
     .spec-table tr:last-child td { border-bottom: none; }
     .spec-table tr:nth-child(even) td { background: #f4f8fc; }
     .partner-badge { display: inline-flex; align-items: center; gap: 8px; background: #d4edda; border: 1px solid #28a745; border-radius: 6px; padding: 7px 14px; font-size: 0.82rem; font-weight: 700; color: #155724; margin-bottom: 16px; }
-    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: 2px dashed #87b8d8; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
-    .img-placeholder i { font-size: 2.5rem; color: #87b8d8; }
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
 
     /* Road condition state chips */
     .state-chip { display: inline-flex; align-items: center; gap: 7px; border-radius: 8px; padding: 8px 16px; font-size: 0.84rem; font-weight: 700; margin: 5px 4px; }
@@ -51,7 +52,7 @@
                 <li class="breadcrumb-item active">NIRS31-UMB</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Lufft</span>
+        <span class="partner-badge"><i class="bi bi-building"></i> road Condition Sensor</span>
         <h1 class="mb-3">NIRS31-UMB Road Condition Sensor</h1>
         <p class="lead">Non-intrusive near-infrared road condition sensing — precise surface state detection without contact with the road surface, for highways, bridges and critical infrastructure.</p>
     </div>
@@ -77,11 +78,11 @@
                 </ul>
             </div>
             <div class="col-lg-6">
-                <!-- Replace with: <img src="/images/products/lufft-nirs31-umb.jpg" class="img-fluid rounded shadow-sm"> -->
+              
                 <div class="img-placeholder">
                     <i class="bi bi-image"></i>
-                    <span>Insert product image here</span>
-                    <small>Replace with: &lt;img src="/images/products/lufft-nirs31-umb.jpg"&gt;</small>
+                    <div class="img-placeholder">
+                     <img src=" images/Lufft/Lufft-NIRS31.png " class="img-fluid rounded shadow-sm">
                 </div>
             </div>
         </div>
