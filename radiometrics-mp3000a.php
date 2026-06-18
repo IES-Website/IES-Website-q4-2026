@@ -18,8 +18,9 @@
     .spec-table tr:last-child td{border-bottom:none}
     .spec-table tr:nth-child(even) td{background:#f4f8fc}
     .partner-badge{display:inline-flex;align-items:center;gap:8px;background:#f3eeff;border:1px solid #6f42c1;border-radius:6px;padding:7px 14px;font-size:.82rem;font-weight:700;color:#3d1b7a;margin-bottom:16px}
-    .img-placeholder{width:100%;border-radius:10px;background:linear-gradient(135deg,#dce8f0 0%,#b8d9ee 100%);border:2px dashed #87b8d8;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:340px;color:#5a87a8;font-size:.88rem;gap:10px}
-    .img-placeholder i{font-size:2.5rem;color:#87b8d8}
+    .img-placeholder { width: 100%; border-radius: 10px; background: linear-gradient(135deg, #dce8f0 0%, #b8d9ee 100%); border: none; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 340px; color: #5a87a8; font-size: 0.88rem; gap: 10px; }
+    .img-placeholder i { font-size: 2.5rem; color: #87b8d8;}
+    .img-placeholder img { width: 100%; height: 100%; display: block;}
     .cta-band{background:linear-gradient(135deg,#3a1880 0%,#6f42c1 100%);padding:56px 0}
     .cta-band h2{color:#fff}.cta-band p{color:rgba(255,255,255,0.80)}
     .btn-cta-white{background:#fff;color:#3a1880;font-weight:700;border:none;padding:12px 32px;border-radius:6px;transition:background .2s,color .2s;text-decoration:none;display:inline-block}
@@ -37,7 +38,7 @@
                 <li class="breadcrumb-item active">MP-3000A</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Radiometrics</span>
+        <span class="partner-badge"><i class="bi bi-building"></i> Radiometer</span>
         <h1 class="mb-3">MP-3000A Microwave Radiometer – Atmospheric Profiler</h1>
         <p class="lead">Continuous vertical temperature profiling up to 10 km — improving weather forecasting accuracy without radiosondes.</p>
     </div>
@@ -51,10 +52,13 @@
                 <h2>MP-3000A Microwave Radiometer – Atmospheric Profiler</h2>
                 <div class="overview-highlight mb-4">The MP-3000A delivers <strong>continuous vertical atmospheric temperature profiling</strong> up to 10 km altitude, improving weather forecasting accuracy. Operating 24/7 without balloon launches, it provides high-resolution sounding data for NWP assimilation and research.</div>
                 <h5 style="color:#052c65;font-weight:700;margin-bottom:12px;">Key Benefits</h5>
-                <ul class="feature-list"><li>Continuous atmospheric profiling — no radiosondes required</li><li>High vertical resolution 50–100 m</li><li>Real-time measurements for NWP data assimilation</li><li>24/7 unattended automated operation</li></ul>
+                <ul class="feature-list"><li>Continuous atmospheric profiling</li><li>High vertical resolution 50–100 m</li><li>Real-time measurements for NWP data assimilation</li><li>24/7 unattended automated operation</li></ul>
             </div>
             <div class="col-lg-6">
-                <div class="img-placeholder"><i class="bi bi-image"></i><span>Insert product image here</span><small>Replace with: &lt;img src="/images/products/radiometrics-mp3000a.jpg"&gt;</small></div>
+                <div class="img-placeholder">
+                    <div class="img-placeholder">
+                     <img src="images/RDX/RDX- MP‑3000A.png" class="img-fluid rounded shadow-sm">
+                </div>
             </div>
         </div>
     </div>
