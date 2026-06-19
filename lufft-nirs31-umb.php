@@ -52,7 +52,7 @@
                 <li class="breadcrumb-item active">NIRS31-UMB</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> road Condition Sensor</span>
+        <span class="partner-badge"><i class="bi bi-building"></i> Road Condition Sensor</span>
         <h1 class="mb-3">NIRS31-UMB Road Condition Sensor</h1>
         <p class="lead">Non-intrusive near-infrared road condition sensing — precise surface state detection without contact with the road surface, for highways, bridges and critical infrastructure.</p>
     </div>
