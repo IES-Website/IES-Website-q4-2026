@@ -39,6 +39,7 @@
             </ol>
         </nav>
         <span class="partner-badge"><i class="bi bi-building"></i> Radar Wind Profiler</span>
+        <span class="partner-badge"><i class="bi bi-building">Raptor </i> </span>
         <h1 class="mb-3">XBS BL Radar Wind Profiler – Boundary Layer Wind Measurement</h1>
         <p class="lead">Continuous vertical wind profiling within the atmospheric boundary layer — for forecasting, aviation safety and environmental monitoring.</p>
     </div>
