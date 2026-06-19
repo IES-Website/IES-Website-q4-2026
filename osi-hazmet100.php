@@ -70,7 +70,7 @@
             </ol>
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
-            <span class="partner-badge"><i class="bi bi-building">EWS Station</i> </span>
+            <span class="partner-badge"><i class="bi bi-building">Tactical EWS Station</i> </span>
             <span class="portable-badge"><i class="bi bi-backpack2-fill"></i> Portable — Rapid Response</span>
         </div>
         <h1 class="mb-3">HazMet100 Portable SAM</h1>
@@ -272,7 +272,7 @@
             </div>
             <div class="card">
                 <div class="card-icon"><i class="bi bi-fire" style="font-size:45px;color:#0055a5;"></i></div>
-                <h3>Wildfire Operations</h3>
+                <h3>Tactical Wildfire Operations</h3>
                 <p>Deploy at the fire perimeter or in advance of a fire front to track wind shifts and atmospheric conditions that drive fire behaviour and crew safety decisions.</p>
             </div>
             <div class="card">
