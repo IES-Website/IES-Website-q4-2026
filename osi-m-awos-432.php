@@ -62,14 +62,14 @@
         <nav aria-label="breadcrumb" class="mb-3">
             <ol class="breadcrumb mb-0" style="background:transparent;padding:0;">
                 <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-                <li class="breadcrumb-item"><a href="instruments-and-sensors.php">Instruments &amp; Sensors</a></li>
-                <li class="breadcrumb-item"><a href="info-electronics-systems-Featued-Products.php">Solutions by Application</a></li>
+                <li class="breadcrumb-item"><a href="instruments-and-sensors.php">Applications</a></li>
+                <li class="breadcrumb-item"><a href="info-electronics-systems-Featued-Products4.php">Featured Products</a></li>
                 <li class="breadcrumb-item active">M-AWOS-432</li>
             </ol>
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
             <span class="partner-badge"><i class="bi bi-building"></i> AWOS</span>
-            <span class="cert-badge"><i class="bi bi-patch-check-fill"></i> ICAO & Transport Canada compliant</span>
+            <span class="cert-badge"><i class="bi bi-patch-check-fill"></i> FAA Advisory Circular (AC) & Transport Canada (CAR 804) compliant</span>
         </div>
         <h1 class="mb-3">M-AWOS-432 Aviation Weather Observation System</h1>
         <p class="lead">A fully integrated, aviation-grade automated weather observation system — delivering FAA and ICAO compliant measurements of pressure, wind, temperature, humidity, visibility and present weather for airports and aerodromes of all sizes.</p>
@@ -88,7 +88,7 @@
                 </div>
                 <h5 style="color:#052c65;font-weight:700;margin-bottom:12px;">Key Benefits</h5>
                 <ul class="feature-list">
-                    <li>FAA and ICAO compliant — meets all aeronautical weather observation standards</li>
+                    <li> ICAO & Transport Canada compliant — meets all aeronautical weather observation standards</li>
                     <li>Full parameter suite in one integrated system — no multi-vendor complexity</li>
                     <li>Continuous 24/7 automated operation with no operator intervention</li>
                     <li>Aviation-grade visibility measurement from 20 ft to 10 miles</li>
@@ -98,9 +98,8 @@
                 </ul>
             </div>
             <div class="col-lg-6">
-                <!-- Replace with: <img src="/images/products/osi-m-awos-432.jpg" class="img-fluid rounded shadow-sm"> -->
-                <div class="img-placeholder">
-                  
+              
+                <div class="img-placeholder">   
               <div class="img-placeholder">
              <img src="images/Osi/OSI-MAWOS.png" class="img-fluid rounded shadow-sm">
 
@@ -257,11 +256,12 @@
         <h2 class="mb-3">Built to Aviation Standards</h2>
         <p class="text-muted mb-4" style="max-width:520px;margin:0 auto 24px;">The M-AWOS-432 meets the principal international standards governing aeronautical weather observation systems.</p>
         <div>
-            <span class="compliance-badge"><i class="bi bi-airplane-fill"></i> FAA Advisory Circulars</span>
-            <span class="compliance-badge"><i class="bi bi-globe-americas"></i> ICAO Annex 3</span>
+            <span class="compliance-badge"><i class="bi bi-airplane-fill"></i> FAA Advisory </span>
+             <span class="compliance-badge"><i class="bi bi-airplane-fill"></i> Transport Canada CAR</span>
+            <span class="compliance-badge"><i class="bi bi-globe-americas"></i> ICAO</span>
             <span class="compliance-badge"><i class="bi bi-cloud-sun"></i> WMO Present Weather Codes</span>
             <span class="compliance-badge"><i class="bi bi-file-earmark-text"></i> METAR / SPECI Reporting</span>
-            <span class="compliance-badge"><i class="bi bi-broadcast"></i> ATIS Compatible Output</span>
+            
         </div>
     </div>
 </section>
@@ -289,11 +289,7 @@
                 <h3>Military Airfields</h3>
                 <p>Ruggedized aviation-grade performance for military airfield applications requiring reliable operations across extreme temperature ranges and demanding environmental conditions.</p>
             </div>
-            <div class="card">
-                <div class="card-icon"><i class="bi bi-arrow-repeat" style="font-size:45px;color:#0055a5;"></i></div>
-                <h3>AWOS Modernization</h3>
-                <p>A drop-in replacement for legacy AWOS systems — delivering modern sensor technology, digital output formats and current FAA/ICAO compliance without requiring runway infrastructure changes.</p>
-            </div>
+           
         </div>
     </div>
 </section>

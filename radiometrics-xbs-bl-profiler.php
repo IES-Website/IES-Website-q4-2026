@@ -33,12 +33,13 @@
         <nav aria-label="breadcrumb" class="mb-3">
             <ol class="breadcrumb mb-0" style="background:transparent;padding:0;">
                 <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-                <li class="breadcrumb-item"><a href="instruments-and-sensors.php">Instruments &amp; Sensors</a></li>
-                <li class="breadcrumb-item"><a href="info-electronics-systems-Featued-Products.php">Solutions by Application</a></li>
+                <li class="breadcrumb-item"><a href="instruments-and-sensors.php">Applications</a></li>
+                <li class="breadcrumb-item"><a href="info-electronics-systems-Featued-Products4.php">Featured Products</a></li>
                 <li class="breadcrumb-item active">XBS BL</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Radiometrics</span>
+        <span class="partner-badge"><i class="bi bi-building"></i> Radar Wind Profiler</span>
+        <span class="partner-badge"><i class="bi bi-building">Raptor </i> </span>
         <h1 class="mb-3">XBS BL Radar Wind Profiler – Boundary Layer Wind Measurement</h1>
         <p class="lead">Continuous vertical wind profiling within the atmospheric boundary layer — for forecasting, aviation safety and environmental monitoring.</p>
     </div>

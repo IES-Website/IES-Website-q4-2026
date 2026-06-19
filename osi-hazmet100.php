@@ -64,14 +64,14 @@
         <nav aria-label="breadcrumb" class="mb-3">
             <ol class="breadcrumb mb-0" style="background:transparent;padding:0;">
                 <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-                <li class="breadcrumb-item"><a href="instruments-and-sensors.php">Instruments &amp; Sensors</a></li>
-                <li class="breadcrumb-item"><a href="info-electronics-systems-Featued-Products.php">Solutions by Application</a></li>
+                <li class="breadcrumb-item"><a href="instruments-and-sensors.php">Applications</a></li>
+                <li class="breadcrumb-item"><a href="info-electronics-systems-Featued-Products4.php">Featured Products</a></li>
                 <li class="breadcrumb-item active">HazMet100</li>
             </ol>
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
-            <span class="partner-badge"><i class="bi bi-building">EWS Station</i> </span>
-            <span class="portable-badge"><i class="bi bi-backpack2-fill"></i> Portable — Deploy Anywhere</span>
+            <span class="partner-badge"><i class="bi bi-building">Tactical EWS Station</i> </span>
+            <span class="portable-badge"><i class="bi bi-backpack2-fill"></i> Portable — Rapid Response</span>
         </div>
         <h1 class="mb-3">HazMet100 Portable SAM</h1>
         <p class="lead">A rugged, man-portable Station for Atmospheric Measurement — delivering GPS-tagged wind, temperature, humidity and pressure data wherever conditions demand immediate, on-the-spot meteorological intelligence.</p>
@@ -272,7 +272,7 @@
             </div>
             <div class="card">
                 <div class="card-icon"><i class="bi bi-fire" style="font-size:45px;color:#0055a5;"></i></div>
-                <h3>Wildfire Operations</h3>
+                <h3>Tactical Wildfire Operations</h3>
                 <p>Deploy at the fire perimeter or in advance of a fire front to track wind shifts and atmospheric conditions that drive fire behaviour and crew safety decisions.</p>
             </div>
             <div class="card">
