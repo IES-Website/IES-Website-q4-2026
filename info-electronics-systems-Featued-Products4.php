@@ -943,7 +943,7 @@
                 <span class="sec-label">Atmospheric Profiling</span>
                 <h2 class="mb-1">Radiometrics Corporation (RDX)</h2>
                 <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
-                    World-leading top-tier manufacturer of microwave radiometers and RAPTOR radar wind profilers for boundary layer and tropospheric atmospheric profiling — used by military, aviation and meteorological organizations globally.
+                    World-leading top-tier manufacturer of microwave radiometers and RAPTOR radar wind profilers for boundary layer and tropospheric atmospheric profiling — used by military, aviation, research departments and meteorological organizations globally.
                 </p>
             </div>
         </div>
