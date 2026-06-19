@@ -215,7 +215,7 @@
             </ol>
         </nav>
         <h1 class="mb-3">Featured Products</h1>
-        <p class="lead">Instruments and sensors, covering meteorology, hydrometeorology, atmospheric profiling, solar radiation, air quality, ag‑horti applications, and early warning systems. </p>
+        <p class="lead">Instruments and sensors, covering meteorology, hydrometeorology, atmospheric profiling, solar radiation, air quality, agri/horti meteorology applications, and early warning systems. </p>
     </div>
 </section>
 
@@ -434,7 +434,7 @@
         <div class="mt-4 text-end">
             <a href="https://www.davisinstruments.com" target="_blank" rel="noopener"
                class="btn-enquire" style="font-size:0.88rem;">
-                <i class="bi bi-box-arrow-up-right"></i> Visit Davis Instruments Website
+                <i class="bi bi-box-arrow-up-right"></i> Download Davis Instruments Brochure
             </a>
         </div>
     </div>
@@ -555,7 +555,7 @@
         <div class="mt-4 text-end">
             <a href="https://www.lufft.com" target="_blank" rel="noopener"
                class="btn-enquire" style="font-size:0.88rem;">
-                <i class="bi bi-box-arrow-up-right"></i> Visit Lufft Website
+                <i class="bi bi-box-arrow-up-right"></i> Download Lufft Brochure
             </a>
         </div>
     </div>
@@ -680,7 +680,7 @@
                 <div class="mt-3 text-end">
                     <a href="https://www.opticalscientific.com" target="_blank" rel="noopener"
                        class="btn-enquire" style="font-size:0.88rem;">
-                        <i class="bi bi-box-arrow-up-right"></i> Visit OSI Website
+                        <i class="bi bi-box-arrow-up-right"></i> Download OSI Brochure
                     </a>
                 </div>
             </div>
@@ -804,7 +804,7 @@
                 <div class="mt-3 text-end">
                     <a href="https://www.eko-instruments.com" target="_blank" rel="noopener"
                        class="btn-enquire" style="font-size:0.88rem;">
-                        <i class="bi bi-box-arrow-up-right"></i> Visit EKO Instruments Website
+                        <i class="bi bi-box-arrow-up-right"></i> Download EKO Instruments Brochure
                     </a>
                 </div>
             </div>
@@ -1039,7 +1039,7 @@
                 <div class="mt-3 text-end">
                     <a href="https://www.radiometrics.com" target="_blank" rel="noopener"
                        class="btn-enquire" style="font-size:0.88rem;">
-                        <i class="bi bi-box-arrow-up-right"></i> Visit Radiometrics Website
+                        <i class="bi bi-box-arrow-up-right"></i> Download Radiometrics Brochure
                     </a>
                 </div>
             </div>
