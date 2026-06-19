@@ -678,7 +678,7 @@
                     </ul>
                 </div>
                 <div class="mt-3 text-end">
-                    <a href="https://www.opticalscientific.com" target="_blank" rel="noopener"
+                    <a href="Product-Brochures/IES-OSI-BrochureV3-2026-6-ENFR.pdf" target="_blank" rel="noopener"
                        class="btn-enquire" style="font-size:0.88rem;">
                         <i class="bi bi-box-arrow-up-right"></i> Download OSI Brochure
                     </a>
