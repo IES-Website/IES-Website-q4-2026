@@ -255,7 +255,7 @@
             <a class="partner-overview-card" href="#lufft">
                 <img src="/images/partners/lufft.jpg" alt="Lufft">
                 <h5>Lufft</h5>
-                <p>Precision climate sensors — Premium compact weather stations, road weather, visibility and ceilometer systems.</p>
+                <p>Precision sensors — Premium compact weather stations, road weather, visibility and ceilometer systems.</p>
             </a>
 
             <a class="partner-overview-card" href="#osi">
