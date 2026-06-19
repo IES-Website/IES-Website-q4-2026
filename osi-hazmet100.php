@@ -71,7 +71,7 @@
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
             <span class="partner-badge"><i class="bi bi-building">EWS Station</i> </span>
-            <span class="portable-badge"><i class="bi bi-backpack2-fill"></i> Portable — Deploy Anywhere</span>
+            <span class="portable-badge"><i class="bi bi-backpack2-fill"></i> Portable — Rapid Response</span>
         </div>
         <h1 class="mb-3">HazMet100 Portable SAM</h1>
         <p class="lead">A rugged, man-portable Station for Atmospheric Measurement — delivering GPS-tagged wind, temperature, humidity and pressure data wherever conditions demand immediate, on-the-spot meteorological intelligence.</p>
