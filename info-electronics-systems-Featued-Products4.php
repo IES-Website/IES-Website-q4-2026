@@ -432,7 +432,7 @@
         </div>
 
         <div class="mt-4 text-end">
-            <a href="https://www.davisinstruments.com" target="_blank" rel="noopener"
+            <a href="Product-Brochures/IES-Davis-AgS-BrochVT9.1-2025-12-1-ENFR.pdf" target="_blank" rel="noopener"
                class="btn-enquire" style="font-size:0.88rem;">
                 <i class="bi bi-box-arrow-up-right"></i> Download Davis Instruments Brochure
             </a>
@@ -802,7 +802,7 @@
                     </table>
                 </div>
                 <div class="mt-3 text-end">
-                    <a href="https://www.eko-instruments.com" target="_blank" rel="noopener"
+                    <a href="Product-Brochures/IES-Eko-BrochV2-2025-Q3-ENFR.pdf" target="_blank" rel="noopener"
                        class="btn-enquire" style="font-size:0.88rem;">
                         <i class="bi bi-box-arrow-up-right"></i> Download EKO Instruments Brochure
                     </a>
@@ -1037,7 +1037,7 @@
                     </div>
                 </div>
                 <div class="mt-3 text-end">
-                    <a href="https://www.radiometrics.com" target="_blank" rel="noopener"
+                    <a href="Product-Brochures/IES-RDX-V5-Q32025-ENFR.pdf" target="_blank" rel="noopener"
                        class="btn-enquire" style="font-size:0.88rem;">
                         <i class="bi bi-box-arrow-up-right"></i> Download Radiometrics Brochure
                     </a>
