@@ -307,7 +307,8 @@
                 <span class="sec-label">Weather Stations &amp; Sensors</span>
                 <h2 class="mb-1">Davis Instruments</h2>
                 <p class="text-muted mb-0" style="font-size:0.93rem; max-width:560px;">
-                    Manufacturer of field-grade weather stations, gateways and sensors for agriculture, horticulture, early warning systems and environmental monitoring.
+                    Manufacturer of field-grade weather stations, gateways and sensors for agriculture, horticulture, 
+					early warning systems, environmental monitoring, and pest management.
                 </p>
             </div>
         </div>
