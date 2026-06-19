@@ -38,7 +38,7 @@
                 <li class="breadcrumb-item active">CHM Ceilometer</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i>ceilometer</span>
+        <span class="partner-badge"><i class="bi bi-building"></i>Ceilometer</span>
         <h1 class="mb-3">CHM Cloud Height Sensor</h1>
         <p class="lead">High-performance LIDAR-based ceilometer — accurate cloud base detection, aerosol profiling and atmospheric boundary layer monitoring.</p>
     </div>
