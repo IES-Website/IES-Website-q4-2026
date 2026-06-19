@@ -69,7 +69,7 @@
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
             <span class="partner-badge"><i class="bi bi-building"></i> AWOS</span>
-            <span class="cert-badge"><i class="bi bi-patch-check-fill"></i> ICAO & Transport Canada compliant</span>
+            <span class="cert-badge"><i class="bi bi-patch-check-fill"></i> FAA Advisory Circular (AC) & Transport Canada (CAR 804) compliant</span>
         </div>
         <h1 class="mb-3">M-AWOS-432 Aviation Weather Observation System</h1>
         <p class="lead">A fully integrated, aviation-grade automated weather observation system — delivering FAA and ICAO compliant measurements of pressure, wind, temperature, humidity, visibility and present weather for airports and aerodromes of all sizes.</p>
