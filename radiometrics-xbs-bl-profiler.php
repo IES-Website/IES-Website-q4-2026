@@ -38,7 +38,7 @@
                 <li class="breadcrumb-item active">XBS BL</li>
             </ol>
         </nav>
-        <span class="partner-badge"><i class="bi bi-building"></i> Radiometrics</span>
+        <span class="partner-badge"><i class="bi bi-building"></i> Radar Wind Profiler</span>
         <h1 class="mb-3">XBS BL Radar Wind Profiler – Boundary Layer Wind Measurement</h1>
         <p class="lead">Continuous vertical wind profiling within the atmospheric boundary layer — for forecasting, aviation safety and environmental monitoring.</p>
     </div>
