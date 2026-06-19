@@ -38,7 +38,7 @@
         <nav aria-label="breadcrumb" class="mb-3">
             <ol class="breadcrumb mb-0" style="background:transparent; padding:0;">
                 <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-                <li class="breadcrumb-item"><a href="instruments-and-sensors.php">Instruments &amp; Sensors</a></li>
+                <li class="breadcrumb-item"><a href="instruments-and-sensors.php">Applications</a></li>
                 <li class="breadcrumb-item"><a href="info-electronics-systems-Featued-Products4.php">Featured Products</a></li>
                 <li class="breadcrumb-item active">AirLink AQ</li>
             </ol>
