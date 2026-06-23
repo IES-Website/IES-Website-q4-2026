@@ -32,14 +32,12 @@
     .btn-cta-white:hover { background: #00c8ff; color: #fff; }
     .btn-cta-outline { border: 2px solid rgba(255,255,255,0.7); color: #fff; font-weight: 600; background: transparent; padding: 11px 30px; border-radius: 6px; transition: all 0.2s; text-decoration: none; display: inline-block; }
     .btn-cta-outline:hover { background: #fff; color: #052c65; }
-     }
     .btn-enquire {
         display: inline-flex; align-items: center; gap: 6px;
         font-size: 0.82rem; font-weight: 700; color: #005baa;
         text-decoration: none; background: #eaf4fb;
         padding: 6px 14px; border-radius: 6px;
-        transition: all 0.2s; border: none;
-    }
+        transition: all 0.2s; border: none; }
     .btn-enquire:hover { background: #005baa; color: #fff; }
 </style>
 
