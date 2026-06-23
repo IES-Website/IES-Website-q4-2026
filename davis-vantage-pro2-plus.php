@@ -126,6 +126,12 @@
                 </div>
             </div>
         </div>
+        <div class="mt-4 text-end">
+            <a href="data-sheets/Davis-Wx-Stations-Data-Sheet-2026-6-22.pdf" target="_blank" rel="noopener"
+               class="btn-enquire" style="font-size:0.88rem;">
+                <i class="bi bi-box-arrow-up-right"></i> Download Davis Wx stations data sheet 
+            </a>
+        </div>
     </div>
 </section>
 
