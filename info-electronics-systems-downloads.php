@@ -370,13 +370,13 @@
                             </a>
                              <br><br>
                             <!-- FR Download -->
-    <a href="Corp-Brochures/IES-Projects-Profile of IES-Q12026-V2FR.pdf"
-       download="IES-Projects-Profile of IES-Q12026-V2FR.pdf"
-       style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#1565c0; text-decoration:none; background:#e3f2fd; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
-       onmouseover="this.style.background='#1565c0'; this.style.color='#fff';"
-       onmouseout="this.style.background='#e3f2fd'; this.style.color='#1565c0';">
-        <i class="bi bi-download"></i> FR Download
-    </a>
+                            <a href="Corp-Brochures/IES-Projects-Profile of IES-Q12026-V2FR.pdf"
+                           download="IES-Projects-Profile of IES-Q12026-V2FR.pdf"
+                           style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#1565c0; text-decoration:none; background:#e3f2fd; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                           onmouseover="this.style.background='#1565c0'; this.style.color='#fff';"
+                           onmouseout="this.style.background='#e3f2fd'; this.style.color='#1565c0';">
+                            <i class="bi bi-download"></i> FR Download
+                            </a>
                         </td>
                     </tr>
                       <!-- MH-ibf-EWS Download -->
@@ -466,11 +466,11 @@
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
                                 <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
-                                <span style="font-weight:600; color:#052c65;">Davis Instruments</span>
+                                <span style="font-weight:600; color:#052c65;">Eko Instruments</span>
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Equipment Partners</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q4 2025</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q3 2025</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <a href="Product-Product-Brochures/IES-Eko-BrochV2-2025-Q3-ENFR.pdf"
@@ -487,11 +487,11 @@
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
                                 <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
-                                <span style="font-weight:600; color:#052c65;">Davis Instruments</span>
+                                <span style="font-weight:600; color:#052c65;">Lufft Instruments</span>
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Equipment Partners</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q4 2025</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q3 2026</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <a href="Product-Brochures/IES-Lufft-BrochureV3-2026-6.pdf"
@@ -508,11 +508,11 @@
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
                                 <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
-                                <span style="font-weight:600; color:#052c65;">Davis Instruments</span>
+                                <span style="font-weight:600; color:#052c65;">OSI Instruments</span>
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Equipment Partners</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q4 2025</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q3 2026</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <a href="Product-Brochures/IES-OSI-BrochureV3-2026-6-ENFR.pdf"
@@ -529,11 +529,11 @@
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
                                 <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
-                                <span style="font-weight:600; color:#052c65;">Davis Instruments</span>
+                                <span style="font-weight:600; color:#052c65;">RDX Instruments</span>
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Equipment Partners</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q4 2025</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q3 2025</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <a href="Product-Brochures/IES-RDX-V5-Q32025-ENFR.pdf"
