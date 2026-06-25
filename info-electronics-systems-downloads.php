@@ -343,8 +343,8 @@
                         <th style="padding:14px 20px; font-weight:600; border:none;">Document</th>
                         <th style="padding:14px 20px; font-weight:600; border:none;">Category</th>
                         <th style="padding:14px 20px; font-weight:600; border:none;">Date</th>
-                        <th style="padding:14px 20px; font-weight:600; border:none;">Size</th>
                         <th style="padding:14px 20px; font-weight:600; border:none;">Language</th>
+                        <th style="padding:14px 20px; font-weight:600; border:none;">#</th>
                         <th style="padding:14px 20px; font-weight:600; border:none;"></th>
                     </tr>
                 </thead>
