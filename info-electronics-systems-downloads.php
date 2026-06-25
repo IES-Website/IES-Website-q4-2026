@@ -214,12 +214,14 @@
                         <a href="Corp-Brochures/IES-Doc-Corp-Summary-V4.2-2026-6-23-EN .pdf"
                            class="btn-download corp"
                            download="IESCorpSummaryV32026EN.pdf">
-                            <i class="bi bi-download"></i> Download EN Brochure
+                            <i class="bi bi-download"></i> Download EN Brochure 
+                        </a>
+                             
                             <a href="Corp-Brochures/IES-Corp-Sommaire-V4.2-2026-6-23-FR .pdf"
                            class="btn-download corp"
                            download="IESCorpSummaryV32026EN.pdf">
                             <i class="bi bi-download"></i> Download FR Brochure
-                        </a>
+                        
                         </a>
                     </div>
                 </div>
