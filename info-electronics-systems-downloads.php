@@ -202,7 +202,7 @@
                         </div>
                     </div>
                     <div class="dl-card-body">
-                        <p>An overview of Info-Electronics Systems Inc. — covering our history, core competencies, quality management credentials, global project experience, and technology capabilities in meteorology, hydrology, remote sensing and environmental monitoring.</p>
+                        <p>An overview of Info-Electronics Systems Inc. — covering our background, core competencies, quality management credentials, global project experience, and technology capabilities in meteorology, hydrology, remote sensing and environmental monitoring.</p>
                     </div>
                     <div class="dl-card-meta">
                         <span><i class="bi bi-file-earmark"></i> PDF</span>
@@ -214,7 +214,12 @@
                         <a href="Corp-Brochures/IES-Doc-Corp-Summary-V4.2-2026-6-23-EN .pdf"
                            class="btn-download corp"
                            download="IESCorpSummaryV32026EN.pdf">
-                            <i class="bi bi-download"></i> Download Brochure
+                            <i class="bi bi-download"></i> Download EN Brochure
+                            <a href="Corp-Brochures/IES-Corp-Sommaire-V4.2-2026-6-23-FR .pdf"
+                           class="btn-download corp"
+                           download="IESCorpSummaryV32026EN.pdf">
+                            <i class="bi bi-download"></i> Download FR Brochure
+                        </a>
                         </a>
                     </div>
                 </div>
@@ -251,7 +256,7 @@
                         </div>
                     </div>
                     <div class="dl-card-body">
-                        <p>Full product brochure for the IES WAFS-WebGIS aviation weather system — including the SADIS-certified flight briefing system, Flight Plan Module, BUFR &amp; GRIB data handling, OPMET retrieval, and deployment options. Includes UK-Met SADIS certification details.</p>
+                        <p>Product brochure for the IES WAFS-WebGIS aviation weather system — including the SADIS-certified flight briefing system, Flight Plan Module, BUFR &amp; GRIB data handling, OPMET retrieval, and deployment options. Includes UK-Met SADIS certification details.</p>
                     </div>
                     <div class="dl-card-meta">
                         <span><i class="bi bi-file-earmark"></i> PDF</span>
@@ -260,10 +265,10 @@
                         <span><i class="bi bi-translate"></i> English</span>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="Brochures/IES-MH-IbF-EWS-TriV.2-2026-4-7-EN.pdf"
+                        <a href="Product-Brochures/IES-Brochure WAFS-WebGIS-Ver16Q22026-EN.pdf"
                            class="btn-download wafs"
-                           download="IESBrochure_WAFSWebGISVer15Oct2025EN.pdf">
-                            <i class="bi bi-download"></i> Download Brochure
+                           download="IES-Brochure WAFS-WebGIS-Ver16Q22026-EN.pdf">
+                            <i class="bi bi-download"></i> Download EN Brochure
                         </a>
                     </div>
                 </div>
@@ -296,8 +301,8 @@
                     <div class="dl-card-footer">
                         <a href=" Product-Brochures/IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf"
                            class="btn-download met"
-                           download="IESMetWebGiS3DOct2025_1.pdf">
-                            <i class="bi bi-download"></i> Download Brochure
+                           download="IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf">
+                            <i class="bi bi-download"></i> Download EN Brochure
                         </a>
                     </div>
                 </div>
