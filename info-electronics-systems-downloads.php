@@ -357,9 +357,8 @@
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Project profile</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">2026</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">1.0 MB</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">English</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q1 2026</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <a href="Corp-Brochures/IES-Projects-Profile of IES-Q12026-V2EN.pdf"
                                download="IES-Projects-Profile of IES-Q12026-V2EN.pdf"
@@ -387,9 +386,8 @@
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Software Product</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Oct 2025</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">481 KB</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">English</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q2 2026</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <a href="Product-Brochures/IES-EWS-General-Info-TriV.2-2026-4-7-EN.pdf"
                                download="IES-EWS-General-Info-TriV.2-2026-4-7-EN.pdf"
@@ -417,9 +415,8 @@
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Software Product</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Oct 2025</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">765 KB</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">English</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q1 2026</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <a href="Product-Brochures/AMDAR-brochure-V1-2026-EN.pdf"
                                download="AMDAR-brochure-V1-2026-EN.pdf"
