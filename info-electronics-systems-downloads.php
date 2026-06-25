@@ -333,7 +333,7 @@
     <div class="container">
         <div class="mb-4">
             <span class="sec-label">All Documents</span>
-            <h2>Complete Document Library</h2>
+            <h2> Document Library</h2>
         </div>
 
         <div class="table-responsive" style="border-radius:10px; overflow:hidden; box-shadow: 0 3px 16px rgba(0,50,100,0.09);">
@@ -356,13 +356,13 @@
                                 <span style="font-weight:600; color:#052c65;">IES Corporate Summary</span>
                             </div>
                         </td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Corporate</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Project profile</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">2026</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">1.0 MB</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">English</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
-                            <a href="/IESCorpSummaryV32026EN.pdf"
-                               download="IESCorpSummaryV32026EN.pdf"
+                            <a href="Corp-Brochures/IES-Projects-Profile of IES-Q12026-V2EN.pdf"
+                               download="IES-Projects-Profile of IES-Q12026-V2EN.pdf"
                                style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#005baa; text-decoration:none; background:#eaf4fb; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
                                onmouseover="this.style.background='#005baa'; this.style.color='#fff';"
                                onmouseout="this.style.background='#eaf4fb'; this.style.color='#005baa';">
@@ -374,7 +374,7 @@
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
                                 <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#e65100;"></i>
-                                <span style="font-weight:600; color:#052c65;">WAFS-WebGIS Product Brochure</span>
+                                <span style="font-weight:600; color:#052c65;">MH-ibf-EWS Brochure</span>
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Software Product</td>
@@ -382,8 +382,8 @@
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">481 KB</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">English</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
-                            <a href="/IESBrochure_WAFSWebGISVer15Oct2025EN.pdf"
-                               download="IESBrochure_WAFSWebGISVer15Oct2025EN.pdf"
+                            <a href="Product-Brochures/IES-EWS-General-Info-TriV.2-2026-4-7-EN.pdf"
+                               download="IES-EWS-General-Info-TriV.2-2026-4-7-EN.pdf"
                                style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#e65100; text-decoration:none; background:#fff3e0; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
                                onmouseover="this.style.background='#e65100'; this.style.color='#fff';"
                                onmouseout="this.style.background='#fff3e0'; this.style.color='#e65100';">
@@ -395,7 +395,7 @@
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
                                 <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
-                                <span style="font-weight:600; color:#052c65;">Met-WebGIS &amp; 3D Modules Brochure</span>
+                                <span style="font-weight:600; color:#052c65;">AMDAR</span>
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Software Product</td>
@@ -403,13 +403,23 @@
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">765 KB</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">English</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
-                            <a href="/IESMetWebGiS3DOct2025_1.pdf"
-                               download="IESMetWebGiS3DOct2025_1.pdf"
+                            <a href="Product-Brochures/AMDAR-brochure-V1-2026-EN.pdf"
+                               download="AMDAR-brochure-V1-2026-EN.pdf"
                                style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#2e7d32; text-decoration:none; background:#e8f5e9; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
                                onmouseover="this.style.background='#2e7d32'; this.style.color='#fff';"
                                onmouseout="this.style.background='#e8f5e9'; this.style.color='#2e7d32';">
-                                <i class="bi bi-download"></i> Download
+                                <i class="bi bi-download"></i> EN Download
                             </a>
+                            <br>
+
+                <!-- FR Download -->
+                    < a href="Product-Brochures/IES-AMDAR-Tri-V1-2026-FR.pdf"
+       download="AMDAR-brochure-V1-2026-FR.pdf"
+       style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#1565c0; text-decoration:none; background:#e3f2fd; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+       onmouseover="this.style.background='#1565c0'; this.style.color='#fff';"
+       onmouseout="this.style.background='#e3f2fd'; this.style.color='#1565c0';">
+        <i class="bi bi-download"></i> FR Download
+    </a>
                         </td>
                     </tr>
                 </tbody>
