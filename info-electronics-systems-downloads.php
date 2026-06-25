@@ -344,7 +344,7 @@
                         <th style="padding:14px 20px; font-weight:600; border:none;">Category</th>
                         <th style="padding:14px 20px; font-weight:600; border:none;">Date</th>
                         <th style="padding:14px 20px; font-weight:600; border:none;">Language</th>
-                        <th style="padding:14px 20px; font-weight:600; border:none;">#</th>
+                        <th style="padding:14px 20px; font-weight:600; border:none;">Brochure</th>
                         <th style="padding:14px 20px; font-weight:600; border:none;"></th>
                     </tr>
                 </thead>
