@@ -183,7 +183,6 @@
             <span class="sec-label">Corporate</span>
             <h2>Corporate Brochures</h2>
         </div>
-
         <div class="row g-4">
 
             <!-- IES Corporate Summary -->
@@ -222,9 +221,9 @@
                            class="btn-download corp"
                            download="IESCorpSummaryV32026EN.pdf">
                             <i class="bi bi-download"></i> Download FR Brochure
-                                                </a>
+                        </a>
                       </div>
-                            </div>
+                    </div>
                 </div>
             </div>
 
@@ -274,6 +273,11 @@
                             <i class="bi bi-download"></i> Download EN Brochure
                         </a>
                     </div>
+                    <div class="dl-card-footer">
+                        <a href="Product-Brochures/IES-WAFS-WebGIS-Brochure-Ver15Oct2025-FR.pdf"
+                           class="btn-download wafs"
+                           download="IES-WAFS-WebGIS-Brochure-Ver15Oct2025-FR.pdf">
+                            <i class="bi bi-download"></i> Download FR Brochure
                 </div>
             </div>
 
@@ -306,6 +310,13 @@
                            class="btn-download met"
                            download="IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf">
                             <i class="bi bi-download"></i> Download EN Brochure
+                        </a>
+                    </div>
+                    <div class="dl-card-footer">
+                        <a href="Product-Brochures/IES-Met-WebGIS-Brochure-V10-2026-4-24-FR.pdf"
+                           class="btn-download corp"
+                           download="IES-Met-WebGIS-Brochure-V10-2026-4-24-FR.pdff">
+                            <i class="bi bi-download"></i> Download FR Brochure
                         </a>
                     </div>
                 </div>
