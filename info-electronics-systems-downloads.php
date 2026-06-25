@@ -356,6 +356,7 @@
                                 <span style="font-weight:600; color:#052c65;">IES Project Profile Summary</span>
                             </div>
                         </td>
+                           <!-- Project profile Download -->
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Project profile</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q1 2026</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
@@ -378,6 +379,7 @@
     </a>
                         </td>
                     </tr>
+                      <!-- MH-ibf-EWS Download -->
                     <tr style="background:#fafcfe; border-bottom:1px solid #e8f1f8;">
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
@@ -407,6 +409,7 @@
                         </a>
                         </td>
                     </tr>
+                     <!-- AMDAR Download -->
                     <tr style="background:#fff;">
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
@@ -435,9 +438,30 @@
         <i class="bi bi-download"></i> FR Download
     </a>
 
-</td>
-                
+</td>            
+</tr>
+                     <!-- Davis Download -->
+                     <tr style="background:#fff;">
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <div style="display:flex; align-items:center; gap:10px;">
+                                <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
+                                <span style="font-weight:600; color:#052c65;">Davis Instruments</span>
+                            </div>
+                        </td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Equipment Partners</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q4 2025</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <a href="Product-Brochures/IES-Davis-AgS-BrochVT9.1-2025-12-1-ENFR.pdf"
+                               download="IES-Davis-AgS-BrochVT9.1-2025-12-1-ENFR.pdf"
+                               style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#2e7d32; text-decoration:none; background:#e8f5e9; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                               onmouseover="this.style.background='#2e7d32'; this.style.color='#fff';"
+                               onmouseout="this.style.background='#e8f5e9'; this.style.color='#2e7d32';">
+                                <i class="bi bi-download"></i> EN/FR Download
+                            </a> 
+                        </td>            
                     </tr>
+                    
                 </tbody>
             </table>
         </div>
