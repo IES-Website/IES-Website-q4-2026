@@ -461,7 +461,90 @@
                             </a> 
                         </td>            
                     </tr>
-                    
+                      <!-- Eko Download -->
+                     <tr style="background:#fff;">
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <div style="display:flex; align-items:center; gap:10px;">
+                                <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
+                                <span style="font-weight:600; color:#052c65;">Davis Instruments</span>
+                            </div>
+                        </td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Equipment Partners</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q4 2025</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <a href="Product-Product-Brochures/IES-Eko-BrochV2-2025-Q3-ENFR.pdf"
+                               download="IES-Eko-BrochV2-2025-Q3-ENFR.pd"
+                               style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#2e7d32; text-decoration:none; background:#e8f5e9; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                               onmouseover="this.style.background='#2e7d32'; this.style.color='#fff';"
+                               onmouseout="this.style.background='#e8f5e9'; this.style.color='#2e7d32';">
+                                <i class="bi bi-download"></i> EN/FR Download
+                            </a> 
+                        </td>            
+                    </tr>
+                     <!-- Lufft Download -->
+                     <tr style="background:#fff;">
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <div style="display:flex; align-items:center; gap:10px;">
+                                <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
+                                <span style="font-weight:600; color:#052c65;">Davis Instruments</span>
+                            </div>
+                        </td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Equipment Partners</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q4 2025</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <a href="Product-Brochures/IES-Lufft-BrochureV3-2026-6.pdf"
+                               download="IES-Lufft-BrochureV3-2026-6.pdf"
+                               style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#2e7d32; text-decoration:none; background:#e8f5e9; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                               onmouseover="this.style.background='#2e7d32'; this.style.color='#fff';"
+                               onmouseout="this.style.background='#e8f5e9'; this.style.color='#2e7d32';">
+                                <i class="bi bi-download"></i> EN/FR Download
+                            </a> 
+                        </td>            
+                    </tr>
+                    <!-- OSI Download -->
+                     <tr style="background:#fff;">
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <div style="display:flex; align-items:center; gap:10px;">
+                                <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
+                                <span style="font-weight:600; color:#052c65;">Davis Instruments</span>
+                            </div>
+                        </td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Equipment Partners</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q4 2025</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <a href="Product-Brochures/IES-OSI-BrochureV3-2026-6-ENFR.pdf"
+                               download="IES-OSI-BrochureV3-2026-6-ENFR.pdf"
+                               style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#2e7d32; text-decoration:none; background:#e8f5e9; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                               onmouseover="this.style.background='#2e7d32'; this.style.color='#fff';"
+                               onmouseout="this.style.background='#e8f5e9'; this.style.color='#2e7d32';">
+                                <i class="bi bi-download"></i> EN/FR Download
+                            </a> 
+                        </td>            
+                    </tr>
+                    <!-- RDX Download -->
+                     <tr style="background:#fff;">
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <div style="display:flex; align-items:center; gap:10px;">
+                                <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#2e7d32;"></i>
+                                <span style="font-weight:600; color:#052c65;">Davis Instruments</span>
+                            </div>
+                        </td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Equipment Partners</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q4 2025</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <a href="Product-Brochures/IES-RDX-V5-Q32025-ENFR.pdf"
+                               download="IES-RDX-V5-Q32025-ENFR.pdf"
+                               style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#2e7d32; text-decoration:none; background:#e8f5e9; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                               onmouseover="this.style.background='#2e7d32'; this.style.color='#fff';"
+                               onmouseout="this.style.background='#e8f5e9'; this.style.color='#2e7d32';">
+                                <i class="bi bi-download"></i> EN/FR Download
+                            </a> 
+                        </td>            
+                    </tr>
                 </tbody>
             </table>
         </div>
