@@ -353,7 +353,7 @@
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
                                 <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#005baa;"></i>
-                                <span style="font-weight:600; color:#052c65;">IES Corporate Summary</span>
+                                <span style="font-weight:600; color:#052c65;">IES Project Profile Summary</span>
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Project profile</td>
@@ -366,8 +366,17 @@
                                style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#005baa; text-decoration:none; background:#eaf4fb; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
                                onmouseover="this.style.background='#005baa'; this.style.color='#fff';"
                                onmouseout="this.style.background='#eaf4fb'; this.style.color='#005baa';">
-                                <i class="bi bi-download"></i> Download
+                                <i class="bi bi-download"></i> EN Download
                             </a>
+                             <br><br>
+                            <!-- FR Download -->
+    <a href="Corp-Brochures/IES-Projects-Profile of IES-Q12026-V2FR.pdf"
+       download="IES-Projects-Profile of IES-Q12026-V2FR.pdf"
+       style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#1565c0; text-decoration:none; background:#e3f2fd; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+       onmouseover="this.style.background='#1565c0'; this.style.color='#fff';"
+       onmouseout="this.style.background='#e3f2fd'; this.style.color='#1565c0';">
+        <i class="bi bi-download"></i> FR Download
+    </a>
                         </td>
                     </tr>
                     <tr style="background:#fafcfe; border-bottom:1px solid #e8f1f8;">
@@ -387,8 +396,17 @@
                                style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#e65100; text-decoration:none; background:#fff3e0; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
                                onmouseover="this.style.background='#e65100'; this.style.color='#fff';"
                                onmouseout="this.style.background='#fff3e0'; this.style.color='#e65100';">
-                                <i class="bi bi-download"></i> Download
+                                <i class="bi bi-download"></i> EN Download
                             </a>
+                             <br><br>
+                    <!-- FR Download -->
+                    <a href="Product-Brochures/IES-MH-IbF-EWS-Sommaire-TV.2-2026-6-23-FR.pdf"
+                     download="IES-MH-IbF-EWS-Sommaire-TV.2-2026-6-23-FR.pdf"
+                       style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#1565c0; text-decoration:none; background:#e3f2fd; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                   onmouseover="this.style.background='#1565c0'; this.style.color='#fff';"
+                   onmouseout="this.style.background='#e3f2fd'; this.style.color='#1565c0';">
+                    <i class="bi bi-download"></i> FR Download
+                        </a>
                         </td>
                     </tr>
                     <tr style="background:#fff;">
