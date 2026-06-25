@@ -281,7 +281,7 @@
                              </a>
                 </div>
             </div>
-
+</div>
             <!-- Met-WebGIS Brochure -->
             <div class="col-lg-4 col-md-6">
                 <div class="dl-card">
@@ -307,7 +307,7 @@
                         <span><i class="bi bi-translate"></i> English</span>
                     </div>
                     <div class="dl-card-footer">
-                        <a href=" Product-Brochures/IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf"
+                        <a href="Product-Brochures/IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf"
                            class="btn-download met"
                            download="IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf">
                             <i class="bi bi-download"></i> Download EN Brochure
@@ -316,7 +316,7 @@
                     <div class="dl-card-footer">
                         <a href="Product-Brochures/IES-Met-WebGIS-Brochure-V10-2026-4-24-FR.pdf"
                            class="btn-download corp"
-                           download="IES-Met-WebGIS-Brochure-V10-2026-4-24-FR.pdff">
+                           download="IES-Met-WebGIS-Brochure-V10-2026-4-24-FR.pdf">
                             <i class="bi bi-download"></i> Download FR Brochure
                         </a>
                     </div>
