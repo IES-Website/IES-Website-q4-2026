@@ -153,7 +153,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-md-4">
+            <!--div class="col-md-4">
                 <div class="info-item">
                     <div class="info-icon"><i class="bi bi-download"></i></div>
                     <div class="info-text">
@@ -161,7 +161,7 @@
                         <p>No registration required. Click any download button to save the file directly.</p>
                     </div>
                 </div>
-            </div>
+        </div-->
             <div class="col-md-4">
                 <div class="info-item">
                     <div class="info-icon"><i class="bi bi-arrow-clockwise"></i></div>
@@ -211,7 +211,7 @@
                         <span><i class="bi bi-translate"></i> English</span>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="/IESCorpSummaryV32026EN.pdf"
+                        <a href="Corp-Brochures/IES-Doc-Corp-Summary-V4.2-2026-6-23-EN .pdf"
                            class="btn-download corp"
                            download="IESCorpSummaryV32026EN.pdf">
                             <i class="bi bi-download"></i> Download Brochure
@@ -260,7 +260,7 @@
                         <span><i class="bi bi-translate"></i> English</span>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="/IESBrochure_WAFSWebGISVer15Oct2025EN.pdf"
+                        <a href="Brochures/IES-MH-IbF-EWS-TriV.2-2026-4-7-EN.pdf"
                            class="btn-download wafs"
                            download="IESBrochure_WAFSWebGISVer15Oct2025EN.pdf">
                             <i class="bi bi-download"></i> Download Brochure
@@ -294,7 +294,7 @@
                         <span><i class="bi bi-translate"></i> English</span>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="/IESMetWebGiS3DOct2025_1.pdf"
+                        <a href=" Product-Brochures/IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf"
                            class="btn-download met"
                            download="IESMetWebGiS3DOct2025_1.pdf">
                             <i class="bi bi-download"></i> Download Brochure
