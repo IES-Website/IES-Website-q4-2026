@@ -205,9 +205,8 @@
                     </div>
                     <div class="dl-card-meta">
                         <span><i class="bi bi-file-earmark"></i> PDF</span>
-                        <span><i class="bi bi-hdd"></i> 1.0 MB</span>
                         <span><i class="bi bi-calendar3"></i> 2026</span>
-                        <span><i class="bi bi-translate"></i> English</span>
+                        <span><i class="bi bi-translate"></i> English / French</span>
                     </div>
                     <div class="dl-card-footer">
                         <a href="Corp-Brochures/IES-Doc-Corp-Summary-V4.2-2026-6-23-EN .pdf"
@@ -262,9 +261,8 @@
                     </div>
                     <div class="dl-card-meta">
                         <span><i class="bi bi-file-earmark"></i> PDF</span>
-                        <span><i class="bi bi-hdd"></i> 481 KB</span>
-                        <span><i class="bi bi-calendar3"></i> Oct 2025</span>
-                        <span><i class="bi bi-translate"></i> English</span>
+                        <span><i class="bi bi-calendar3"></i> Q2 2026</span>
+                        <span><i class="bi bi-translate"></i> English / French </span>
                     </div>
                     <div class="dl-card-footer">
                         <a href="Product-Brochures/IES-Brochure WAFS-WebGIS-Ver16Q22026-EN.pdf"
@@ -302,9 +300,8 @@
                     </div>
                     <div class="dl-card-meta">
                         <span><i class="bi bi-file-earmark"></i> PDF</span>
-                        <span><i class="bi bi-hdd"></i> 765 KB</span>
-                        <span><i class="bi bi-calendar3"></i> Oct 2025</span>
-                        <span><i class="bi bi-translate"></i> English</span>
+                        <span><i class="bi bi-calendar3"></i> Q4 2025</span>
+                        <span><i class="bi bi-translate"></i> English / French</span>
                     </div>
                     <div class="dl-card-footer">
                         <a href="Product-Brochures/IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf"
