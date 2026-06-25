@@ -278,6 +278,7 @@
                            class="btn-download wafs"
                            download="IES-WAFS-WebGIS-Brochure-Ver15Oct2025-FR.pdf">
                             <i class="bi bi-download"></i> Download FR Brochure
+                             </a>
                 </div>
             </div>
 
