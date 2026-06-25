@@ -31,6 +31,14 @@
     .btn-cta-white:hover { background: #00c8ff; color: #fff; }
     .btn-cta-outline { border: 2px solid rgba(255,255,255,0.7); color: #fff; font-weight: 600; background: transparent; padding: 11px 30px; border-radius: 6px; transition: all 0.2s; text-decoration: none; display: inline-block; }
     .btn-cta-outline:hover { background: #fff; color: #052c65; }
+    .btn-enquire {
+        display: inline-flex; align-items: center; gap: 6px;
+        font-size: 0.82rem; font-weight: 700; color: #005baa;
+        text-decoration: none; background: #eaf4fb;
+        padding: 6px 14px; border-radius: 6px;
+        transition: all 0.2s; border: none;
+    }
+    .btn-enquire:hover { background: #005baa; color: #fff; }
 </style>
 
 <section class="page-hero">
@@ -121,6 +129,12 @@
                         <h3 style="font-size:0.95rem;">Professional Research</h3>
                         <p style="font-size:0.84rem;">Reliable data for scientific and environmental studies.</p>
                     </div>
+                    <div class="mt-4 text-end">
+            <a href="data-sheets/Davis-Wx-Stations-Data-Sheet-2026-6-22.pdf" target="_blank" rel="noopener"
+               class="btn-enquire" style="font-size:0.88rem;">
+                <i class="bi bi-box-arrow-up-right"></i> Download Davis Station Data Sheet 
+            </a>
+        </div>
                 </div>
             </div>
         </div>
