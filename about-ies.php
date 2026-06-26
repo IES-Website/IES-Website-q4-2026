@@ -179,7 +179,7 @@
   <!-- Photo -->
  <div class="card border-0 staff-card text-center mb-4">
   <img 
-    src="images/staff/lm-profile.jpg"
+    src="images/staff/Kevin-S-Vohra.png"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
        style="width: 150px; height: 150px;"
