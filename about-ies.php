@@ -179,7 +179,7 @@
   <!-- LM Photo -->
  <div class="card border-0 staff-card text-center mb-4">
   <img 
-    src="images/staff/Kevin-S-Vohra.png"
+    src="images/staff/lm-profile.jpg"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
        style="width: 150px; height: 150px;"
@@ -320,7 +320,7 @@
 
   <!-- AS Photo -->
   <img 
-    src="#"
+    src="images/staff/as-profile.png"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
     style="width: 150px; height: 150px;"
