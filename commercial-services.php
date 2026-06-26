@@ -199,7 +199,7 @@
                     <li>3D-Globe module with GRIB wind animation and parameter overlay</li>
                     <li>Flight Plan Module for route weather briefing and folder generation</li>
                     <li>METAR, TAF, SIGMET, AIRMET in TAC, XML and IWXXM formats</li>
-                    <li>BUFR data decoded to reproduce SIGWX equivalent charts</li>
+                    <li>IWXXM data decoded to reproduce SIGWX equivalent charts</li>
                     <li>Vertical cross-section display along a planned route</li>
                     <li>SaaS cloud or dedicated on-premise deployment</li>
                 </ul>
