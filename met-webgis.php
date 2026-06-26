@@ -48,7 +48,7 @@
         </nav>
         <div class="d-flex align-items-center gap-3 flex-wrap mb-3">
             <h1 class="mb-0">Met-WebGIS</h1>
-            <span class="wis2-badge"><i class="bi bi-patch-check-fill"></i> IWXXM / BUFR, WIS 2 Compliant</span>
+            <span class="wis2-badge"><i class="bi bi-patch-check-fill"></i> IWXXM / WIS 2 Compliant</span>
         </div>
 
         <p class="lead">A web-based meteorology data integration, visualization and forecasting platform — customizable for hydrology, environment and disaster management applications.</p>
@@ -88,7 +88,7 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-6">
                 <span class="sec-label">About Met-WebGIS</span>
-                <h2>Met-WebGIS?</h2>
+                <h2>Met-WebGIS</h2>
                 <div class="overview-highlight mb-4">
                     Met-WebGIS is a customized version of the IES WebGIS package, designed specifically for <strong>meteorology forecasting services</strong>. It provides a complete solution for viewing and manipulating geographic information data for environmental applications, supporting multiple data sources and a wide range of processing and rendering features.
                 </div>
@@ -165,7 +165,7 @@
                     <li>Web publishing and distribution of all product formats</li>
                     <li>3D-Globe and 3D Volumetric Cube modules included</li>
                     <li>Chart‑making tools for data visualization.</li>
-                    <li>IWXXM / BUFR and WIS 2.0 standards for next‑generation information services.</li>
+                    <li>IWXXM / WIS 2.0 standards for next‑generation information services.</li>
                 </ul>
             </div>
         </div>
