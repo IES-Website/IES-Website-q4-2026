@@ -133,7 +133,7 @@ $status = $_GET['status'] ?? '';
                     <h5>Phone &amp; Fax</h5>
                     <p>
                         <a href="tel:+15145051996"><i class="bi bi-telephone me-1"></i> (514) 505-1996</a><br>
-                        <span><i class="bi bi-printer me-1"></i> (514) 505-1997</span>
+                        <span><i class="bi bi-printer me-1"></i> (514) 505-1997 ext.230</span>
                     </p>
                 </div>
             </div>
