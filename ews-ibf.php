@@ -254,7 +254,7 @@
         <nav aria-label="breadcrumb" class="mb-3">
             <ol class="breadcrumb mb-0" style="background:transparent; padding:0;">
                 <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-                <li class="breadcrumb-item"><a href="professional-services.php">Services</a></li>
+                <!--li class="breadcrumb-item"><a href="professional-services.php">Services</a></li-->
                 <li class="breadcrumb-item active">EWS &amp; Impact-Based Forecasting</li>
             </ol>
         </nav>
@@ -262,7 +262,7 @@
             <h1 class="mb-0">EWS4All — Impact-Based Forecasting</h1>
         </div>
         <div class="d-flex gap-2 flex-wrap mb-4">
-            <span class="ews-badge"><i class="bi bi-shield-exclamation"></i> Multi-Hazard Early Warning</span>
+            <span class="ews-badge"><i class="bi bi-shield-exclamation"></i> Multi-Hazard IbF Early Warning</span>
             <span class="un-badge"><i class="bi bi-globe-americas"></i> Aligned with UN EWS Initiative 2027</span>
         </div>
         <p class="lead">IES and HYDS deliver Impact-based Multi-Hazard Early Warning Systems (MH-IbF-EWS) — a complete solution combining web-based forecasting workstations with real-time alerting to protect communities from weather-induced disasters.</p>
