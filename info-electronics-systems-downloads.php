@@ -369,9 +369,9 @@
                             <!-- FR Download -->
                             <a href="Corp-Brochures/IES-Projects-Profile of IES-Q12026-V2FR.pdf"
                            download="IES-Projects-Profile of IES-Q12026-V2FR.pdf"
-                           style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#1565c0; text-decoration:none; background:#e3f2fd; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
-                           onmouseover="this.style.background='#1565c0'; this.style.color='#fff';"
-                           onmouseout="this.style.background='#e3f2fd'; this.style.color='#1565c0';">
+                           style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#005baa; text-decoration:none; background:#eaf4fb; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                           onmouseover="this.style.background='#005baa'; this.style.color='#fff';"
+                           onmouseout="this.style.background='#eaf4fb'; this.style.color='#005baa';">
                             <i class="bi bi-download"></i> FR Download
                             </a>
                         </td>
@@ -399,9 +399,9 @@
                     <!-- FR Download -->
                     <a href="Product-Brochures/IES-MH-IbF-EWS-Sommaire-TV.2-2026-6-23-FR.pdf"
                      download="IES-MH-IbF-EWS-Sommaire-TV.2-2026-6-23-FR.pdf"
-                       style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#1565c0; text-decoration:none; background:#e3f2fd; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
-                   onmouseover="this.style.background='#1565c0'; this.style.color='#fff';"
-                   onmouseout="this.style.background='#e3f2fd'; this.style.color='#1565c0';">
+                       style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#e65100; text-decoration:none; background:#fff3e0; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                   onmouseover="this.style.background='#e65100'; this.style.color='#fff';"
+                   onmouseout="this.style.background='#fff3e0'; this.style.color='#e65100';">
                     <i class="bi bi-download"></i> FR Download
                         </a>
                         </td>
@@ -429,9 +429,9 @@
             <!-- FR Download -->
                 <a href="Product-Brochures/IES-AMDAR-Tri-V1-2026-FR.pdf"
        download="AMDAR-brochure-V1-2026-FR.pdf"
-       style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#1565c0; text-decoration:none; background:#e3f2fd; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
-       onmouseover="this.style.background='#1565c0'; this.style.color='#fff';"
-       onmouseout="this.style.background='#e3f2fd'; this.style.color='#1565c0';">
+       style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#2e7d32; text-decoration:none; background:#e8f5e9; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+       onmouseover="this.style.background='#2e7d32'; this.style.color='#fff';"
+       onmouseout="this.style.background='#e8f5e9'; this.style.color='#2e7d32';">
         <i class="bi bi-download"></i> FR Download
     </a>
 
