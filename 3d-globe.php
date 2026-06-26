@@ -355,7 +355,7 @@
 <!-- CTA -->
 <section class="cta-band">
     <div class="container text-center">
-        <h2 class="mb-3">Interested in 3D-Globe?</h2>
+        <h2 class="mb-3">Interested in Met-WebGIS 3D-Globe?</h2>
         <p class="mb-4" style="max-width:560px; margin:0 auto 32px;">
             Contact us to request a live demo or to learn how 3D-Globe can be integrated into
             your existing WebGIS environment.
