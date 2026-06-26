@@ -44,8 +44,8 @@
         <div class="card-icon">
             <i class="fa-solid fa-gears"></i>
         </div>
-        <h3>Systems integration</h3>
-        <h6 class="justify-text">We deliver advanced software engineering capabilities, 
+        <h3>What We Do</h3>
+        <h6 class="justify-text">At IES we deliver advanced software engineering capabilities, 
             end‑to‑end systems integration, and value‑added reseller services tailored to your project requirements.
         </h6>          
       <a href="/professional-services.php" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
