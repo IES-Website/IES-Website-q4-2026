@@ -208,7 +208,7 @@
                 <p class="text-muted mb-3">Met-WebGIS also enables the sharing of locally generated products by:</p>
                 <ul class="feature-list">
                     <li>Cataloguing datasets and products within the system</li>
-                    <li>Publishing and distributing them through the WIS 2.0 Box</li>
+                    
                 </ul>
  
                 <p class="text-muted mt-4">
