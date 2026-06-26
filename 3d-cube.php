@@ -147,12 +147,12 @@
                 <p>Easy-to-use quantitative and information-retrieval tools to enhance qualitative
                 visualizations with precise data values at any 3D location.</p>
             </div>
-            <div class="card">
+            <!--div class="card">
                 <div class="card-icon"><i class="bi bi-grid-3x3" style="font-size:45px; color:#005baa;"></i></div>
                 <h3>Details on Demand</h3>
                 <p>Smart display logic eliminates clutter by presenting the most important details
                 first, with deeper information available on demand as users zoom and explore.</p>
-            </div>
+        </div-->
         </div>
     </div>
 </section>
@@ -241,7 +241,7 @@
                 <i class="bi bi-envelope me-2"></i>Contact Us
             </a>
             <a href="/info-electronics-systems-downloads.php" class="btn-cta-outline">
-                <i class="bi bi-download me-2"></i>Download Brochure
+                <i class="bi bi-download me-2"></i>Download WebGIS Brochure
             </a>
         </div>
     </div>
