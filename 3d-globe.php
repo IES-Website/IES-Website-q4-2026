@@ -115,6 +115,12 @@
             <span class="sec-label">Module Capabilities</span>
             <h2>3D-Globe Features</h2>
         </div>
+         <div class="card">
+                <div class="card-icon"><i class="bi bi-grid-3x3" style="font-size:45px; color:#005baa;"></i></div>
+                <h3>Details on Demand</h3>
+                <p>Smart display logic eliminates clutter by presenting the most important details
+                first, with deeper information available on demand as users zoom and explore.</p>
+        </div>
         <div class="card-grid">
             <div class="card">
                 <div class="card-icon"><i class="bi bi-globe" style="font-size:45px; color:#4a1a8a;"></i></div>
