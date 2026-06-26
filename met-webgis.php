@@ -101,7 +101,7 @@
     </div>
 </section>
 
-<section class="section projects">
+<!--section class="section projects">
     <div class="container text-center">
         <span class="sec-label">Domains of Application</span>
         <h2>Where Met-WebGIS is Used</h2>
@@ -116,7 +116,7 @@
             <span class="app-chip"><i class="bi bi-flower1"></i> Crop Management</span>
             <span class="app-chip"><i class="bi bi-wind"></i> Pollution Monitoring</span>
         </div>
-    </div>
+</div-->
 </section>
 
 <section class="section bg-white">
@@ -221,6 +221,22 @@
         </div>
     </div>
 </section>
+<section class="section projects">
+    <div class="container text-center">
+        <span class="sec-label">Domains of Application</span>
+        <h2>Where Met-WebGIS is Used</h2>
+        <p class="text-muted mb-5" style="max-width:600px; margin:0 auto 40px;">Met-WebGIS serves any industry that relies on environmental monitoring, weather assessment and decision-support.</p>
+        <div class="d-flex flex-wrap justify-content-center">
+            <span class="app-chip"><i class="bi bi-cloud-lightning-rain"></i> Meteorology</span>
+            <span class="app-chip"><i class="bi bi-water"></i> Hydrology</span>
+            <span class="app-chip"><i class="bi bi-tree"></i> Environment</span>
+            <span class="app-chip"><i class="bi bi-exclamation-triangle"></i> Disaster Management</span>
+            <span class="app-chip"><i class="bi bi-truck"></i> Road &amp; Rail Transport</span>
+            <span class="app-chip"><i class="bi bi-lightning-charge"></i> Energy Production</span>
+            <span class="app-chip"><i class="bi bi-flower1"></i> Crop Management</span>
+            <span class="app-chip"><i class="bi bi-wind"></i> Pollution Monitoring</span>
+        </div>
+</div>
 <section class="cta-band">
     <div class="container text-center">
         <h2 class="mb-3">Interested in Met-WebGIS?</h2>
