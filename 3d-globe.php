@@ -201,7 +201,106 @@
         </div>
     </div>
 </section>
+<!-- OVERVIEW -->
+<section class="section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="sec-label">About 3DV-Cube</span>
+                <h2>What is 3DV-Cube?</h2>
+                <div class="overview-highlight mb-4">
+                    The <strong>3DV-Cube</strong> is an innovative version of the IES WebGIS platform for
+                    <strong>3D Volumetric processing and rendering of weather information</strong>. It offers
+                    a unique set of multidimensional tools to analyse weather events in their real-life
+                    three-dimensional and temporal environment.
+                </div>
+                <p class="text-muted">
+                    The 3DV-Cube allows users to render and interactively display, pan, zoom, rotate and
+                    pivot a selected column of 3D atmospheric information. Users can perform surface
+                    cross-sections and animations in time to appreciate local and varying weather situations
+                    at any location and altitude.
+                </p>
+                <p class="text-muted">
+                    It is particularly powerful for analyzing volumetric atmospheric data from Numerical
+                    Weather Prediction models, radar networks and other 3D data sources, providing forecasters
+                    and meteorologists with tools that go far beyond traditional 2D map display.
+                </p>
+            </div>
+            <div class="col-lg-6">
+                <img src="/images/contentslide4.png" alt="3DV-Cube Volumetric Display"
+                     class="img-fluid rounded shadow-sm">
+            </div>
+        </div>
+    </div>
+</section>
 
+<!-- CAPABILITIES — uses .card .card-grid .card-icon -->
+<section class="section projects">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="sec-label">Module Capabilities</span>
+            <h2>3DV-Cube Features</h2>
+        </div>
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-icon"><i class="bi bi-box" style="font-size:45px; color:#005baa;"></i></div>
+                <h3>Volumetric Rendering</h3>
+                <p>Render and interactively display a selected column of 3D atmospheric information.
+                Pan, zoom, rotate and pivot through volumetric weather data with ease.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="bi bi-scissors" style="font-size:45px; color:#005baa;"></i></div>
+                <h3>Surface Cross-Sections</h3>
+                <p>Perform surface cross-sections through any axis of the 3D data cube to reveal
+                internal atmospheric structures and vertical profiles at any point.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="bi bi-play-circle" style="font-size:45px; color:#005baa;"></i></div>
+                <h3>Time Animation</h3>
+                <p>Animate weather data through time in full 3D — appreciate how local and regional
+                weather situations evolve across time within the volumetric environment.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="bi bi-layers" style="font-size:45px; color:#005baa;"></i></div>
+                <h3>Isosurfaces &amp; Isolines</h3>
+                <p>Render Numerical Weather Prediction model outputs in gridded point value or symbol,
+                isolines and isosurfaces for precise quantitative analysis.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="bi bi-search" style="font-size:45px; color:#005baa;"></i></div>
+                <h3>Quantitative Tools</h3>
+                <p>Easy-to-use quantitative and information-retrieval tools to enhance qualitative
+                visualizations with precise data values at any 3D location.</p>
+            </div>
+            <!--div class="card">
+                <div class="card-icon"><i class="bi bi-grid-3x3" style="font-size:45px; color:#005baa;"></i></div>
+                <h3>Details on Demand</h3>
+                <p>Smart display logic eliminates clutter by presenting the most important details
+                first, with deeper information available on demand as users zoom and explore.</p>
+        </div-->
+        </div>
+    </div>
+</section>
+
+<!-- FEATURE LIST + USE CASES -->
+<section class="section partners">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="sec-label">Full Feature List</span>
+                <h2>All Capabilities</h2>
+                <ul class="feature-list mt-3">
+                    <li>3D volumetric rendering of atmospheric data columns</li>
+                    <li>Interactive pan, zoom, rotate and pivot controls</li>
+                    <li>Surface cross-sections on any axis</li>
+                    <li>Time animation of 3D weather data</li>
+                    <li>NWP model output rendering: gridded points, isolines, isosurfaces</li>
+                    <li>Quantitative data retrieval at any 3D position</li>
+                    <li>Details-on-demand smart Level-of-Detail rendering</li>
+                    <li>Integration with Met-WebGIS and WAFS-WebGIS platforms</li>
+                    <li>Web-enabled — accessible from any standard browser</li>
+                </ul>
+            </div>
 <!-- DEPLOYMENT -->
 <section class="section bg-white">
     <div class="container">
