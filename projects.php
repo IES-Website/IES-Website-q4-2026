@@ -206,7 +206,20 @@
             <h2>Ongoing Projects</h2>
         </div>
         <div class="card-grid">
-
+<!-- KENYA AVIATION -->
+<div class="project-card">
+    <div class="project-card-header">
+        <span class="badge-status badge-ongoing">Ongoing</span>
+        <h4>SADIS Aviation Weather Briefing System — Kenya Meteorological Department</h4>
+    </div>
+    <div class="project-card-body">
+        <div class="location"><i class="bi bi-geo-alt-fill"></i> Kenya — 10 Airports</div>
+        <p>In collaboration with partner New Edge Solutions Ltd., IES was awarded a contract to supply a SADIS and Aeronautical Meteorological Online Pre-Flight Web-Based Briefing System for the <strong>Kenya Meteorological Department</strong>. Built on the IES WAFS-WebGIS platform and deployed across 10 airports nationwide, Factory Acceptance Testing was completed in 2025 at IES head office in Montréal.</p>
+    </div>
+    <div class="project-card-footer">
+        <i class="bi bi-tag-fill" style="color:#005baa;"></i> WAFS-WebGIS &nbsp;|&nbsp; SADIS Certified &nbsp;|&nbsp; 10 Airports &nbsp;|&nbsp; Kenya
+    </div>
+</div>
             <!-- SAUDI SAND STORM -->
             <div class="project-card">
                 <div class="project-card-header">
