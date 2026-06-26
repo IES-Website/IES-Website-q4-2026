@@ -364,7 +364,8 @@
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
                     <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
                          <a class="product-chip" href="info-electronics-systems-Featued-Products4.php"><i class="bi bi-sun"></i> Davis Instruments</a>
-                 
+                  <a class="product-chip" href="info-electronics-systems-Featued-Products4.php"><i class="bi bi-cloud-sun"></i> Lufft</a>
+                 <a class="product-chip" href="info-electronics-systems-Featued-Products4.php"><i class="bi bi-cloud-sun"></i> Siap+Micros</a>
                 </div>
                 
             </div>
