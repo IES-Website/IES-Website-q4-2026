@@ -301,6 +301,25 @@
                     <li>Web-enabled — accessible from any standard browser</li>
                 </ul>
             </div>
+            <div class="col-lg-6">
+                <span class="sec-label">Use Cases</span>
+                <h2>Who Uses 3DV-Cube?</h2>
+                <p class="text-muted mb-4">
+                    The 3DV-Cube is designed for professionals who need to go beyond traditional 2D
+                    map displays and work directly with volumetric atmospheric data.
+                </p>
+                <ul class="feature-list">
+                    <li>Meteorologists analyzing 3D storm structures</li>
+                    <li>Aviation forecasters reviewing atmospheric conditions at altitude</li>
+                    <li>Hydrologists modeling 3D precipitation volumes</li>
+                    <li>Research teams working with NWP model outputs</li>
+                    <li>Disaster management teams assessing severe weather events</li>
+                    <li>Environmental monitoring agencies tracking pollution dispersion</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
 <!-- DEPLOYMENT -->
 <section class="section bg-white">
     <div class="container">
