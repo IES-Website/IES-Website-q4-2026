@@ -39,11 +39,11 @@
             <ol class="breadcrumb mb-0" style="background:transparent; padding:0;">
                 <li class="breadcrumb-item"><a href="index.php">Home</a></li>
                 <li class="breadcrumb-item"><a href="webgis.php">Met-WebGIS</a></li>
-                <li class="breadcrumb-item active">3D-Globe</li>
+                <li class="breadcrumb-item active">3D Module</li>
             </ol>
         </nav>
-        <h1 class="mb-3">3D-Globe</h1>
-        <p class="lead">An interactive 3D globe for visualizing multi-source weather information and GIS thematic data at any location in the world — with smart Level-of-Detail and full pan and zoom controls.</p>
+        <h1 class="mb-3">3D Module</h1>
+        <p class="lead">An interactive 3D globe for exploring multi‑source weather and GIS data anywhere in the world, combined with an advanced 3D volumetric engine that renders atmospheric information in true spatial and temporal context.</p>
     </div>
 </section>
 
