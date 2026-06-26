@@ -279,7 +279,7 @@
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <h5>ULTIMA Aviation System — 12+ Countries</h5>
-                        <p>Installation of IES-developed ULTIMA Aviation Weather Information Processing and Presentation System in Hong Kong, Venezuela, Cuba, Brazil, Somalia, Kenya, Canada, Brunei, USA, Bahrain, Korea, New Caledonia, Malta, Morocco, Algeria and India.</p>
+                        <p>Installation of IES-developed ULTIMA Aviation Weather Information Processing and Presentation System in Hong Kong, Venezuela, Cuba, Brazil, Somalia, Kenya, Canada, Brunei, USA, Bahrain, Korea, New Caledonia, Malta, Morocco, and India.</p>
                     </div>
 
                     <div class="timeline-item">
@@ -351,7 +351,7 @@
             <div class="card">
                 <div class="card-icon"><i class="bi bi-globe-africa" style="font-size:45px; color:#005baa;"></i></div>
                 <h3>African &amp; Middle East Clients</h3>
-                <p>Kenya Meteorological Department (KMD), Burkina Faso ANAM, Saudi National Meteorological Center (NCM), Bahrain Meteorological Service, Morocco, Algeria, Somalia.</p>
+                <p>Kenya Meteorological Department (KMD), Burkina Faso ANAM, Saudi National Meteorological Center (NCM), Bahrain Meteorological Service, Morocco, Somalia.</p>
             </div>
 
         </div>
