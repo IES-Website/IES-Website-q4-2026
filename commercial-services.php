@@ -208,8 +208,8 @@
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
                     <a class="product-chip" href="wafs-webgis.php"><i class="bi bi-airplane"></i> WAFS-WebGIS</a>
                     <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
-                    <a class="product-chip" href="#"><i class="bi bi-globe"></i> OSI</a>
-                     <a class="product-chip" href="#"><i class="bi bi-airplane"></i> Lufft</a>
+                    <a class="product-chip" href="info-electronics-systems-Featued-Products4.php"><i class="bi bi-globe"></i> OSI</a>
+                     <a class="product-chip" href="info-electronics-systems-Featued-Products4.php"><i class="bi bi-airplane"></i> Lufft</a>
                 </div>
 
                
@@ -311,8 +311,8 @@
                 <div class="mt-4">
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
                     <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
-                    <a class="product-chip" href="partners.php"><i class="bi bi-sun"></i> EKO Solar Instruments</a>
-                         <a class="product-chip" href=""><i class="bi bi-sun"></i> Davis Instruments</a>
+                    <a class="product-chip" href="info-electronics-systems-Featued-Products4.php"><i class="bi bi-sun"></i> EKO Solar Instruments</a>
+                         <a class="product-chip" href="info-electronics-systems-Featued-Products4.php"><i class="bi bi-sun"></i> Davis Instruments</a>
                  
                 </div>
 
@@ -363,7 +363,7 @@
   <div class="mt-4">
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
                     <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
-                         <a class="product-chip" href=""><i class="bi bi-sun"></i> Davis Instruments</a>
+                         <a class="product-chip" href="info-electronics-systems-Featued-Products4.php"><i class="bi bi-sun"></i> Davis Instruments</a>
                  
                 </div>
                 
@@ -415,7 +415,7 @@
                     <p class="text-muted mb-2" style="font-size:0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1.5px;">Relevant Products</p>
                    
                     <a class="product-chip" href="met-webgis.php"><i class="bi bi-cloud-sun"></i> Met-WebGIS</a>
-                     <a class="product-chip" href=""><i class="bi bi-sun"></i> Davis Instruments</a>
+                     <a class="product-chip" href="info-electronics-systems-Featued-Products4.php"><i class="bi bi-sun"></i> Davis Instruments</a>
                 </div>
 
               
