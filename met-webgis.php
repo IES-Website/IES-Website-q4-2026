@@ -172,7 +172,7 @@
     </div>
 </section>
 
-<section class="section bg-white">
+<!--section class="section bg-white">
     <div class="container">
         <div class="text-center mb-5"><span class="sec-label">Infrastructure</span><h2>Deployment Options</h2></div>
         <div class="row g-4 justify-content-center">
@@ -180,7 +180,7 @@
             <div class="col-md-5"><div class="deploy-card"><div class="deploy-icon"><i class="bi bi-cloud"></i></div><h5>SaaS / Cloud</h5><p>Subscribe to a monthly hosted service in the cloud. No hardware required — access Met-WebGIS from any browser, anywhere.</p></div></div>
         </div>
     </div>
-</section>
+</section-->
 <!-- WIS 2.0 INTEGRATION -->
 <section class="section bg-white">
     <div class="container">
@@ -237,6 +237,16 @@
             <span class="app-chip"><i class="bi bi-wind"></i> Pollution Monitoring</span>
         </div>
 </div>
+    </section>
+<section class="section bg-white">
+    <div class="container">
+        <div class="text-center mb-5"><span class="sec-label">Infrastructure</span><h2>Deployment Options</h2></div>
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-5"><div class="deploy-card"><div class="deploy-icon"><i class="bi bi-server"></i></div><h5>Dedicated Server</h5><p>Purchase the system and manage servers locally on your own infrastructure. Full control over data, security and configuration.</p></div></div>
+            <div class="col-md-5"><div class="deploy-card"><div class="deploy-icon"><i class="bi bi-cloud"></i></div><h5>SaaS / Cloud</h5><p>Subscribe to a monthly hosted service in the cloud. No hardware required — access Met-WebGIS from any browser, anywhere.</p></div></div>
+        </div>
+    </div>
+</section>
 <section class="cta-band">
     <div class="container text-center">
         <h2 class="mb-3">Interested in Met-WebGIS?</h2>
