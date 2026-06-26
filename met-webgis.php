@@ -163,7 +163,7 @@
                     <li>Volcanic ash and tropical cyclone advisory support</li>
                     <li>Template &amp; Macros for scheduled automatic product generation</li>
                     <li>Web publishing and distribution of all product formats</li>
-                    <li>3D-Globe and 3D Volumetric Cube modules included</li>
+                    <li>3D-Globe and 3D Volumetric Cube add-ins</li>
                     <li>Chart‑making tools for data visualization.</li>
                     <li>IWXXM / WIS 2.0 standards for next‑generation information services.</li>
                 </ul>
