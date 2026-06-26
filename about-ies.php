@@ -38,7 +38,7 @@
 
         <div class="card border-0 staff-card text-center ">
 
-  <!-- Photo -->
+  <!--HA Photo -->
   <img src="images/staff/ha-profile.jpg"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
@@ -84,7 +84,7 @@
         
         <div class="card border-0 staff-card text-center mb-4">
 
-  <!-- Photo -->
+  <!--AB Photo -->
   <img 
     src="images/staff/ab-profile.jpg"
     alt="Staff Photo"
@@ -130,9 +130,9 @@
 
 <div class="card border-0 staff-card text-center mb-4">
 
-  <!-- Photo -->
+  <!--KV Photo -->
   <img 
-    src="insert"
+    src="images/staff/Kevin-S-Vohra.png"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
       style="width: 150px; height: 150px;"
@@ -176,7 +176,7 @@
 </div>
 
       
-  <!-- Photo -->
+  <!-- LM Photo -->
  <div class="card border-0 staff-card text-center mb-4">
   <img 
     src="images/staff/Kevin-S-Vohra.png"
@@ -223,7 +223,7 @@
 </div>
 <div class="card border-0 staff-card text-center mb-4">
 
-  <!-- Photo -->
+  <!-- SC Photo -->
   <img 
     src="images/staff/sc-profile.jpg"
     alt="Staff Photo"
@@ -272,9 +272,9 @@
 
         <div class="card border-0 staff-card text-center mb-4">
 
-  <!-- Photo -->
+  <!-- YW Photo -->
   <img 
-    src="https://dummyimage.com/100x100/ced4da/6c757d"
+    src="mages/staff/Yong-Wang.png"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
   >
@@ -318,9 +318,9 @@
 
     <div class="card border-0 staff-card text-center mb-4">
 
-  <!-- Photo -->
+  <!-- AS Photo -->
   <img 
-    src="images/staff/Yong-Wang.png"
+    src="#"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
     style="width: 150px; height: 150px;"
