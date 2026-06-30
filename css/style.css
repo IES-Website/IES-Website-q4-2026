@@ -106,8 +106,18 @@ a:hover {
     text-align: center;
     position: relative;
     overflow: hidden;
+    height: 45vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
-
+@media (max-width: 768px) {
+    .hero {
+        height: 32vh;
+    }
 .hero-content {
     width: 90%;
     max-width: 800px;
