@@ -76,7 +76,7 @@ function googleTranslateElementInit() {
             Services
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="/professional-services.php">Pro Services</a></li>
+            <li><a class="dropdown-item" href="/professional-services.php">Professional Services</a></li>
               <li><a class="dropdown-item" href="/commercial-services.php">Commercial Services</a></li>
           </ul>
         </li>         
