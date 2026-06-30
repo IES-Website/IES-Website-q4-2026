@@ -274,7 +274,7 @@
 
   <!-- YW Photo -->
   <img 
-    src="mages/staff/Yong-Wang.png"
+    src="images/staff/Yong-Wang.png"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
   >
