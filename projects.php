@@ -158,7 +158,7 @@
                 </div>
                 <div class="project-card-body">
                     <div class="location"><i class="bi bi-geo-alt-fill"></i> Burkina Faso, West Africa</div>
-                    <p>In January 2025, IES was awarded a contract by the <strong>WMO</strong> to supply and install a complete system for data integration, visualization, surveillance and weather forecasting for the Agence Nationale de la Météorologie (<strong>ANAM</strong>) in Burkina Faso. FAT was completed mid-2025 and SAT with user training was successfully completed in November 2025. The system is fully operational and was delivered on schedule.</p>
+                    <p>In January 2025, IES completed a <strong>WMO</strong> project to supply and install a complete system for data integration, visualization, surveillance and weather forecasting for the Agence Nationale de la Météorologie (<strong>ANAM</strong>) in Burkina Faso. FAT was completed mid-2025 and SAT with user training was successfully completed in November 2025. The system is fully operational and was delivered on schedule.</p>
                 </div>
                 <div class="project-card-footer">
                     <i class="bi bi-tag-fill" style="color:#005baa;"></i> Met-WebGIS &nbsp;|&nbsp; WMO Contract &nbsp;|&nbsp; Weather Forecasting
@@ -180,7 +180,7 @@
                 </div>
             </div>
     <!-- KENYA AVIATION -->
-<div class="project-card">
+<!--div class="project-card">
     <div class="project-card-header">
         <span class="badge-status badge-recent">Completed 2025</span>
         <h4>SADIS Aviation Weather Briefing System — Kenya Meteorological Department</h4>
@@ -192,7 +192,7 @@
     <div class="project-card-footer">
         <i class="bi bi-tag-fill" style="color:#005baa;"></i> WAFS-WebGIS &nbsp;|&nbsp; SADIS Certified &nbsp;|&nbsp; 10 Airports &nbsp;|&nbsp; Kenya
     </div>
-</div>
+        </div-->
         </div>
     </div>
 </section>
