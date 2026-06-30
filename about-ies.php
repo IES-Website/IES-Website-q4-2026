@@ -277,6 +277,7 @@
     src="images/staff/Yong-Wang.png"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
+      style="width: 150px; height: 150px;"
   >
 
   <div class="card-body">
