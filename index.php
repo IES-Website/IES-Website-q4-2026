@@ -2,7 +2,7 @@
 
 <!-- HERO SECTION -->
 <section class="hero" style="background-image: url('images/hero212529.png');">
-<!--section class="hero" style="background-image: url('images/hero212529.png'); height: 35vh; display: flex; align-items: center; justify-content: center;"-->
+<!--section class="hero" style="background-image: url('images/hero212529.png'); height: 35vh; display: flex; align-items: center; justify-content: center;"--><!--Jun-30-2026-->
 
     <div class="hero-content">
         <h1>Info-Electronics Systems</h1>
@@ -19,7 +19,7 @@
 
 <!-- ABOUT US -->
 <!--div class="card"-->
-    <section id="about" class="section card" role="region" aria-labelledby="about-heading">
+    <section id="about" class="section card" role="region" aria-labelledby="about-heading"><!--2-July-2026-->
     <div class="card-body text-left">
         <div class="card card-img"> 
            
