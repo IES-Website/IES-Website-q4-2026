@@ -81,7 +81,7 @@ function googleTranslateElementInit() {
           </ul>
         </li>         
            <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="/" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Software Products
           </a>
           <ul class="dropdown-menu">
@@ -91,7 +91,7 @@ function googleTranslateElementInit() {
               <li><a class="dropdown-item" href="/wafs-webgis.php">WAFS-WebGIS</a></li>
                               </ul>
                 <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="/" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             System Solutions
                         </a>
             <ul class="dropdown-menu">
