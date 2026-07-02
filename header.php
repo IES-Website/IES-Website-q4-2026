@@ -46,7 +46,7 @@ function googleTranslateElementInit() {
   <div class="container-fluid">
     
       <a class="nav-logo" href="#">
-      <img src="images/logo2.png" alt="IES" width="#" height="100px">
+      <img src="images/logo2.png" alt="IES" style="height:100px; width:auto;"> 
     </a>
       <!-- HAMBURGER -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
