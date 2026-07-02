@@ -81,9 +81,9 @@
     
     </div>
 </section>
-------------------------------------
+
 <!-- CONTENT SECTION WITH SLIDER -->
-----------------------------------------
+        
 <section class="section projects">
     <div class="container">
         
@@ -126,9 +126,9 @@
     </div>
      
 </section>
---------------------------------------
+
 <!-- PARTNERS CAROUSEL -->
---------------------------------------    
+   
 <section class="section partners">
     <div class="container">
     
