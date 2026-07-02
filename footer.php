@@ -69,11 +69,8 @@
 
         <!-- Back To Top Button  -->
 
-        <a id="backTop">Back To Top</a>
-       
-       
-      
-
+        <!--a id="backTop">Back To Top</a>
+                
 <script>
 // Slider
 let slides = document.querySelectorAll(".slide");
@@ -106,9 +103,8 @@ window.addEventListener('scroll', () => {
 backTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 });
-</script>
+</script-->
 
    </body>
-
  
 </html>
