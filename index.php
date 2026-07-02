@@ -18,7 +18,8 @@
 
 
 <!-- ABOUT US -->
-<div class="card">
+<!--div class="card"-->
+    <section id="about" class="section card" role="region" aria-labelledby="about-heading">
     <div class="card-body text-left">
         <div class="card card-img"> 
            
@@ -34,7 +35,7 @@
                     costs.</p>
                 <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
             </div>
-        
+        </div>
          </div>
 </section>
 
