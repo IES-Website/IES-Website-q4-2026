@@ -29,10 +29,12 @@
                     in Montreal, Canada. Our Indian joint-venture company, IES India, based in New Delhi, was 
                     incorporated in 1994. Our Quality Management System (QMS) is certified as compliant with ISO 
                     9001:2015. 
+                </p>
                     <p>IES is a partnership-oriented company. We collaborate with and represent numerous North 
                     American and European companies around the world. For our partners, we provide an 
                     established presence in these markets without requiring them to incur significant marketing 
-                    costs.</p>
+                    costs.
+                    </p>
                 <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
             </div>
         </div>
