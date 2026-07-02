@@ -50,7 +50,10 @@
                     	<p><i class="fa fa-envelope" style="color: #fff;"></i> 
                     <a href="mailto:contact@info-electronics.com">contact@info-electronics.com</a></p>
                 </div>
-         
+          </div>
+
+        </div>
+    </div>
 
     <div class="footer-bottom">
         <div class="footer-container bottom-flex">
@@ -58,10 +61,7 @@
             <p>Maintained By IES Marketing</p>
         </div>
     </div>
-			  </div>
-
-        </div>
-    </div>
+			 
 </footer>
 
 
