@@ -32,7 +32,7 @@
 					<li><a href="https://www.info-electronics.co.in/contactus.html" target="_blank"><i class="t"></i>Legacy site-IES India</a></li>
 					 <li><a href="#" class="termly-display-preferences"><i class=""></i> Preferences</a></li>
                     <li><a href="/info-electronics-systems-cookies.php"><i class=""></i> Cookies</a></li>
-                    <li><a href="http://www.info-electronics.com/info-electronics-systems-privacy-policy.php"></i> Privacy Notice</a></li>
+                    <li><a href="http://www.info-electronics.com/info-electronics-systems-privacy-policy.php"></i>Privacy Notice</a></li>
 					<li><a href="https://webmail.easyhosting.com/#/login"><i class=""></i> Webmail</a></li>
                 </ul>
                            </div>
@@ -50,15 +50,16 @@
                     	<p><i class="fa fa-envelope" style="color: #fff;"></i> 
                     <a href="mailto:contact@info-electronics.com">contact@info-electronics.com</a></p>
                 </div>
-            </div>
-
-        </div>
-    </div>
+         
 
     <div class="footer-bottom">
         <div class="footer-container bottom-flex">
             <p>2026 © All rights reserved for IES Inc.</p>
             <p>Maintained By IES Marketing</p>
+        </div>
+    </div>
+			  </div>
+
         </div>
     </div>
 </footer>
