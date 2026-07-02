@@ -71,6 +71,7 @@ function googleTranslateElementInit() {
             <li><a class="dropdown-item" href="/info-electronics-systems-downloads.php">Brochures</a></li>
           </ul>
         </li>
+          
        <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Services
@@ -79,7 +80,8 @@ function googleTranslateElementInit() {
             <li><a class="dropdown-item" href="/professional-services.php">Professional Services</a></li>
               <li><a class="dropdown-item" href="/commercial-services.php">Commercial Services</a></li>
           </ul>
-        </li>         
+        </li> 
+          
            <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Software Products
@@ -90,6 +92,8 @@ function googleTranslateElementInit() {
               <li><hr class="dropdown-divider"></li>
               <li><a class="dropdown-item" href="/wafs-webgis.php">WAFS-WebGIS</a></li>
                               </ul>
+        </li>
+          
                 <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             System Solutions
@@ -98,7 +102,10 @@ function googleTranslateElementInit() {
                 <li><a class="dropdown-item" href="/amdar-webgis.php">AMDAR</a></li>
               <li><a class="dropdown-item" href="/sand-dust-storm.php">SDS</a></li>
                <li><a class="dropdown-item" href="/ews-ibf.php">IbF</a></li>
-                         </ul>
+                    
+            </ul>
+        </li>   
+          
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Instruments
@@ -110,8 +117,7 @@ function googleTranslateElementInit() {
                                       </ul>
            <li class="nav-item">
               <a class="nav-link" href="/news.php">News</a>
-            </li>
-      
+              </li>
       </ul>  <!-- end of nav links ul — already there -->
 
       <!-- LANGUAGE TOGGLE — ADD THIS -->
