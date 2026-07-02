@@ -1,7 +1,7 @@
 <?php include 'header.php'; ?>
 
 <!-- HERO SECTION -->
-<!--section class="hero" style="background-image: url('images/hero212529.png');"-->
+<section class="hero" style="background-image: url('images/hero212529.png');">
 <!--section class="hero" style="background-image: url('images/hero212529.png'); height: 35vh; display: flex; align-items: center; justify-content: center;"-->
 
     <div class="hero-content">
