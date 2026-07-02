@@ -43,7 +43,8 @@
 
 <!-- FEATURE TILES WITH IMAGES -->
 <section class="section">
-    <div class="container card-grid">
+    <div class="container">
+        <div class="card-grid">
 <div class="card">
     <div class="card-body">
         <div class="card-icon">
@@ -82,6 +83,7 @@
 </div>
 
     
+    </div>
     </div>
 </section>
 
