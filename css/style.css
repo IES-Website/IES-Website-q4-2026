@@ -492,18 +492,13 @@ a:hover {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-}
+   }
 .footer-column .iso-cert {
     margin-top: 15px;
     height: 60px;
     width: auto;
     object-fit: contain;
     display: block;
-}
-.about-flex {
-    display: flex;
-    align-items: flex-start;
-    gap: 20px;
 }
 .about-text {
     flex: 1;
@@ -524,6 +519,7 @@ header nav ul {
     display: flex;
     flex-direction: column;
     gap: 15px;
+    align-items: flex-start;
 }
 
 .iso-and-title {
