@@ -1,5 +1,4 @@
-    <footer>
-     <footer class="footer">
+         <footer class="footer">
     <div class="footer-top">
         <div class="footer-container">
 
