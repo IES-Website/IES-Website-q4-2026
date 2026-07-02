@@ -182,15 +182,6 @@ a:hover {
 }
 
 /* DROPDOWNS */
-.dropdown-menu {
-    left: 0;
-    padding: 10px 0;
-    min-width: 200px;
-    border-radius: 6px;
-    flex-direction: column;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
-}
-
 .dropdown-menu .dropdown-item {
     color: #fff !important;
 }
@@ -205,6 +196,9 @@ a:hover {
     padding: 10px 0;
     border-radius: 6px;
     box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    left: 0;
+    min-width: 200px;
+        
 }
 
 /* SUBMENU LINKS */
