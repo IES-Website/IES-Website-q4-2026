@@ -182,17 +182,6 @@ a:hover {
 }
 
 /* DROPDOWNS */
-
-/* FORCE REMOVE BULLETS FROM NAVBAR */
-.main-nav ul,
-.main-nav li,
-.nav-menu,
-.nav-menu li,
-header ul,
-header nav ul {
-    list-style: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
 .dropdown-menu .dropdown-item {
     color: #fff !important;
 }
@@ -361,16 +350,21 @@ header nav ul {
     text-decoration: none;
 }
 
-/* CONTENT SLIDER */
+/* ─────────────────────────────────────────── */
+/* CONTENT SLIDER — FIXED FOR IMAGE OVERFLOW */
+/* ─────────────────────────────────────────── */
 .slider {
     position: relative;
     overflow: hidden;
     border-radius: 10px;
+    width: 100%;
+    max-width: 100%;
 }
 
 .slide {
     display: none;
     text-align: center;
+    width: 100%;
 }
 
 .slide.active {
@@ -385,9 +379,12 @@ header nav ul {
 
 .slide img {
     width: 100%;
+    max-width: 100%;
+    height: auto;
     max-height: 400px;
     object-fit: cover;
     border-radius: 10px;
+    display: block;
 }
 
 .slide-desc {
@@ -407,7 +404,7 @@ header nav ul {
     cursor: pointer;
     border-radius: 50%;
     transition: 0.3s;
-    z-index: 10;
+    z-index: 15;
 }
 
 .slide-btn:hover {
@@ -417,35 +414,48 @@ header nav ul {
 .slide-btn.prev { left: 10px; }
 .slide-btn.next { right: 10px; }
 
-/* PARTNER CAROUSEL */
+/* ─────────────────────────────────────────── */
+/* PARTNER CAROUSEL — FIXED FOR IMAGE OVERFLOW */
+/* ─────────────────────────────────────────── */
 .partner-carousel {
     display: flex;
     gap: 20px;
     overflow-x: auto;
+    overflow-y: hidden;
     padding: 20px 0;
-    justify-content: center;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
 }
 
 .partner-item {
     flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .partner-item img {
     height: 100px;
     width: auto;
+    max-width: 200px;
+    object-fit: contain;
     filter: grayscale(100%);
     transition: 0.3s;
+    display: block;
 }
 
 .partner-item img:hover {
     filter: grayscale(0%);
 }
+
 .icon-link {
-  display: inline-flex;
-  align-items: center;
+    display: inline-flex;
+    align-items: center;
+}
 
 /* FOOTER */
-}
 .footer {
     background: #111;
     color: #ddd;
@@ -503,17 +513,38 @@ header nav ul {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-  }
+}
+.footer-column .iso-cert {
+    margin-top: 15px;
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+.about-flex {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
 .about-text {
     flex: 1;
     text-align: justify;
-
+}
+/* FORCE REMOVE BULLETS FROM NAVBAR */
+.main-nav ul,
+.main-nav li,
+.nav-menu,
+.nav-menu li,
+header ul,
+header nav ul {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
 }
 .about-flex {
     display: flex;
     flex-direction: column;
     gap: 15px;
-    align-items: flex-start;
 }
 
 .iso-and-title {
@@ -527,15 +558,36 @@ header nav ul {
 }
 
 .iso-cert {
-    margin-top: 15px;
-    height: 60px;
-    width: auto;
-    object-fit: contain;
+    width: 100px;   /* adjust as needed */
+    height: auto;
     display: block;
 }
 
 .about-text p {
     text-align: justify;
+}
+
+/* BACK TO TOP BUTTON */
+#backTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #005baa;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+    font-size: 14px;
+    z-index: 998;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#backTop:hover {
+    background: #00c8ff;
+    color: #000;
+    transform: translateY(-2px);
 }
 
 /* RESPONSIVE STYLING */
@@ -588,6 +640,15 @@ header nav ul {
     .section {
         padding: 40px 0;
     }
+
+    .slide img {
+        max-height: 300px;
+    }
+
+    .partner-item img {
+        height: 80px;
+        max-width: 150px;
+    }
 }
 
 @media (max-width: 576px) {
@@ -615,31 +676,37 @@ header nav ul {
     .hero-social a {
         font-size: 18px;
         margin: 0 8px;
-/*BACK TO TOP*/
     }
-    .back-top {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    background: #005baa;
-    color: #fff;
-    padding: 10px 18px;
-    border-radius: 4px;
-    cursor: pointer;
-    display: none;
-    font-size: 14px;
-    z-index: 999;
-    
+
+    .slide img {
+        max-height: 250px;
     }
+
+    .slide-btn {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .partner-item img {
+        height: 60px;
+        max-width: 120px;
+    }
+
+    .partner-carousel {
+        gap: 15px;
+        padding: 15px 0;
+    }
+
     .staff-photo {
-      width: 120px;          /* circle size */
-      height: 120px;         /* must match width */
-      object-fit: cover;     /* fills the circle without distortion */
-      object-position: center; /* centers the face */
-      border-radius: 50%;    /* ensures perfect circle */
-      display: block;        /* required for mx-auto centering */
-   
+        width: 120px;          /* circle size */
+        height: 120px;         /* must match width */
+        object-fit: cover;     /* fills the circle without distortion */
+        object-position: center; /* centers the face */
+        border-radius: 50%;    /* ensures perfect circle */
+        display: block;        /* required for mx-auto centering */
+    }
 }
+
 /* LANGUAGE TOGGLE */
 .lang-btn {
     color: rgba(255,255,255,0.65);
@@ -660,7 +727,8 @@ header nav ul {
     color: #ffffff;
     background: rgba(255,255,255,0.12);
 }
-    /* Google Translate — navbar styling */
+
+/* Google Translate — navbar styling */
 #google_translate_element .goog-te-gadget-simple {
     background: rgba(255,255,255,0.10) !important;
     border: 1px solid rgba(255,255,255,0.22) !important;
@@ -683,5 +751,3 @@ header nav ul {
 /* Hide the "Powered by Google" text */
 .goog-logo-link { display: none !important; }
 .goog-te-gadget { font-size: 0 !important; }
-    }
-}
