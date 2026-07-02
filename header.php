@@ -115,6 +115,7 @@ function googleTranslateElementInit() {
                <li><a class="dropdown-item" href="/instruments-and-sensors.php">Equipment</a></li>
               <li><a class="dropdown-item" href="/info-electronics-systems-Featued-Products4.php">Featured Products</a></li>
                                       </ul>
+        </li>
            <li class="nav-item">
               <a class="nav-link" href="/news.php">News</a>
               </li>
