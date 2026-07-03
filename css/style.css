@@ -120,6 +120,10 @@ a:hover {
     margin-bottom: 20px;
 }
 
+.hero-content h3 {
+    color: #fff;
+}
+
 .hero-content p {
     color: #ddd;
     font-size: 1.1rem;
