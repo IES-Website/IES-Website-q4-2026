@@ -5,7 +5,7 @@
 <section class="hero" style="background-image: url('images/hero212529.png'); height: 35vh; display: flex; align-items: center; justify-content: center;"><!--July-3-2026-->
 
     <div class="hero-content">
-        <h1>Info-Electronics Systems</h1>
+        <h2>Info-Electronics Systems</h2>
         <h3 style="color: #fff;">Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40 years. </h3>
 
         <div class="hero-social">
