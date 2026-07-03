@@ -3,8 +3,9 @@
  * Description: Complete styling for Info-Electronics Systems Inc.
  * Updated with NAV, hero, card-grid styles, 
  **/
-
+/* ─────────────────────────────────────────── */
 /* GLOBAL TYPOGRAPHY */
+/* ─────────────────────────────────────────── */
 html {
     font-family: "Inter", Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
@@ -136,8 +137,9 @@ a:hover {
     display: block;
 }
 
-
+/* ─────────────────────────────────────────── */
 /* NAVIGATION */
+/* ─────────────────────────────────────────── */
 .nav-header {
     padding: 12px 0;
     position: sticky;
@@ -263,8 +265,9 @@ a:hover {
 .hero-social a:hover {
     color: #00c8ff;
 }
-
+/* ─────────────────────────────────────────── */
 /* CARD GRID */
+/* ─────────────────────────────────────────── */
 .card-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -458,8 +461,9 @@ a:hover {
     display: inline-flex;
     align-items: center;
 }
-
+/* ─────────────────────────────────────────── */
 /* FOOTER */
+/* ─────────────────────────────────────────── */
 .footer {
     background: #111;
     color: #ddd;
