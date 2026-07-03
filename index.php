@@ -6,7 +6,7 @@
 
     <div class="hero-content">
         <h1>Info-Electronics Systems</h1>
-        <h3>Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40 years.</h3>
+        <h3 style="color: #fff;">Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40 years. </h3>
 
         <div class="hero-social">
             <a href="https://www.linkedin.com/company/info-electronics-systems-inc./"><i class="fab fa-linkedin"></i></a>
