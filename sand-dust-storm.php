@@ -32,7 +32,7 @@
     .feature-list { list-style: none; padding: 0; margin: 0; }
     .feature-list li { padding: 9px 0 9px 30px; position: relative; font-size: 0.93rem; border-bottom: 1px solid #f5ead5; color: #333; }
     .feature-list li:last-child { border-bottom: none; }
-    .feature-list li::before { content: '\F26E'; font-family: 'Bootstrap Icons'; position: absolute; left: 0; top: 9px; color: #c47a00; font-size: 1rem; }
+    .feature-list li::before { content: none; font-family: 'Bootstrap Icons'; position: absolute; left: 0; top: 9px; color: #c47a00; font-size: 1rem; }
 
     .stats-band { background: linear-gradient(135deg, #3d1f00 0%, #8b4513 100%); padding: 48px 0; }
     .stat-item { text-align: center; color: #fff; }
