@@ -230,7 +230,7 @@
 ════════════════════════════════════════════════════════════════════ -->
 <section class="sector-section" id="agriculture">
     <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-start g-5">
 
             <div class="col-lg-6 order-lg-2">
                 <div class="accent-bar agriculture-bar"></div>
@@ -281,7 +281,7 @@
 ════════════════════════════════════════════════════════════════════ -->
 <section class="sector-section" id="energy">
     <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-start g-5">
 
             <div class="col-lg-6">
                 <div class="accent-bar energy-bar"></div>
@@ -334,7 +334,7 @@
 ════════════════════════════════════════════════════════════════════ -->
 <section class="sector-section" id="insurance">
     <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-start g-5">
 
             <div class="col-lg-6 order-lg-2">
                 <div class="accent-bar insurance-bar"></div>
@@ -385,7 +385,7 @@
 ════════════════════════════════════════════════════════════════════ -->
 <section class="sector-section" id="recreation">
     <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-start g-5">
 
             <div class="col-lg-6">
                 <div class="accent-bar recreation-bar"></div>
