@@ -35,7 +35,7 @@
                     established presence in these markets without requiring them to incur significant marketing 
                     costs.
                     </p>
-                <a href="#" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
+                <a href="partners.php" class="link-info link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover"> More Info </a>
             </div>
         </div>
          </div>
