@@ -80,7 +80,7 @@
     }
     .feature-list li:last-child { border-bottom: none; }
     .feature-list li::before {
-        content: '\F26E'; font-family: 'Bootstrap Icons';
+        content: none; font-family: 'Bootstrap Icons';
         position: absolute; left: 0; top: 9px; color: #087990; font-size: 1rem;
     }
 
