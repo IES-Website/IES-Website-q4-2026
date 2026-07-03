@@ -177,7 +177,7 @@
 ════════════════════════════════════════════════════════════════════ -->
 <section class="sector-section" id="aviation">
     <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-start g-5">
 
             <div class="col-lg-6">
                 <div class="accent-bar aviation-bar"></div>
