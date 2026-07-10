@@ -23,7 +23,7 @@
             </ol>
         </nav>
         <h1 class="mb-3">About Us</h1>
-        <p class="lead"> #</p>
+        <p class="lead"></p>
     </div>
 
 <!--section class="hero" style="background-image: url('images/hero212529.png');">
