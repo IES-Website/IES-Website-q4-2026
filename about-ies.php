@@ -1,6 +1,15 @@
 <?php include 'header.php'; ?>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 <style>
+.page-hero { background: linear-gradient(135deg, #001829 0%, #052c65 60%, #005baa 100%); padding: 56px 0 44px; position: relative; overflow: hidden; }
+    .page-hero::after { content: ''; position: absolute; right: -60px; top: -60px; width: 340px; height: 340px; border-radius: 50%; border: 55px solid rgba(8,121,144,0.10); pointer-events: none; }
+    .page-hero h1 { color: #fff; }
+    .page-hero p.lead { color: rgba(255,255,255,0.80); max-width: 660px; }
+    .breadcrumb-item a { color: #00c8ff; text-decoration: none; }
+    .breadcrumb-item.active { color: rgba(255,255,255,0.55); }
+    .breadcrumb-item + .breadcrumb-item::before { color: rgba(255,255,255,0.35); }
+
+    .sec-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #087990; display: block; margin-bottom: 6px; }
 
 </style>
 
