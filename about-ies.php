@@ -14,7 +14,19 @@
 </style>
 
 <!-- HERO SECTION -->
-<section class="hero" style="background-image: url('images/hero212529.png');">
+<section class="page-hero">
+    <div class="container position-relative">
+        <nav aria-label="breadcrumb" class="mb-3">
+            <ol class="breadcrumb mb-0" style="background:transparent; padding:0;">
+                <li class="breadcrumb-item"><a href="index.php">What We Do</a></li>
+                <li class="breadcrumb-item active">About Us</li>
+            </ol>
+        </nav>
+        <h1 class="mb-3">About Us</h1>
+        <p class="lead"> #</p>
+    </div>
+
+<!--section class="hero" style="background-image: url('images/hero212529.png');">
     <div class="hero-content">
         <h1>About Us</h1>
         <h3></h3>      
