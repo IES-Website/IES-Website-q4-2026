@@ -89,9 +89,9 @@ function googleTranslateElementInit() {
           <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="/met-webgis.php">Met-WebGIS</a></li>
               <li><a class="dropdown-item" href="/3d-globe.php">3D-Module</a></li> 
-              <li><hr class="dropdown-divider">Aviation</li>
+              <li><hr class="dropdown-divider"></li>
               <li><a class="dropdown-item" href="/wafs-webgis.php">WAFS-WebGIS</a></li>
-              <li><hr class="dropdown-divider">Solution</li>
+              <li><hr class="dropdown-divider"></li>
                 <li><a class="dropdown-item" href="/amdar-webgis.php">Aircraft Meteorological Data Relay (AMDAR)</a></li>
                   <li><a class="dropdown-item" href="/sand-dust-storm.php">Sand and dust storms (SDS)</a></li>
                        <li><a class="dropdown-item" href="/ews-ibf.php">Impact-based forecasting (IbF)</a></li>
