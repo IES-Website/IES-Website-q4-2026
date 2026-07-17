@@ -99,9 +99,9 @@ function googleTranslateElementInit() {
             System Solutions
                         </a>
             <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="/amdar-webgis.php">AMDAR</a></li>
-              <li><a class="dropdown-item" href="/sand-dust-storm.php">SDS</a></li>
-               <li><a class="dropdown-item" href="/ews-ibf.php">IbF</a></li>
+                <li><a class="dropdown-item" href="/amdar-webgis.php">Aircraft Meteorological Data Relay (AMDAR)</a></li>
+              <li><a class="dropdown-item" href="/sand-dust-storm.php">Sand and dust storms (SDS)</a></li>
+               <li><a class="dropdown-item" href="/ews-ibf.php">Impact-based forecasting (IbF)</a></li>
                     
             </ul>
         </li>   
