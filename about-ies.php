@@ -110,7 +110,7 @@
         <div class="card border-0 staff-card text-center mb-4">
             
 <!--JA Photo-->
-      <img src="images/staff/ha-profile.jpg"
+      <img src="images/staff/JA-Profile.jpg"
     alt="Staff Photo"
     class="rounded-circle object-fit-cover mx-auto mt-3 staff-photo"
       style="width: 150px; height: 150px;"
