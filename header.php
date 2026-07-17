@@ -98,7 +98,7 @@ function googleTranslateElementInit() {
                               </ul>
         </li>
           
-                <li class="nav-item dropdown">
+                <!--li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             System Solutions
                         </a>
@@ -108,7 +108,7 @@ function googleTranslateElementInit() {
                        <li><a class="dropdown-item" href="/ews-ibf.php">Impact-based forecasting (IbF)</a></li>
                     
             </ul>
-        </li>   
+      </li-->   
           
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
