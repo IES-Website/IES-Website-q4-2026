@@ -231,6 +231,10 @@ $status = $_GET['status'] ?? '';
                             <i class="bi bi-send me-2"></i>Send Message
                         </button>
 
+                                <div class="cf-turnstile"
+                         data-sitekey="1x00000000000000000000AA">
+                    </div>
+
                     </form>
                 </div>
             </div>
