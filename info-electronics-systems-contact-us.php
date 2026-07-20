@@ -89,57 +89,105 @@ $status = $_GET['status'] ?? '';
     </div>
 </section>
 
-<?php
-function validateTurnstile($token, $secret, $remoteip = null) {
-    $url = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
+class TurnstileValidator {
+  constructor(secretKey, timeout = 10000) {
+    this.secretKey = secretKey;
+    this.timeout = timeout;
+  }
 
-    $data = [
-        'secret' => $secret,
-        'response' => $token
-    ];
-
-    if ($remoteip) {
-        $data['remoteip'] = $remoteip;
+  async validate(token, remoteip, options = {}) {
+    // Input validation
+    if (!token || typeof token !== "string") {
+      return { success: false, error: "Invalid token format" };
     }
 
-    $options = [
-        'http' => [
-            'header' => "Content-type: application/x-www-form-urlencoded\r\n",
-            'method' => 'POST',
-            'content' => http_build_query($data)
-        ]
-    ];
-
-    $context = stream_context_create($options);
-    $response = file_get_contents($url, false, $context);
-
-    if ($response === FALSE) {
-        return ['success' => false, 'error-codes' => ['internal-error']];
+    if (token.length > 2048) {
+      return { success: false, error: "Token too long" };
     }
 
-    return json_decode($response, true);
+    // Prepare request
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), this.timeout);
 
+    try {
+      const formData = new FormData();
+      formData.append("secret", this.secretKey);
+      formData.append("response", token);
+
+      if (remoteip) {
+        formData.append("remoteip", remoteip);
+      }
+
+      if (options.idempotencyKey) {
+        formData.append("idempotency_key", options.idempotencyKey);
+      }
+
+      const response = await fetch(
+        "https://challenges.cloudflare.com/turnstile/v0/siteverify",
+        {
+          method: "POST",
+          body: formData,
+          signal: controller.signal,
+        },
+      );
+
+      const result = await response.json();
+
+      // Additional validation
+      if (result.success) {
+        if (
+          options.expectedAction &&
+          result.action !== options.expectedAction
+        ) {
+          return {
+            success: false,
+            error: "Action mismatch",
+            expected: options.expectedAction,
+            received: result.action,
+          };
+        }
+
+        if (
+          options.expectedHostname &&
+          result.hostname !== options.expectedHostname
+        ) {
+          return {
+            success: false,
+            error: "Hostname mismatch",
+            expected: options.expectedHostname,
+            received: result.hostname,
+          };
+        }
+      }
+
+      return result;
+    } catch (error) {
+      if (error.name === "AbortError") {
+        return { success: false, error: "Validation timeout" };
+      }
+
+      console.error("Turnstile validation error:", error);
+      return { success: false, error: "Internal error" };
+    } finally {
+      clearTimeout(timeoutId);
+    }
+  }
 }
 
 // Usage
-$secret_key = 'your-secret-key';
-$token = $_POST['cf-turnstile-response'] ?? '';
-$remoteip = $\_SERVER['HTTP_CF_CONNECTING_IP'] ??
-$\_SERVER['HTTP_X_FORWARDED_FOR'] ??
-$\_SERVER['REMOTE_ADDR'];
+const validator = new TurnstileValidator(process.env.TURNSTILE_SECRET_KEY);
 
-$validation = validateTurnstile($token, $secret_key, $remoteip);
+const result = await validator.validate(token, remoteip, {
+  expectedAction: "login",
+  expectedHostname: "example.com",
+});
 
-if ($validation['success']) {
-// Valid token - process form
-echo "Form submission successful!";
-// Process your form data here
+if (result.success) {
+  // Process the request
 } else {
-// Invalid token - show error
-echo "Verification failed. Please try again.";
-error_log('Turnstile validation failed: ' . implode(', ', $validation['error-codes']));
+  // Handle failure
+  console.log("Validation failed:", result.error);
 }
-?>
 <!-- STATUS ALERTS -->
 <?php if ($status === 'success'): ?>
 <div class="container mt-4">
@@ -276,14 +324,14 @@ error_log('Turnstile validation failed: ' . implode(', ', $validation['error-cod
                             <textarea class="form-control" id="message" name="message" rows="5"
                                       placeholder="Tell us about your project or requirements..." required></textarea>
                         </div>
-
+                             <div class="cf-turnstile"
+                         data-sitekey="1x00000000000000000000AA">
+                    </div>
                         <button type="submit" class="btn-submit">
                             <i class="bi bi-send me-2"></i>Send Message
                         </button>
 
-                                <div class="cf-turnstile"
-                         data-sitekey="1x00000000000000000000AA">
-                    </div>
+                               
 
                     </form>
                 </div>
