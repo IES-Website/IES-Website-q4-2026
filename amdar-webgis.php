@@ -90,7 +90,7 @@
         <nav aria-label="breadcrumb" class="mb-3">
             <ol class="breadcrumb mb-0" style="background:transparent; padding:0;">
                 <li class="breadcrumb-item"><a href="index.php">Home</a></li>
-                <!--li class="breadcrumb-item"><a href="#">Solutions</a></li-->
+                <!--li class="breadcrumb-item"><a href="met-webgis.php">Met-WebGIS</a></li-->
                 <li class="breadcrumb-item active">AMDAR System</li>
             </ol>
         </nav>
