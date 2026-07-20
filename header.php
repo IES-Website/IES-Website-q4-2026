@@ -26,7 +26,8 @@
     
     <script>window.gtranslateSettings = {"default_language":"en","detect_browser_language":true,"languages":["en","fr"],"wrapper_selector":".gtranslate_wrapper","flag_style":"3d","alt_flags":{"en":"canada","fr":"quebec"}}</script>
 <script src="https://cdn.gtranslate.net/widgets/latest/flags.js" defer></script>
-<!--script type="text/javascript">
+
+    <!--script type="text/javascript">
 function googleTranslateElementInit() {
     new google.translate.TranslateElement({
         pageLanguage: 'en',
@@ -37,7 +38,7 @@ function googleTranslateElementInit() {
 }
 </script>
 <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script-->
-    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    
 </head>
 
 <body>
