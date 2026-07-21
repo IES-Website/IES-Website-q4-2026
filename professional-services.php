@@ -129,16 +129,19 @@
                             <i class="bi bi-code-slash" style="font-size:40px; color:#005baa;"></i></div>
                         <h3 style="font-size:1rem;">Software Development</h3>
                     </a>
-                    <a href="#Systems Integration"  class="card text-center" style="padding:24px;">
-                        <div class="card-icon"><i class="bi bi-diagram-3" style="font-size:40px; color:#005baa;"></i></div>
+                    <a href="#systems-integration"  class="card text-center" style="padding:24px;">
+                        <div class="card-icon">
+                            <i class="bi bi-diagram-3" style="font-size:40px; color:#005baa;"></i></div>
                         <h3 style="font-size:1rem;">Systems Integration</h3>
                     </a>
-                    <a href="#Quality Management"  class="card text-center" style="padding:24px;">
-                        <div class="card-icon"><i class="bi bi-patch-check" style="font-size:40px; color:#005baa;"></i></div>
+                    <a href="#quality-management"  class="card text-center" style="padding:24px;">
+                        <div class="card-icon">
+                            <i class="bi bi-patch-check" style="font-size:40px; color:#005baa;"></i></div>
                         <h3 style="font-size:1rem;">Quality Management</h3>
                     </a>
-                    <a href="#PWGSC Contracting" class="card text-center" style="padding:24px;">
-                        <div class="card-icon"><i class="bi bi-building-check" style="font-size:40px; color:#005baa;"></i></div>
+                    <a href="#pwgsc-contracting" class="card text-center" style="padding:24px;">
+                        <div class="card-icon">
+                            <i class="bi bi-building-check" style="font-size:40px; color:#005baa;"></i></div>
                         <h3 style="font-size:1rem;">PWGSC Contracting</h3>
                     </a>
                 </div>
