@@ -19,8 +19,9 @@
         position: sticky;
         top: 5px;
         z-index: 900;
-        background: #fff;
-        border-bottom: 2px solid #dce8f0;
+        background: rgba(255, 255, 255, 0.85);
+        border-bottom: 2px solid rgba(220, 232, 240, 0.8);
+       
     }
     .sector-nav-inner {
         display: flex;
