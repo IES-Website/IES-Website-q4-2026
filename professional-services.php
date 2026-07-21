@@ -41,7 +41,7 @@
     }
     .feature-list li:last-child { border-bottom: none; }
     .feature-list li::before {
-        content:#; font-family: 'Bootstrap Icons';
+        content:none; font-family: 'Bootstrap Icons';
         position: absolute; left: 0; top: 9px; color: #087990; font-size: 1rem;
     }
 
