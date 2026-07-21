@@ -166,7 +166,7 @@
             </div>
 
             <!-- INDIA HELIPORT -->
-            <div class="project-card">
+            <!--div class="project-card">
                 <div class="project-card-header">
                     <span class="badge-status badge-recent">Completed 2023</span>
                     <h4>Automated Weather Observation System for Heliports — India</h4>
@@ -178,7 +178,7 @@
                 <div class="project-card-footer">
                     <i class="bi bi-tag-fill" style="color:#005baa;"></i> AWOS &nbsp;|&nbsp; Aviation &nbsp;|&nbsp; India
                 </div>
-            </div>
+        </div-->
     
             <!-- KENYA AVIATION -->
 <!--div class="project-card">
