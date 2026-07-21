@@ -227,7 +227,9 @@ $status = $_GET['status'] ?? '';
                                       placeholder="Tell us about your project or requirements..." required></textarea>
                         </div>
                              <div class="cf-turnstile"
-                         data-sitekey="1x00000000000000000000AA">
+                                 data-sitekey="1x00000000000000000000AA"
+                                 data-theme="light"
+                                 data-size="normal">
                     </div>
                         <button type="submit" class="btn-submit">
                             <i class="bi bi-send me-2"></i>Send Message
