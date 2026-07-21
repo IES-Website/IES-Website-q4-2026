@@ -138,7 +138,7 @@
             <!-- TONGA -->
             <div class="project-card">
                 <div class="project-card-header">
-                    <span class="badge-status badge-recent">Completed 2025</span>
+                    <span class="badge-status badge-recent">Completed</span>
                     <h4>Integrated Forecasting Platform &amp; Early Warning System — Tonga</h4>
                 </div>
                 <div class="project-card-body">
@@ -153,7 +153,7 @@
             <!-- BURKINA FASO -->
             <div class="project-card">
                 <div class="project-card-header">
-                    <span class="badge-status badge-recent">Completed 2025</span>
+                    <span class="badge-status badge-recent">Completed</span>
                     <h4>Data Integration, Visualization &amp; Forecasting System — ANAM, Burkina Faso</h4>
                 </div>
                 <div class="project-card-body">
