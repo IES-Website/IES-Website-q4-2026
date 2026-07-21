@@ -17,7 +17,7 @@
     /* ── STICKY SECTOR NAV ── */
     .sector-nav {
         position: sticky;
-        top: 56px;
+        top: 25px;
         z-index: 900;
         background: #fff;
         border-bottom: 2px solid #dce8f0;
