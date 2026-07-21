@@ -572,7 +572,7 @@
                     We accept CVs in PDF or Word format. Strong applicants are kept on file and contacted when a suitable opening arises.
                 </p>
 
-                <div class="card mt-4" style="border-left:5px solid #005baa;">
+                <!--div class="card mt-4" style="border-left:5px solid #005baa;">
                     <div class="card-body" style="padding:20px;">
                         <h6 style="color:#052c65; margin-bottom:10px;">
                             <i class="bi bi-envelope-fill me-2" style="color:#087990;"></i>
@@ -586,7 +586,7 @@
                             with the subject line <strong>"Career Application — [Your Name]"</strong>.
                         </p>
                     </div>
-                </div>
+            </div-->
 
                 <!-- ISO note -->
                 <div class="mt-4 p-4 rounded" style="background:#f4f8fc; border:1px solid #dce8f0;">
