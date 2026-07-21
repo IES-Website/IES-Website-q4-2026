@@ -284,13 +284,9 @@
                 <ul class="feature-list mt-3">
                     <li>ISO 9001:2015 certified Quality Management System</li>
                     <li>Software Quality Management processes</li>
-                    <li>Test Management and acceptance testing procedures</li>
-                    <li>Problem and Change Management workflows</li>
                     <li>Business Process Engineering methodologies</li>
-                    <li>Project set-up and progress monitoring</li>
                     <li>Configuration management and version control</li>
-                    <li>Documentation and deliverable management</li>
-                </ul>
+                 </ul>
             </div>
             <div class="col-lg-6">
                 <div class="row g-3">
