@@ -361,18 +361,24 @@
                 <h3>Canadian Organizations</h3>
                 <p>Meteorological Service of Canada (MSC), Department of National Defence (DND), Canadian Space Agency, Hydro-Québec.</p>
             </div>
-
             <div class="card">
+                <div class="card-icon"><i class="bi bi-globe-americas" style="font-size:45px; color:#005baa;"></i></div>
+                <h3>International</h3>
+                <p>India Meteorological Department (IMD), Central Water Commission (CWC), Snow and Avalanche Study Establishment (SASE), Tonga Meteorological Services (TMS), Hong Kong, Brunei, Korea.</p>
+		<p>Kenya Meteorological Department (KMD), Burkina Faso ANAM, Saudi National Meteorological Center (NCM), Bahrain Meteorological Service, Morocco, Somalia.</p>
+            </div>
+
+            <!--div class="card">
                 <div class="card-icon"><i class="bi bi-globe-americas" style="font-size:45px; color:#005baa;"></i></div>
                 <h3>Asian &amp; Pacific Clients</h3>
                 <p>India Meteorological Department (IMD), Central Water Commission (CWC), Snow and Avalanche Study Establishment (SASE), Tonga Meteorological Services (TMS), Hong Kong, Brunei, Korea.</p>
-            </div>
+        </div-->
 
-            <div class="card">
+            <!--div class="card">
                 <div class="card-icon"><i class="bi bi-globe-africa" style="font-size:45px; color:#005baa;"></i></div>
                 <h3>African &amp; Middle East Clients</h3>
                 <p>Kenya Meteorological Department (KMD), Burkina Faso ANAM, Saudi National Meteorological Center (NCM), Bahrain Meteorological Service, Morocco, Somalia.</p>
-            </div>
+        </div-->
 
         </div>
     </div>
