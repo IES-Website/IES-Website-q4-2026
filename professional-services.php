@@ -164,7 +164,7 @@
                 <span class="sec-label">Service 01</span>
                 <h2>Software Development</h2>
                 <p class="text-muted">
-                    IES provides software development services to clients worldwide, including in Canada and India. With our ISO 9001:2015-certified Quality Management System, we follow a well-defined <strong>Software Development Life Cycle (SDLC)</strong> that incorporates all key processes, including configuration management, verification and validation.
+                    IES provides software development services to clients worldwide. With our ISO 9001:2015-certified Quality Management System, we follow a well-defined <strong>Software Development Life Cycle (SDLC)</strong> that incorporates all key processes, including configuration management, verification and validation.
                 </p>
                 <p class="text-muted">
                     Our team is highly experienced in software development and utilizes state-of-the-art tools and technologies. We also employ robust tools for verification and validation, as well as for issue reporting and tracking.
