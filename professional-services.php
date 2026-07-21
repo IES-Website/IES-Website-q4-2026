@@ -312,7 +312,7 @@
                         <div class="card text-center" style="padding:20px;">
                             <div class="card-icon"><i class="bi bi-shield-check" style="font-size:36px; color:#005baa;"></i></div>
                             <h3 style="font-size:0.95rem;">Test Management</h3>
-                            <p style="font-size:0.85rem;">FAT and SAT testing procedures for every delivery</p>
+                            <p style="font-size:0.85rem;">Factory Acceptance Testing (FAT) and Site Acceptance Testing (SAT) testing procedures for every delivery</p>
                         </div>
                     </div>
                     <div class="col-md-6">
