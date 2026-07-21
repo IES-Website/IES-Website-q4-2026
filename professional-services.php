@@ -169,7 +169,7 @@
                 <p class="text-muted">
                     Our team is highly experienced in software development and utilizes state-of-the-art tools and technologies. We also employ robust tools for verification and validation, as well as for issue reporting and tracking.
                 </p>
-                <ul class="feature-list mt-3" style="list-style:none !important; padding-left:0 !important; margin-left:0 !important;">>
+                <ul class="feature-list mt-3">
                     <li>Custom web-based GIS and environmental monitoring applications</li>
                     <li>Data integration, processing and visualization platforms</li>
                     <li>Decision Support Systems for meteorology and hydrology</li>
