@@ -234,15 +234,11 @@ $status = $_GET['status'] ?? '';
                                 </div>
                             </div>
 
-<button type="submit" class="btn-submit">
-    <i class="bi bi-send me-2"></i>Send Message
-</button>
-
-                    </div>
                         <button type="submit" class="btn-submit">
-                            <i class="bi bi-send me-2"></i>Send Message
-                        </button>
+                        <i class="bi bi-send me-2"></i>Send Message
+                    </button>
 
+                    
                                
 
                     </form>
