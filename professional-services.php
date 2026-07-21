@@ -275,9 +275,9 @@
                 </div>
                 <span class="sec-label">Service 03</span>
                 <h2>Quality Management</h2>
-                <p class="text-muted">
+                <!--p class="text-muted">
                     IES' Quality Management System (QMS) is registered as being in conformity with <strong>ISO 9001:2015</strong>. We provide concrete, practical, day-to-day implementation methodologies, techniques and solutions for employees and end-users.
-                </p>
+            </p-->
                 <p class="text-muted">
                     Our QMS governs all aspects of project delivery — from initial requirements capture through to final acceptance testing — ensuring consistent, high-quality outcomes on every engagement.
                 </p>
