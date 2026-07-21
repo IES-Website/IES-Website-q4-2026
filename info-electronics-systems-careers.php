@@ -369,7 +369,7 @@
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development</span>
-                        <h4>Full-Stack Developer / Software Development Manager for IES Canada</h4>
+                        <h4>Full-Stack GIS Developer / Software Development Manager for IES Canada</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
@@ -520,7 +520,7 @@
                     <div class="step-number">1</div>
                     <div>
                         <h6>Application Screening</h6>
-                        <p>We screen your application carefully. If your expereinces are a good match, we'll short-list you and contact you.</p>
+                        <p>We screen your application carefully. If your experiences are a good match, we'll short-list you and contact you.</p>
                     </div>
                 </div>
             </div>
@@ -538,7 +538,7 @@
                     <div class="step-number">3</div>
                     <div>
                         <h6>Technical Interview</h6>
-                        <p>If your expereinces match the role. You will be invited for a technical discussion with members of software development team</p>
+                        <p>If your experiences match the role. You will be invited for a technical discussion with members of software development team</p>
                     </div>
                 </div>
             </div>
@@ -662,7 +662,15 @@
                                 <small class="text-muted d-block mt-2">PDF or Word — max 5 MB</small>
                             </div>
                         </div>
-
+                        
+                        <div class="mb-4">
+                        <div class="cf-turnstile"
+                         data-sitekey="1x00000000000000000000AA"
+                         data-theme="light"
+                         data-size="compact">
+                        </div>
+                        </div>
+                        
                         <button type="submit" class="btn-submit">
                             <i class="bi bi-send me-2"></i>Submit Application
                         </button>
