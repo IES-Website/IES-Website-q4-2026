@@ -179,7 +179,8 @@
                     <i class="bi bi-tag-fill" style="color:#005baa;"></i> AWOS &nbsp;|&nbsp; Aviation &nbsp;|&nbsp; India
                 </div>
             </div>
-    <!-- KENYA AVIATION -->
+    
+            <!-- KENYA AVIATION -->
 <!--div class="project-card">
     <div class="project-card-header">
         <span class="badge-status badge-recent">Completed 2025</span>
@@ -265,6 +266,12 @@
 
                 <div class="timeline">
 
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <h5>Automated Weather Observation System for Heliports — India</h5>
+                        <p>IES completed a project for an Automated Weather Observation System for Heliport (<strong>H-AWOS</strong>) across 10 dispersed sites in India.</p>
+                    </div>
+                    
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <h5>INSAT Satellite Data Processing — India Meteorological Department</h5>
