@@ -124,10 +124,11 @@
             </div>
             <div class="col-lg-6">
                 <div class="card-grid" style="grid-template-columns: 1fr 1fr;">
-                    <div class="card text-center" style="padding:24px;">
-                        <div class="card-icon"><i class="bi bi-code-slash" style="font-size:40px; color:#005baa;"></i></div>
+                      <a href="#software-development" class="card text-center" style="padding:24px;">
+                        <div class="card-icon">
+                            <i class="bi bi-code-slash" style="font-size:40px; color:#005baa;"></i></div>
                         <h3 style="font-size:1rem;">Software Development</h3>
-                    </div>
+                    </a>
                     <div class="card text-center" style="padding:24px;">
                         <div class="card-icon"><i class="bi bi-diagram-3" style="font-size:40px; color:#005baa;"></i></div>
                         <h3 style="font-size:1rem;">Systems Integration</h3>
