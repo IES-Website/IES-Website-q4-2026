@@ -53,7 +53,7 @@
     .sector-section:nth-child(even) { background: #f4f8fc; }
 
     /* ── ACCENT BAR ── */
-    .accent-bar { width: 48px; height: 4px; border-radius: 2px; margin-bottom: 20px; }
+    .accent-bar { width: 48px; height: 4px; border-radius: 2px; margin-bottom: 12px; background: transparent; margin-top: 8px;}
     .aviation-bar    { background: #0d6efd; }
     .agriculture-bar { background: #198754; }
     .energy-bar      { background: #d97706; }
