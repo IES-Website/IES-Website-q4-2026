@@ -226,10 +226,18 @@ $status = $_GET['status'] ?? '';
                             <textarea class="form-control" id="message" name="message" rows="5"
                                       placeholder="Tell us about your project or requirements..." required></textarea>
                         </div>
-                             <div class="cf-turnstile"
+                         <div class="mb-4">
+                                <div class="cf-turnstile"
                                  data-sitekey="1x00000000000000000000AA"
                                  data-theme="light"
                                  data-size="normal">
+                                </div>
+                            </div>
+
+<button type="submit" class="btn-submit">
+    <i class="bi bi-send me-2"></i>Send Message
+</button>
+
                     </div>
                         <button type="submit" class="btn-submit">
                             <i class="bi bi-send me-2"></i>Send Message
