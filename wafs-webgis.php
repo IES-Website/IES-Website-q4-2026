@@ -153,7 +153,7 @@
                     <li>Simultaneous reception, display and print capability</li>
                     <li>Handles Bulletins, PNG Charts, BUFR and GRIB/GRIB2 data</li>
                     <li>Aviation charts: SIGWX, Wind-temp and more</li>
-                    <li>Query and parse IWXXM formats; METAR, SPECI, TAF, SIGMET, AIRMET in TAC, XML and GML</li>
+                    <li>Query and parse TAC & IWXXM formats; METAR, SPECI, TAF, SIGMET, AIRMET in TAC, XML and GML</li>
                     <li>Selective reception of user-defined products</li>
                     <li>Alert messages for user-specified products</li>
                     <li>Display vertical cross-section along a route</li>
