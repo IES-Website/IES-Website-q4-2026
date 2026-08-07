@@ -130,12 +130,12 @@
     <div class="container">
         <div class="text-center mb-5"><span class="sec-label">Full Feature Set</span><h2>WAFS-WebGIS Features</h2></div>
         <div class="card-grid">
-            <div class="card"><div class="card-icon"><i class="bi bi-broadcast" style="font-size:45px; color:#005baa;"></i></div><h3>SADIS &amp; WIFS Interface</h3><p>Direct integration with both SADIS and WIFS, ensuring seamless access to WAFC London and WAFC Washington WAFS products. Fully compliant with the UK Met Office SADIS FTP Workstation Software Evaluation Criteria, delivering reliable, standards‑based interoperability across global aviation meteorological networks..</p></div>
-            <div class="card"><div class="card-icon"><i class="bi bi-file-earmark-bar-graph" style="font-size:45px; color:#005baa;"></i></div><h3>GRIB Data</h3><p>IWXXM data decoded to deliver T4‑equivalent significant weather views with precise structural detail. GRIB2 fields rendered as raw data, contour maps, wind barbs or arrows, including vertical cross‑section displays for deeper atmospheric insight.</p></div>
+            <div class="card"><div class="card-icon"><i class="bi bi-broadcast" style="font-size:45px; color:#005baa;"></i></div><h3>SADIS &amp; WIFS Interface</h3><p>Direct integration with both SADIS and WIFS, ensuring seamless access to WAFC London and WAFC Washington WAFS products. Fully compliant with the UK Met Office SADIS FTP Workstation Software Evaluation Criteria, delivering reliable, standards‑based interoperability across global aviation meteorological networks.</p></div>
+            <div class="card"><div class="card-icon"><i class="bi bi-file-earmark-bar-graph" style="font-size:45px; color:#005baa;"></i></div><h3>GRIB/GRIB2 Data</h3><p>IWXXM data decoded to deliver T4‑equivalent significant weather views with precise structural detail. GRIB2 fields rendered as raw data, contour maps, wind barbs or arrows, including vertical cross‑section displays for deeper atmospheric insight.</p></div>
             <div class="card"><div class="card-icon"><i class="bi bi-map" style="font-size:45px; color:#005baa;"></i></div><h3>Charts Viewer</h3><p>PNG charts viewer for WAFS T4 charts with zoom, rotate, crop, annotate and print functions. Skew-T and Hodograph applications for UPPERAIR data display.</p></div>
-            <div class="card"><div class="card-icon"><i class="bi bi-search" style="font-size:45px; color:#005baa;"></i></div><h3>OPMET Data Retrieval</h3><p>TAF, METAR and SIGMET retrieved, decoded and displayed in tabular and graphical formats. Pattern matching generates automatic warnings for specified conditions.</p></div>
+            <div class="card"><div class="card-icon"><i class="bi bi-search" style="font-size:45px; color:#005baa;"></i></div><h3>OPMET Data Retrieval</h3><p>TAF, METAR and SIGMET retrieved, decoded and displayed in tabular and graphical formats. Generates automatic warnings for specified conditions.</p></div>
             <div class="card"><div class="card-icon"><i class="bi bi-activity" style="font-size:45px; color:#005baa;"></i></div><h3>System Monitoring</h3><p>Complete visibility into system performance, metric monitoring, anomaly detection and real-time alerts to address potential problems before they impact operations.</p></div>
-            <div class="card"><div class="card-icon"><i class="bi bi-file-code" style="font-size:45px; color:#005baa;"></i></div><h3>IWXXM Module</h3><p>Supports the new IWXXM format introduced by ICAO on SADIS and WIFS. Handles seamless decoding, ingest and display of new format alongside TAC data.</p></div>
+            <div class="card"><div class="card-icon"><i class="bi bi-file-code" style="font-size:45px; color:#005baa;"></i></div><h3>IWXXM Module</h3><p>Supports the new IWXXM format introduced by ICAO on SADIS and WIFS. Handles seamless decoding, ingestion, and display.</p></div>
         </div>
     </div>
 </section>
@@ -151,16 +151,16 @@
                     <li>Interfaces with SADIS and ISCS WAFS sources</li>
                     <li>Supports GIS layer for map background customization</li>
                     <li>Simultaneous reception, display and print capability</li>
-                    <li>Handles Bulletins, PNG Charts, BUFR and GRIB data</li>
+                    <li>Handles Bulletins, PNG Charts, BUFR and GRIB/GRIB2 data</li>
                     <li>Aviation charts: SIGWX, Wind-temp and more</li>
-                    <li>METAR, SPECI, TAF, SIGMET, AIRMET in TAC, XML and GML</li>
+                    <li>Query and parse IWXXM formats; METAR, SPECI, TAF, SIGMET, AIRMET in TAC, XML and GML</li>
                     <li>Selective reception of user-defined products</li>
                     <li>Alert messages for user-specified products</li>
                     <li>Display vertical cross-section along a route</li>
                     <li>Product archival and web-enabled product distribution</li>
                     <li>System monitoring with real-time alerts</li>
                     <li>Enhanced user management</li>
-                    <li>3D Volumetric Cube and Globe add-in module</li>
+                    <li>Data Integration from other sources</li>
                 </ul>
             </div>
             <div class="col-lg-6">
