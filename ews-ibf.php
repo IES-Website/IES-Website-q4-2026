@@ -455,7 +455,7 @@
                         <p>Met-WebGIS is the IES forecasting workstation — configured as a Decision Support System for Impact-based Forecasting. Fully developed and supported by IES with over 40 years of experience, it serves national meteorological organizations worldwide.</p>
                         <ul class="feature-list">
                             <li>Fetching, processing and display of all meteorological products</li>
-                            <li>GRIB, alphanumeric, satellite and radar imagery management</li>
+                            <li>GRIB2, alphanumeric, satellite and radar imagery management</li>
                             <li>Lightning data integration and display</li>
                             <li>Vertical and horizontal profiles, hodographs and tephigrams</li>
                             <li>Interactive 3D globe module for global navigation</li>
@@ -540,7 +540,7 @@
                     Met-WebGIS provides the <strong>Subjective Forecasting Workstation</strong> — the critical layer where an experienced forecaster's judgment transforms model outputs into actionable, impact-based products. The system integrates data from every available source into a single, web-based decision support environment.
                 </div>
                 <p class="text-muted">
-                    Input for the workstation arrives in the form of model output (GRIB format), Alphanumeric OPMET data, Satellite Imagery, Radar Imagery, Radiosonde data and any other available data including Lightning, Microwave Radiometer Data and Wind Profiler data.
+                    Input for the workstation arrives in the form of model output (GRIB2 format), Alphanumeric OPMET data, Satellite Imagery, Radar Imagery, Radiosonde data and any other available data including Lightning, Microwave Radiometer Data and Wind Profiler data.
                 </p>
                 <p class="text-muted">
                     All generated products are web-enabled and accessible via any standard browser over Internet or LAN — with no proprietary software required at the end-user workstation.
