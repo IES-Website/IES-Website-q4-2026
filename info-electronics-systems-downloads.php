@@ -376,7 +376,7 @@
                             </a>
                         </td>
                     </tr>
-                      <!-- MH-ibf-EWS Download -->
+                      <!-- EWS4All Download -->
                     <tr style="background:#fafcfe; border-bottom:1px solid #e8f1f8;">
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
