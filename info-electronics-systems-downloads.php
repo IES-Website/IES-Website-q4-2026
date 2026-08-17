@@ -381,7 +381,7 @@
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
                                 <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#e65100;"></i>
-                                <span style="font-weight:600; color:#052c65;">IES-HYDS-MHEWS Brochure</span>
+                                <span style="font-weight:600; color:#052c65;">IES-HYDS-EW4All Brochure</span>
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Software Product</td>
