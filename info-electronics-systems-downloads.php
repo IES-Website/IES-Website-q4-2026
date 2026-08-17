@@ -355,11 +355,11 @@
                         </td>
                            <!-- Project profile Download -->
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Project profile</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q1 2026</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q3 2026</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
-                            <a href="Corp-Brochures/IES-Projects-Profile of IES-Q12026-V2EN.pdf"
-                               download="IES-Projects-Profile of IES-Q12026-V2EN.pdf"
+                            <a href="Corp-Brochures/IES-CURRENT-PROJECTS-2025-2026-EN.pdf"
+                               download="IES-CURRENT-PROJECTS-2025-2026-EN.pdf"
                                style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#005baa; text-decoration:none; background:#eaf4fb; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
                                onmouseover="this.style.background='#005baa'; this.style.color='#fff';"
                                onmouseout="this.style.background='#eaf4fb'; this.style.color='#005baa';">
@@ -367,8 +367,8 @@
                             </a>
                              <br><br>
                             <!-- FR Download -->
-                            <a href="Corp-Brochures/IES-Projects-Profile of IES-Q12026-V2FR.pdf"
-                           download="IES-Projects-Profile of IES-Q12026-V2FR.pdf"
+                            <a href="Corp-Brochures/IES-CURRENT-PROJECTS-2025-2026-FR.pdf"
+                           download="IES-CURRENT-PROJECTS-2025-2026-FR.pdff"
                            style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#005baa; text-decoration:none; background:#eaf4fb; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
                            onmouseover="this.style.background='#005baa'; this.style.color='#fff';"
                            onmouseout="this.style.background='#eaf4fb'; this.style.color='#005baa';">
@@ -381,15 +381,15 @@
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <div style="display:flex; align-items:center; gap:10px;">
                                 <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#e65100;"></i>
-                                <span style="font-weight:600; color:#052c65;">MH-ibf-EWS Brochure</span>
+                                <span style="font-weight:600; color:#052c65;">IES-HYDS-MHEWS Brochure</span>
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Software Product</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q2 2026</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
-                            <a href="Product-Brochures/IES-EWS-General-Info-TriV.2-2026-4-7-EN.pdf"
-                               download="IES-EWS-General-Info-TriV.2-2026-4-7-EN.pdf"
+                            <a href="Product-Brochures/IES-EWS-Introduction-2026-Aug-07-EN.pdf"
+                               download="IES-EWS-Introduction-2026-Aug-07-EN.pdf"
                                style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#e65100; text-decoration:none; background:#fff3e0; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
                                onmouseover="this.style.background='#e65100'; this.style.color='#fff';"
                                onmouseout="this.style.background='#fff3e0'; this.style.color='#e65100';">
@@ -397,8 +397,8 @@
                             </a>
                              <br><br>
                     <!-- FR Download -->
-                    <a href="Product-Brochures/IES-MH-IbF-EWS-Sommaire-TV.2-2026-6-23-FR.pdf"
-                     download="IES-MH-IbF-EWS-Sommaire-TV.2-2026-6-23-FR.pdf"
+                    <a href="Product-Brochures/IES-EWS-Introduction-2026-Aug-07-FR.pdf"
+                     download="IES-EWS-Introduction-2026-Aug-07-FR.pdf"
                        style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#e65100; text-decoration:none; background:#fff3e0; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
                    onmouseover="this.style.background='#e65100'; this.style.color='#fff';"
                    onmouseout="this.style.background='#fff3e0'; this.style.color='#e65100';">
