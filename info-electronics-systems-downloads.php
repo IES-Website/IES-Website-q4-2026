@@ -257,24 +257,24 @@
                         </div>
                     </div>
                     <div class="dl-card-body">
-                        <p>Product brochure for the IES WAFS-WebGIS aviation weather system — including the SADIS-certified flight briefing system, Flight Plan Module, BUFR &amp; GRIB data handling, OPMET retrieval, and deployment options. Includes UK-Met SADIS certification details.</p>
+                        <p>Product brochure for the IES WAFS-WebGIS aviation weather system — including the SADIS-certified flight briefing system, Flight Plan Module, BUFR &amp; GRIB2 data handling, OPMET retrieval, and deployment options. Includes UK-Met SADIS certification details.</p>
                     </div>
                     <div class="dl-card-meta">
                         <span><i class="bi bi-file-earmark"></i> PDF</span>
-                        <span><i class="bi bi-calendar3"></i> Q2 2026</span>
+                        <span><i class="bi bi-calendar3"></i> Q3 2026</span>
                         <span><i class="bi bi-translate"></i> English / French </span>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="Product-Brochures/IES-Brochure WAFS-WebGIS-Ver16Q22026-EN.pdf"
+                        <a href="Product-Brochures/IES-Brochure-WAFS-WebGIS-2026-Aug-07-EN.pdf"
                            class="btn-download wafs"
-                           download="IES-Brochure WAFS-WebGIS-Ver16Q22026-EN.pdf">
+                           download="IES-Brochure-WAFS-WebGIS-2026-Aug-07-EN.pdf">
                             <i class="bi bi-download"></i> Download EN Brochure
                         </a>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="Product-Brochures/IES-WAFS-WebGIS-Brochure-Ver15Oct2025-FR.pdf"
+                        <a href="Product-Brochures/IES-Brochure-WAFS-WebGIS-2026-Aug-07-FR.pdf"
                            class="btn-download wafs"
-                           download="IES-WAFS-WebGIS-Brochure-Ver15Oct2025-FR.pdf">
+                           download="IES-Brochure-WAFS-WebGIS-2026-Aug-07-FR.pdf">
                             <i class="bi bi-download"></i> Download FR Brochure
                              </a>
                 </div>
@@ -300,20 +300,20 @@
                     </div>
                     <div class="dl-card-meta">
                         <span><i class="bi bi-file-earmark"></i> PDF</span>
-                        <span><i class="bi bi-calendar3"></i> Q4 2025</span>
+                        <span><i class="bi bi-calendar3"></i> Q3 2026</span>
                         <span><i class="bi bi-translate"></i> English / French</span>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="Product-Brochures/IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf"
+                        <a href="Product-Brochures/IES-Met-WebGIS-with-3D-2026-Aug-12-EN.pdf"
                            class="btn-download met"
-                           download="IES-Doc-Brochure-Met-WebGiS-3D-V19-Oct2025-EN-20260525.pdf">
+                           download="IES-Met-WebGIS-with-3D-2026-Aug-12-EN.pdf">
                             <i class="bi bi-download"></i> Download EN Brochure
                         </a>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="Product-Brochures/IES-Met-WebGIS-Brochure-V10-2026-4-24-FR.pdf"
+                        <a href="Product-Brochures/IES-Met-WebGiS-with-3D-2026-Aug-12-FR.pdf"
                            class="btn-download corp"
-                           download="IES-Met-WebGIS-Brochure-V10-2026-4-24-FR.pdf">
+                           download="IES-Met-WebGiS-with-3D-2026-Aug-12-FR.pdf">
                             <i class="bi bi-download"></i> Download FR Brochure
                         </a>
                     </div>
