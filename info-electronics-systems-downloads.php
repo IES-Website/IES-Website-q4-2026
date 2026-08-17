@@ -312,7 +312,7 @@
                     </div>
                     <div class="dl-card-footer">
                         <a href="Product-Brochures/IES-Met-WebGiS-with-3D-2026-Aug-12-FR.pdf"
-                           class="btn-download corp"
+                           class="btn-download met"
                            download="IES-Met-WebGiS-with-3D-2026-Aug-12-FR.pdf">
                             <i class="bi bi-download"></i> Download FR Brochure
                         </a>
