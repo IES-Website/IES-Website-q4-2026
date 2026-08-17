@@ -385,7 +385,7 @@
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Software Product</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q2 2026</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q3 2026</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <a href="Product-Brochures/IES-EWS-Introduction-2026-Aug-07-EN.pdf"
@@ -416,7 +416,7 @@
                             </div>
                         </td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">Software Product</td>
-                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q2 2026</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q3 2026</td>
                         <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
                         <td style="padding:14px 20px; vertical-align:middle;">
                             <a href="Product-Brochures/IES-HYDS-System-2026-Aug-07-EN.pdf"
