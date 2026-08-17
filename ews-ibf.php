@@ -378,7 +378,7 @@
                 <span class="step-tag">Stage 03 — IES</span>
                 <div class="step-num">3</div>
                 <h5>Subjective Analysis</h5>
-                <p>Forecasters use <strong>IES Met-WebGIS</strong> to apply expertise to model outputs — integrating GRIB, satellite, radar, OPMET, lightning, radiosonde and more into impact-based analysis.</p>
+                <p>Forecasters use <strong>IES Met-WebGIS</strong> to apply expertise to model outputs — integrating GRIB2, satellite, radar, OPMET, lightning, radiosonde and more into impact-based analysis.</p>
             </div>
 
             <div class="pipeline-step step-4">
