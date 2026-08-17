@@ -406,6 +406,37 @@
                         </a>
                         </td>
                     </tr>
+
+                    <!-- ARGOS Download -->
+                    <tr style="background:#fafcfe; border-bottom:1px solid #e8f1f8;">
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <div style="display:flex; align-items:center; gap:10px;">
+                                <i class="bi bi-file-earmark-pdf-fill" style="font-size:1.3rem; color:#e65100;"></i>
+                                <span style="font-weight:600; color:#052c65;">IES-HYDS-ARGOS Brochure</span>
+                            </div>
+                        </td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Software Product</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">Q2 2026</td>
+                        <td style="padding:14px 20px; vertical-align:middle; color:#556;">EN/FR</td>
+                        <td style="padding:14px 20px; vertical-align:middle;">
+                            <a href="Product-Brochures/IES-HYDS-System-2026-Aug-07-EN.pdf"
+                               download="IES-HYDS-System-2026-Aug-07-EN.pdf"
+                               style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#e65100; text-decoration:none; background:#fff3e0; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                               onmouseover="this.style.background='#e65100'; this.style.color='#fff';"
+                               onmouseout="this.style.background='#fff3e0'; this.style.color='#e65100';">
+                                <i class="bi bi-download"></i> EN Download
+                            </a>
+                             <br><br>
+                    <!-- FR Download -->
+                    <a href="Product-Brochures/IES-HYDS-System-2026-Aug-17-FR.pdf"
+                     download="IES-HYDS-System-2026-Aug-17-FR.pdf"
+                       style="display:inline-flex; align-items:center; gap:6px; font-weight:700; font-size:0.82rem; color:#e65100; text-decoration:none; background:#fff3e0; padding:6px 14px; border-radius:6px; transition:all 0.2s;"
+                   onmouseover="this.style.background='#e65100'; this.style.color='#fff';"
+                   onmouseout="this.style.background='#fff3e0'; this.style.color='#e65100';">
+                    <i class="bi bi-download"></i> FR Download
+                        </a>
+                        </td>
+                    </tr>
                      <!-- AMDAR Download -->
                     <tr style="background:#fff;">
                         <td style="padding:14px 20px; vertical-align:middle;">
