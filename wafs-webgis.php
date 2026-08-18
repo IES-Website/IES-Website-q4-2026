@@ -161,7 +161,7 @@
                     <li>System monitoring with real-time alerts</li>
                     <li>Enhanced user management</li>
                     <li>Data Integration from other sources</li>
-                    <li>Metgrams, time series of weather conditions</li>
+                    <li>Metgrams, time series of aviation weather conditions</li>
                 </ul>
             </div>
             <div class="col-lg-6">
