@@ -387,9 +387,7 @@
   </div>
 </div>
 
-    <div class="card border-0 staff-card text-center mb-4">
-
-  <!-- AS Photo -->
+   
   
       
        
