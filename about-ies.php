@@ -391,12 +391,9 @@
 
   <!-- AS Photo -->
   
-   
       
        
-    </div>
-</div>
-    
+      
     
 </div>
     </div>
