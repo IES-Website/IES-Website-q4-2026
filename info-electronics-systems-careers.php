@@ -379,13 +379,13 @@
                         </div>
                         <p>We are looking for a JavaScript developer who is proficient with JavaScript libraries, such as React.js and to build interactive web applications. Your primary focus will be developing and implementing user interface components following well-known React.js workflows.You will ensure that these components and the overall application are robust and easy to maintain. You will coordinate with the rest of the team working on different layers of the infrastructure. Therefore, a commitment to collaborative problem-solving, sophisticated design, and quality products is important.</p><br>
 
-                            <p>Responsibilities:</p><br>
+                            <p>Responsibilities:</p>
 
 <p>Developing new user-facing features using React.js<br>
 Building reusable components and front-end libraries for future use<br>
 Translating designs and wireframes into high-quality code<br>
 Optimizing components for maximum performance across a vast array of web-capable devices and browsers<br></p>
-                        <br>
+                       
 <p>Mandatory experience:</p>
 <p>1. 3-5 years of OO development experience with excellent expertise in Java and Python.</p>                       
 <p>2. Experience with the following environments:</p>
