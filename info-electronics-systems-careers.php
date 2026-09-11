@@ -369,7 +369,7 @@
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development</span>
-                        <h4>Full-Stack GIS Developer / Software Development Manager for IES Canada</h4>
+                        <h4>Full-Stack GIS Developer for IES Canada</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
@@ -377,10 +377,61 @@
                             <span><i class="bi bi-clock-fill"></i> Full-Time</span>
                             <span><i class="bi bi-building"></i> On-Site / Hybrid</span>
                         </div>
-                        <p>As we respond to customer project bids, the candidate must demonstrate not only strong development capabilities, but also the ability to accurately estimate the effort required for project delivery. 
-                            This includes a solid understanding of project estimation methodologies and proven experience in applying project management best practices.</p>
+                        <p>
+                            We are looking for a JavaScript developer who is proficient with JavaScript libraries, such as React.js and to build interactive web applications.
+Your primary focus will be developing and implementing user interface components following well-known React.js workflows.
+You will ensure that these components and the overall application are robust and easy to maintain. You will coordinate with the rest of the team working on different layers of the infrastructure. Therefore, a commitment to collaborative problem-solving, sophisticated design, and quality products is important.
+
+Responsibilities
+
+Developing new user-facing features using React.js
+Building reusable components and front-end libraries for future use
+Translating designs and wireframes into high-quality code
+Optimizing components for maximum performance across a vast array of web-capable devices and browsers
+Mandatory experience:
+
+1. 3-5 years of OO development experience with excellent expertise in Java and Python.
+                            
+2. Experience with the following environments:
+
+a. OGC Standards
+b. OpenLayers
+c. Java EE development language with Eclipse IDE
+d. Databases (PostgreSQL or equivalent)
+e. Web Server applications (Apache & Apache Tomcat or equivalent)
+f. Web Services, Micro services
+g. React
+h. Spring framework
+i. Version Control Systems
+j. API, REST
+
+3. Excellent communication skills in English and also French.
+
+4. Fluency in English in both writing and verbal.
+
+Highly Desirable experience:
+
+1. 3D WEB Development: Three.js and/or Cesium.js
+2. Mobile apps development
+3. Experience with Docker development environment.
+4. Experience with the development of cloud-enabled solutions
+5. Experience with system design and integration in at least one of the following domains of applications: earth observation, remote sensing, image processing, and rendering
+6. Experience in supporting and monitoring IT corporate infrastructure including application servers and networks in both Linux and Windows environments.
+7. Experience with AI agents
+8. Understanding geospatial data formats
+9. Experience integrating real‑time data streams.
+10. Strong troubleshooting and customer‑support mindset.
+
+Job Function:
+
+1. System design and programming, integration, and testing.
+2. Designing, developing, and integrating solutions for earth observation and environment monitoring.
+3. Work predominantly on new development as well as on enhancements and maintenance of existing products.
+4. Collaborating closely with the client, ensuring the most effective solution for addressing their needs.
+5. Assisting in managing, monitoring and supporting the corporate IT infrastructure.
+6. Commitment to staying current with emerging technologies and familiarity with the application of AI agents in software development.</p>
                         <div class="job-skills">
-                            <span class="skill-chip">Sr. Level Full-Stack</span>
+                            <span class="skill-chip">MID-Level Full-Stack</span>
                     
                         </div>
                     </div>
