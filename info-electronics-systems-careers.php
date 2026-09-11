@@ -386,12 +386,9 @@ Building reusable components and front-end libraries for future use<br>
 Translating designs and wireframes into high-quality code<br>
 Optimizing components for maximum performance across a vast array of web-capable devices and browsers<br></p>
                         <br>
-<p>>Mandatory experience:</p><br>
-
-<p>1. 3-5 years of OO development experience with excellent expertise in Java and Python.<br></p>
-<br>                            
-<p>2. Experience with the following environments:<br> </p>
-<br>
+<p>Mandatory experience:</p>
+<p>1. 3-5 years of OO development experience with excellent expertise in Java and Python.</p>                       
+<p>2. Experience with the following environments:</p>
 <p>a. OGC Standards<br> 
 b. OpenLayers<br> 
 c. Java EE development language with Eclipse IDE<br> 
@@ -402,13 +399,13 @@ g. React<br>
 h. Spring framework<br> 
 i. Version Control Systems<br> 
 j. API, REST</p>
-<br> 
+
 <p>3. Excellent communication skills in English and also French.</p>
-<br> 
+
 <p>4. Fluency in English in both writing and verbal.</p>
-<br> 
+
 <p>Highly Desirable experience:</p>
-<br> 
+
 <p>1. 3D WEB Development: Three.js and/or Cesium.js<br> 
 2. Mobile apps development<br> 
 3. Experience with Docker development environment.<br> 
@@ -418,10 +415,10 @@ j. API, REST</p>
 7. Experience with AI agents<br> 
 8. Understanding geospatial data formats<br> 
 9. Experience integrating real‑time data streams.<br> 
-10. Strong troubleshooting and customer‑support mindset.<br> </p>
-<br> 
-<p>Job Function:<br> </p>
-<br> 
+10. Strong troubleshooting and customer‑support mindset.</p>
+
+<p>Job Function: </p>
+
 <p>1. System design and programming, integration, and testing.<br> 
 2. Designing, developing, and integrating solutions for earth observation and environment monitoring.<br> 
 3. Work predominantly on new development as well as on enhancements and maintenance of existing products.<br> 
