@@ -377,7 +377,7 @@
                             <span><i class="bi bi-clock-fill"></i> Full-Time</span>
                             <span><i class="bi bi-building"></i> On-Site / Hybrid</span>
                         </div>
-                        <p>We are looking for a JavaScript developer who is proficient with JavaScript libraries, such as React.js and to build interactive web applications. Your primary focus will be developing and implementing user interface components following well-known React.js workflows.You will ensure that these components and the overall application are robust and easy to maintain. You will coordinate with the rest of the team working on different layers of the infrastructure. Therefore, a commitment to collaborative problem-solving, sophisticated design, and quality products is important.</p><br>
+                        <p>We are looking for a JavaScript developer who is proficient with JavaScript libraries, such as React.js and to build interactive web applications. Your primary focus will be developing and implementing user interface components following well-known React.js workflows.You will ensure that these components and the overall application are robust and easy to maintain. You will coordinate with the rest of the team working on different layers of the infrastructure. Therefore, a commitment to collaborative problem-solving, sophisticated design, and quality products is important.</p>
 
                             <p>Responsibilities:</p>
 
