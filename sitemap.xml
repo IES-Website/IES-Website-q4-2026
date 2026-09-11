@@ -106,8 +106,12 @@
     <loc>http://www.info-electronics.com/Product-Brochures/IES-Lufft-BrochureV3-2026-6.pdf</loc>
   </url>
   <url>
-<<<<<<< HEAD
     <loc>http://www.info-electronics.com/Product-Brochures/IES-RDX-V5-Q32025-ENFR.pdf</loc>
+  </url>
+  <url>
+    <loc>http://www.info-electronics.com/Product-Brochures/IES-OSI-BrochureV3-2026-6-ENFR.pdf</loc>
+  </url>
+  <url>
 =======
     <loc>http://www.info-electronics.com/Product-Brochures/IES-OSI-BrochureV3-2026-6-ENFR.pdf</loc>
 >>>>>>> 2efdeb4fffcdbabec21a04301ae49142de8b4490
@@ -116,7 +120,6 @@
     <loc>http://www.info-electronics.com/3d-cube.php</loc>
   </url>
   <url>
-<<<<<<< HEAD
     <loc>http://www.info-electronics.com/Product-Brochures/IES-OSI-BrochureV3-2026-6-ENFR.pdf</loc>
   </url>
   <url>
@@ -128,7 +131,9 @@
     <loc>http://www.info-electronics.com/davis-enviromonitor-gateway.php</loc>
   </url>
   <url>
-<<<<<<< HEAD
+    <loc>http://www.info-electronics.com/Product-Brochures/IES-RDX-V5-Q32025-ENFR.pdf</loc>
+  </url>
+  <url>
 =======
     <loc>http://www.info-electronics.com/Product-Brochures/IES-RDX-V5-Q32025-ENFR.pdf</loc>
   </url>
