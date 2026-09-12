@@ -173,77 +173,7 @@ $status = $_GET['status'] ?? '';
 
 <!-- CONTACT FORM + MAP -->
 <section class="section projects">
-    <div class="container">
-        <div class="row g-5 align-items-start">
-
-            <!-- FORM -->
-            <div class="col-lg-6">
-                <span class="sec-label">Send Us a Message</span>
-                <h2 class="mb-4">Get in Touch</h2>
-                <div class="contact-form-wrap">
-                    <form action="send-mail.php" method="POST" novalidate>
-                        <!-- Honeypot: hidden from real users, bots will fill it -->
-                        <input type="text" name="website" style="display:none;" tabindex="-1" autocomplete="off">
-
-                        <div class="row g-3 mb-3">
-                            <div class="col-sm-6">
-                                <label class="form-label" for="fname">First Name <span class="text-danger">*</span></label>
-                                <input type="text" class="form-control" id="fname" name="fname" placeholder="John" required>
-                            </div>
-                            <div class="col-sm-6">
-                                <label class="form-label" for="lname">Last Name <span class="text-danger">*</span></label>
-                                <input type="text" class="form-control" id="lname" name="lname" placeholder="Smith" required>
-                            </div>
-                        </div>
-
-                        <div class="mb-3">
-                            <label class="form-label" for="email">Email Address <span class="text-danger">*</span></label>
-                            <input type="email" class="form-control" id="email" name="email" placeholder="you@organization.com" required>
-                        </div>
-
-                        <div class="mb-3">
-                            <label class="form-label" for="organization">Organization</label>
-                            <input type="text" class="form-control" id="organization" name="organization" placeholder="Your company or agency">
-                        </div>
-
-                        <div class="mb-3">
-                            <label class="form-label" for="subject">Subject <span class="text-danger">*</span></label>
-                            <select class="form-select" id="subject" name="subject" required>
-                                <option value="" disabled selected>Select a topic...</option>
-                                <option value="Met-WebGIS">Met-WebGIS Enquiry</option>
-                                <option value="WAFS-WebGIS">WAFS-WebGIS Enquiry</option>
-                                <option value="3DV-Cube">3DV-Cube Enquiry</option>
-                                <option value="3D-Globe">3D-Globe Enquiry</option>
-                                <option value="Instruments">Instruments &amp; Sensors</option>
-                                <option value="Professional Services">Professional Services</option>
-                                <option value="Partnership">Partnership Opportunity</option>
-                                <option value="General">General Enquiry</option>
-                            </select>
-                        </div>
-
-                        <div class="mb-4">
-                            <label class="form-label" for="message">Message <span class="text-danger">*</span></label>
-                            <textarea class="form-control" id="message" name="message" rows="5"
-                                      placeholder="Tell us about your project or requirements..." required></textarea>
-                        </div>
-                         <!--div class="mb-4">
-                                <div class="cf-turnstile"
-                                 data-sitekey="1x00000000000000000000AA"
-                                 data-theme="light"
-                                 data-size="normal">
-                                </div>
-                    </div-->
-
-                        <button type="submit" class="btn-submit">
-                        <i class="bi bi-send me-2"></i>Send Message
-                    </button>
-
-                    
-                               
-
-                    </form>
-                </div>
-            </div>
+ 
 
             <!-- MAP -->
             <div class="col-lg-6">
