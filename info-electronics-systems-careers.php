@@ -431,7 +431,7 @@ j. API, REST</p>
                         </div>
                     </div>
                     <div class="job-card-footer">
-                        <span class="job-type-badge badge-fulltime">Full-Time</span>
+                        <span class="job-type-badge badge-fulltime">Full-Stack</span>
                         <!--a href="#apply" class="btn-apply">
                             <i class="bi bi-send"></i> Apply Now
                     </a-->
