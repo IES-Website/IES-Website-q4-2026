@@ -11,11 +11,42 @@ $from_name    = 'IES Website Contact Form';
 $from_email   = 'noreply@info-electronics.com';
 $redirect_ok  = '/info-electronics-systems-contact-us.php?status=success';
 $redirect_err = '/info-electronics-systems-contact-us.php?status=error';
+
+// ── TURNSTILE CAPTCHA CONFIG ────────────────────────────
+$turnstile_secret = 'YOUR_TURNSTILE_SECRET_KEY'; // Replace with your secret key
 // ────────────────────────────────────────────────────────
 
 // Only accept POST requests
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: /info-electronics-systems-contact-us.php');
+    exit;
+}
+
+// ── VALIDATE TURNSTILE CAPTCHA ──────────────────────────
+$turnstile_token = $_POST['cf-turnstile-response'] ?? '';
+
+if (empty($turnstile_token)) {
+    header('Location: ' . $redirect_err);
+    exit;
+}
+
+$captcha_response = @file_get_contents('https://challenges.cloudflare.com/turnstile/v0/siteverify', false, 
+    stream_context_create([
+        'http' => [
+            'method'  => 'POST',
+            'header'  => "Content-Type: application/json\r\n",
+            'content' => json_encode([
+                'secret'   => $turnstile_secret,
+                'response' => $turnstile_token
+            ])
+        ]
+    ])
+);
+
+$captcha_result = json_decode($captcha_response, true);
+
+if (!$captcha_result['success']) {
+    header('Location: ' . $redirect_err);
     exit;
 }
 
