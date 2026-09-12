@@ -12,6 +12,15 @@ $from_email   = 'noreply@info-electronics.com';
 $redirect_ok  = '/info-electronics-systems-contact-us.php?status=success';
 $redirect_err = '/info-electronics-systems-contact-us.php?status=error';
 
+// ── ERROR LOGGING ───────────────────────────────────────
+$log_file = __DIR__ . '/mail_errors.log';
+
+function log_error($message) {
+    global $log_file;
+    $timestamp = date('Y-m-d H:i:s');
+    error_log("[{$timestamp}] {$message}\n", 3, $log_file);
+}
+
 // ── TURNSTILE CAPTCHA CONFIG ────────────────────────────
 // $turnstile_secret = 'YOUR_TURNSTILE_SECRET_KEY'; // Replace with your secret key
 // CAPTCHA validation currently disabled — uncomment above and set secret key to enable
@@ -131,12 +140,20 @@ $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
 $headers .= "Content-Transfer-Encoding: 8bit\r\n";
 
 // ── SEND ─────────────────────────────────────────────────
-$sent = mail($recipient, $email_subject, $email_body, $headers);
+log_error("Attempting to send email to {$recipient} from {$email}");
+$sent = @mail($recipient, $email_subject, $email_body, $headers);
+
+if (!$sent) {
+    log_error("FAILED: mail() returned false for {$email}");
+    header('Location: ' . $redirect_err);
+    exit;
+}
+
+log_error("SUCCESS: Email sent to {$recipient} from {$email}");
 
 // ── SEND AUTO-REPLY TO SENDER ────────────────────────────
-if ($sent) {
-    $auto_subject = 'Thank you for contacting Info-Electronics Systems Inc.';
-    $auto_body = "Dear {$fname},
+$auto_subject = 'Thank you for contacting Info-Electronics Systems Inc.';
+$auto_body = "Dear {$fname},
 
 Thank you for reaching out to Info-Electronics Systems Inc.
 
@@ -156,18 +173,19 @@ www.info-electronics.com
 This is an automated response. Please do not reply to this email.
 ";
 
-    $auto_headers  = "From: Info-Electronics Systems Inc. <{$from_email}>\r\n";
-    $auto_headers .= "Reply-To: {$recipient}\r\n";
-    $auto_headers .= "MIME-Version: 1.0\r\n";
-    $auto_headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
+$auto_headers  = "From: Info-Electronics Systems Inc. <{$from_email}>\r\n";
+$auto_headers .= "Reply-To: {$recipient}\r\n";
+$auto_headers .= "MIME-Version: 1.0\r\n";
+$auto_headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
 
-    mail($email, $auto_subject, $auto_body, $auto_headers);
+$auto_sent = @mail($email, $auto_subject, $auto_body, $auto_headers);
+
+if ($auto_sent) {
+    log_error("AUTO-REPLY sent to {$email}");
+} else {
+    log_error("AUTO-REPLY FAILED for {$email}");
 }
 
 // ── REDIRECT ─────────────────────────────────────────────
-if ($sent) {
-    header('Location: ' . $redirect_ok);
-} else {
-    header('Location: ' . $redirect_err);
-}
+header('Location: ' . $redirect_ok);
 exit;
