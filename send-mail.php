@@ -13,7 +13,8 @@ $redirect_ok  = '/info-electronics-systems-contact-us.php?status=success';
 $redirect_err = '/info-electronics-systems-contact-us.php?status=error';
 
 // ── TURNSTILE CAPTCHA CONFIG ────────────────────────────
-$turnstile_secret = 'YOUR_TURNSTILE_SECRET_KEY'; // Replace with your secret key
+// $turnstile_secret = 'YOUR_TURNSTILE_SECRET_KEY'; // Replace with your secret key
+// CAPTCHA validation currently disabled — uncomment above and set secret key to enable
 // ────────────────────────────────────────────────────────
 
 // Only accept POST requests
@@ -23,6 +24,9 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 }
 
 // ── VALIDATE TURNSTILE CAPTCHA ──────────────────────────
+// CAPTCHA validation currently disabled
+// Uncomment the following block and configure $turnstile_secret to enable:
+/*
 $turnstile_token = $_POST['cf-turnstile-response'] ?? '';
 
 if (empty($turnstile_token)) {
@@ -49,6 +53,7 @@ if (!$captcha_result['success']) {
     header('Location: ' . $redirect_err);
     exit;
 }
+*/
 
 // ── SANITIZE INPUTS ──────────────────────────────────────
 function clean($value) {
