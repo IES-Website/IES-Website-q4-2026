@@ -40,6 +40,8 @@ function googleTranslateElementInit() {
 <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script-->
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
+    <!-- Termly Cookie Banner -->
+    <script src="https://app.termly.io/resource-blocker/4183488?autoBlock=on"></script>
 </head>
 
 <body>
