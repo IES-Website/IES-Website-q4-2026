@@ -31,8 +31,8 @@
                     <li><a href="http://www.info-electronics.com/French/index.html">Legacy site-IES FR</a></li>
                     <li><a href="https://www.info-electronics.co.in/contactus.html" target="_blank">Legacy site-IES India</a></li>
                     <li><a href="#" class="termly-display-preferences">Preferences</a></li>
-                    <li><a href="/info-electronics-systems-cookies.php">Cookies</a></li>
-                    <li><a href="http://www.info-electronics.com/info-electronics-systems-privacy-policy.php">Privacy Notice</a></li>
+                    <li><a href="http://www.info-electronics.com/info-electronics-systems-cookies.php">Cookies</a></li>
+                    <li><a href="#">Policy</a></li>
                     <li><a href="https://webmail.easyhosting.com/#/login">Webmail</a></li>
                 </ul>
             </div>
@@ -60,7 +60,7 @@
     <div class="footer-bottom">
         <div class="footer-container bottom-flex">
             <p>2026 © All rights reserved for IES Inc.</p>
-            <p>Maintained By IES Marketing</p>
+            <p>By IES Marketing</p>
         </div>
     </div>
 </footer>
