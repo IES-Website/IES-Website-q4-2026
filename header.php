@@ -41,7 +41,8 @@ function googleTranslateElementInit() {
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
     <!-- Termly Cookie Banner -->
-    <script src="https://app.termly.io/resource-blocker/4183488?autoBlock=on"></script>
+    <script src="https://app.termly.io/resource-blocker/ffbf9d08-edaf-4d87-a3e4-3cd5fa64cf4b?autoBlock=on"></script>
+   
 </head>
 
 <body>
