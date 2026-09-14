@@ -30,7 +30,7 @@
                     <li><a href="/info-electronics-systems-sitemap.php">Site Map</a></li>
                     <li><a href="http://www.info-electronics.com/French/index.html">Legacy site-IES FR</a></li>
                     <li><a href="https://www.info-electronics.co.in/contactus.html" target="_blank">Legacy site-IES India</a></li>
-                    <li><a href="#" class="termly-display-preferences">Preferences</a></li>
+                    <li><a href="#" class="termly-display-preferences">Consent Preferences</a></li>
                     <li><a href="info-electronics-systems-cookies.php">Cookies</a></li>
                     <li><a href="#">Policy</a></li>
                     <li><a href="https://webmail.easyhosting.com/#/login">Webmail</a></li>
