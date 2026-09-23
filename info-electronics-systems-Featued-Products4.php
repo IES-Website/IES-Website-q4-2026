@@ -1185,7 +1185,7 @@
             Contact us to request datasheets, pricing or technical specifications for any product listed here, or to discuss a custom monitoring solution for your project.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
-            <a href="/info-electronics-systems-contact-us.php" class="btn-cta-white">
+            <a href="mailto:contact@info-electronics.com" class="btn-cta-white">
                 <i class="bi bi-envelope me-2"></i>Contact Us
             </a>
             <a href="/partners.php" class="btn-cta-outline">
