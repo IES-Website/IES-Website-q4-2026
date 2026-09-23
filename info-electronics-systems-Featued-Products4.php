@@ -25,8 +25,8 @@
     }
 
     /* ── STICKY FILTER NAV ── */
-   /* .filter-nav {
-        position: sticky; top: 56px; z-index: 900;
+   .filter-nav {
+        position: static; top: 56px; z-index: 900;
         background: rgba(255, 255, 255, 0.1);
 		backdrop-filter: blur(10px);
 		-webkit-backdrop-filter: blur(10px);; border-bottom: 2px solid #dce8f0;
@@ -45,7 +45,7 @@
         transition: color 0.2s, border-color 0.2s; flex-shrink: 0;
     }
     .filter-tab:hover, .filter-tab.active { color: #005baa; border-bottom-color: #005baa; }
-/*
+
     /* ── OVERVIEW HIGHLIGHT ── */
     .overview-highlight {
         border-left: 5px solid #005baa; background: #eaf4fb;
