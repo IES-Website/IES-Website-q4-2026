@@ -26,7 +26,7 @@
 
     /* ── STICKY FILTER NAV ── */
    .filter-nav {
-        position: sticky; top: 56px; z-index: 900;
+        position: static; top: 56px; z-index: 900;
         background: rgba(255, 255, 255, 0.1);
 		backdrop-filter: blur(10px);
 		-webkit-backdrop-filter: blur(10px);; border-bottom: 2px solid #dce8f0;
@@ -1207,7 +1207,7 @@ const observer = new IntersectionObserver((entries) => {
             const active = document.querySelector(`.filter-tab[href="#${entry.target.id}"]`);
             if (active) {
                 active.classList.add('active');
-                active.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+               /* active.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' }); /*
             }
         }
     });
