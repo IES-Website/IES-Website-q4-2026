@@ -27,7 +27,9 @@
     /* ── STICKY FILTER NAV ── */
     .filter-nav {
         position: sticky; top: 56px; z-index: 900;
-        background: transparent; border-bottom: 2px solid #dce8f0;
+        background: rgba(255, 255, 255, 0.1);
+		backdrop-filter: blur(10px);
+		-webkit-backdrop-filter: blur(10px);; border-bottom: 2px solid #dce8f0;
     }
     .filter-nav-inner {
         display: flex; overflow-x: auto;
