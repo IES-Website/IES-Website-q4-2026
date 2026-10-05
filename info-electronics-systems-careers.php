@@ -470,13 +470,12 @@ Bachelor's degree in Computer Science or related field.<br>
 Excellent problem-solving and communication skills.<br>
 Experience with Git and modern development practices.<br>
 Expert level skills in: Java , Spring Boot, React.j, JavaScript, Database Development<br>
+Fluency in English in both writing and verbal.<br>
 </p>
-
-<p>4. Fluency in English in both writing and verbal.</p>
 
 <p>Nice to Have / Bonus Skills</p>
 
-<p>3D WEB Development: Three.js and/or Cesium.js<br> 
+<p>Three.js and/or Cesium.js<br> 
 AI/ML application development experience.<br>
 Knowledge of WebGIS or geospatial technologies.<br>
 Domain knowledge in environmental, meteorological, or hydrological forecasting systems.<br>
