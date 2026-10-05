@@ -492,12 +492,13 @@ Knowledge algorithm design and development.<br>
                     </div>
                     <div class="job-card-footer">
                         <span class="job-type-badge badge-fulltime">Expert</span>
-                        <!--a href="#apply" class="btn-apply">
+                        <a href="#apply" class="btn-apply">
                             <i class="bi bi-file-person"></i> Apply Now
-                    </a-->
+                    </a>
                     </div>
                 </div>
             </div>
+            
             <!-- JOB 3 -->
             <!--div class="col-lg-6">
                 <div class="job-card">
