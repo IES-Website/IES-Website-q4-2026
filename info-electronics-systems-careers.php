@@ -584,75 +584,15 @@ Knowledge of algorithm design and development.<br>
                     <div class="job-card-footer">
                         <span class="job-type-badge badge-fulltime">Full-Time</span>
                         <a href="#apply" class="btn-apply">
-                            <i class="bi bi-send"></i> Apply Now
+                            <i class="bi bi-file-person"></i> Apply Now
                         </a>
                     </div>
                 </div>
             </div>
 
-            <!-- JOB 3 -->
             
-            <div class="col-lg-6">
-                <div class="job-card">
-                    <div class="job-card-header">
-                        <span class="job-dept">Software Development</span>
-                        <h4>Mid Software Developer for IES India</h4>
-                    </div>
-                    <div class="job-card-body">
-                        <div class="job-meta">
-                            <span><i class="bi bi-geo-alt-fill"></i> Noida, UP, India</span>
-                            <span><i class="bi bi-clock-fill"></i> Full-Time</span>
-                            <span><i class="bi bi-building"></i> On-Site</span>
-                        </div>
-                        <p>We are looking for 1 experienced Full-time, Mid Full-Stack Software Developer to join our Noida, India team. The ideal candidate will have demonstrated experience developing enterprise web applications and be comfortable contributing to software design, development, testing. Therefore, a commitment to collaborative problem-solving and quality products is important.</p>
 
-<p>Responsibilities:</p>
-
-<p>Design, develop, test, and deploy web applications.<br>
-Build scalable solutions using Java, Spring Boot, React, and JavaScript.<br>
-Analyze requirements and translate them into technical solutions.<br>
-Troubleshoot, optimize, and maintain applications.<br>
-Collaborate with cross-functional teams.<br>
-Stay up to date with emerging technologies, frameworks, and industry best practices<br>
-Assisting in managing, monitoring and supporting the corporate IT infrastructure.<br>
-</p>
-                       
-<p>Mandatory experience:</p>
-<p>5+ years of software development experience.<br>
-Bachelor's degree in Computer Science or related field.<br>
-Excellent problem-solving and communication skills.<br>
-Experience with Git and modern development practices.<br>
-Advanced-level skills in: Java, Spring Boot, React.j, JavaScript, Database Development<br>
-Fluency in English in both writing and verbal.<br>
-</p>
-
-
-<p>Nice to Have / Bonus Skills</p>
-
-<p>3D WEB Development: Three.js and/or Cesium.js<br> 
-AI/ML application development experience.<br>
-Knowledge of WebGIS or geospatial technologies.<br>
-Domain knowledge in environmental, meteorological, or hydrological forecasting systems.<br>
-Knowledge of algorithm design and development.<br>
-</p>
-
-<p>Job Function: </p>
-
-                        <div class="job-skills">
-                            <span class="skill-chip">Mid Software-Developer</span>
-                    
-                        </div>
-                    </div>
-                    <div class="job-card-footer">
-                        <span class="job-type-badge badge-fulltime">Advanced</span>
-                        <a href="#apply" class="btn-apply">
-                            <i class="bi bi-send"></i> Apply Now
-                    </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- JOB 4 -->
+            <!-- JOB 5 -->
             <!--div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
