@@ -483,7 +483,6 @@ Domain knowledge in environmental, meteorological, or hydrological forecasting s
 Knowledge algorithm design and development.<br>
 </p>
 
-<p>Job Function: </p>
 
                         <div class="job-skills">
                             <span class="skill-chip">Sr. Software-Developer</span>
