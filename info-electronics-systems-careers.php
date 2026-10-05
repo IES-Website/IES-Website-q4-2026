@@ -442,8 +442,8 @@ j. API, REST</p>
   <div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
-                        <span class="job-dept">Sr. Software Development</span>
-                        <h4>Software Developer for IES India</h4>
+                        <span class="job-dept">Software Development</span>
+                        <h4>Sr. Software Developer for IES India</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
