@@ -265,9 +265,9 @@
                         <span><i class="bi bi-translate"></i> English / French </span>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="Product-Brochures/IES-Brochure-WAFS-WebGIS-2026-Aug-07-EN.pdf"
+                        <a href="Product-Brochures/IES-Brochure WAFS-WebGIS-V092026.pdf"
                            class="btn-download wafs"
-                           download="IES-Brochure-WAFS-WebGIS-2026-Aug-07-EN.pdf">
+                           download="IES-Brochure WAFS-WebGIS-V092026.pdf">
                             <i class="bi bi-download"></i> Download EN Brochure
                         </a>
                     </div>
