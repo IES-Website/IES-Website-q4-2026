@@ -438,8 +438,55 @@ j. API, REST</p>
                     </div>
                 </div>
             </div>
-            
-<!-- JOB 2 -->
+            <!-- JOB 2 -->
+            <div class="col-lg-6">
+                <div class="job-card">
+                    <div class="job-card-header">
+                        <span class="job-dept">Software Development</span>
+                        <h4>Sr.Full-Stack Software Developer for IES Canada</h4>
+                    </div>
+                    <div class="job-card-body">
+                        <div class="job-meta">
+                            <span><i class="bi bi-geo-alt-fill"></i> Pointe-Claire, Montréal, QC</span>
+                            <span><i class="bi bi-clock-fill"></i> Full-Time</span>
+                            <span><i class="bi bi-building"></i> On-Site</span>
+                        </div>
+                        <p>This is a full-time on-site role for a Sr. Lead Full-Stack Software Developer, to be based in Montreal, Québec, Canada.As we respond to customer project bids, the candidate must demonstrate not only strong development capabilities, as outlined below, but also the ability to accurately estimate the effort required to deliver the project. This includes a solid understanding of project estimation methodologies and proven experience in applying project management best practices. </p>
+<p>The role involves developing and maintaining both front-end and back-end components of software applications, ensuring their seamless integration and functionality. Daily tasks include collaborating with cross-functional teams, troubleshooting, and optimizing system performance. The role also requires staying up to date with emerging technologies to innovate and enhance software solutions.</p>
+
+ <p>Job Qualifications<p>
+
+<p> Bachelor's degree in Computer Science, Software Engineering, or a related field.<br> 
+10+ years of experience in Full-Stack Software Development & Systems Integration with the ability to troubleshoot, fix, and optimize.<br> 
+Expertise in Front-End Development (Web Mapping Frameworks).<br> 
+Expertise in Back-End Web Development (Integration).<br> 
+Experience with WebGIS workflows such as OGC Standards.<br> 
+Experience working Geospatial Data Processing<br> 
+Experience working Spatial Databases<br> 
+Domain Specific Experience: Understanding the software development for hydromet, environmental monitoring, or early‑warning systems is a bonus.<br> 
+Additionally, commitment to staying current with emerging technologies and familiarity with the application of AI agents in software development would be considered an asset.<br> 
+Strong problem-solving and critical-thinking abilities.<br> 
+A solid understanding of project estimation methodologies<br> 
+Sr. level experience applying project management best practices<br> 
+Demonstrated expertise in English is required; expertise in French is considered a strong asset.<br> 
+Proven ability to lead teams<br> 
+</P>
+
+
+                        <div class="job-skills">
+                            <span class="skill-chip">Sr Level Expert Full-Stack</span>
+                    
+                        </div>
+                    </div>
+                    <div class="job-card-footer">
+                        <span class="job-type-badge badge-fulltime">Full-Stack</span>
+                        <a href="#">
+                            <i class="bi bi-file-person"></i> Apply Now
+                    </a>
+                    </div>
+                </div>
+            </div>
+<!-- JOB 3 -->
               <div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
@@ -499,7 +546,7 @@ Knowledge algorithm design and development.<br>
                 </div>
             </div>
             
-<!-- JOB 3 -->
+<!-- JOB 4 -->
             
             <div class="col-lg-6">
                 <div class="job-card">
