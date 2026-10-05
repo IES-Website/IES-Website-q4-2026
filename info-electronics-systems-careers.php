@@ -600,14 +600,14 @@ Knowledge of algorithm design and development.<br>
                     </div>
                     <div class="job-card-footer">
                         <span class="job-type-badge badge-fulltime">Advanced</span>
-                        <a href="#apply" class="btn-apply">
+                        <a href="https://in.indeed.com/viewjob?jk=265b19c977d40525&from=shareddesktop_copy" class="btn-apply">
                             <i class="bi bi-send"></i> Apply Now
                     </a>
                     </div>
                 </div>
             </div>
 
-              <!-- JOB 4 -->
+    <!-- JOB 5 -->
             <!--div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
@@ -640,7 +640,7 @@ Knowledge of algorithm design and development.<br>
 
             
 
-            <!-- JOB 5 -->
+    <!-- JOB 6 -->
             <!--div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
@@ -670,7 +670,7 @@ Knowledge of algorithm design and development.<br>
                 </div>
             </div>
 
-            <!-- JOB 6 — INTERNSHIP -->
+<!-- JOB 7 — INTERNSHIP -->
             <!---div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
