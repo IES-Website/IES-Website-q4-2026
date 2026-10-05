@@ -440,7 +440,7 @@ j. API, REST</p>
             </div>
 
             <!-- JOB 2 -->
-            <!--div class="col-lg-6">
+            <div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Meteorology &amp; Science</span>
