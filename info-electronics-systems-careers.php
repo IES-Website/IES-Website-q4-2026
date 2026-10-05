@@ -480,10 +480,11 @@ Proven ability to lead teams<br>
                     </div>
                     <div class="job-card-footer">
                         <span class="job-type-badge badge-fulltime">Full-Stack</span>
-                        <a href="#">
+                        <a href="#"  class="btn-apply">
                             <i class="bi bi-file-person"></i> Apply Now
                     </a>
-                    </div>
+                    </div> 
+                    
                 </div>
             </div>
 <!-- JOB 3 -->
