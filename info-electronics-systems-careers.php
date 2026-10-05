@@ -433,11 +433,12 @@ j. API, REST</p>
                     <div class="job-card-footer">
                         <span class="job-type-badge badge-fulltime">Full-Stack</span>
                         <a href="https://ca.indeed.com/viewjob?jk=ff5d85415067b0d8&from=shareddesktop_copy" class="btn-apply">
-                            <i class="bi bi-send"></i> Apply Now
+                            <i class="bi bi-file-person"></i> Apply Now
                     </a>
                     </div>
                 </div>
             </div>
+             <!-- JOB 2 -->
   <div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
@@ -492,12 +493,12 @@ Knowledge algorithm design and development.<br>
                     <div class="job-card-footer">
                         <span class="job-type-badge badge-fulltime">Expert</span>
                         <!--a href="#apply" class="btn-apply">
-                            <i class="bi bi-send"></i> Apply Now
+                            <i class="bi bi-file-person"></i> Apply Now
                     </a-->
                     </div>
                 </div>
             </div>
-            <!-- JOB 2 -->
+            <!-- JOB 3 -->
             <!--div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
