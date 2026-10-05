@@ -432,7 +432,7 @@ j. API, REST</p>
                     </div>
                     <div class="job-card-footer">
                         <span class="job-type-badge badge-fulltime">Full-Stack</span>
-                        <!--a href="#apply" class="btn-apply">
+                        <!--a href="https://ca.indeed.com/viewjob?jk=ff5d85415067b0d8&from=shareddesktop_copy" class="btn-apply">
                             <i class="bi bi-send"></i> Apply Now
                     </a-->
                     </div>
