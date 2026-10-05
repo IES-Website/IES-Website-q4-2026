@@ -505,7 +505,7 @@ Knowledge algorithm design and development.<br>
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development</span>
-                        <h4>Mid Software Developer for IES India</h4>
+                        <h4>Advanced Software Developer for IES India</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
