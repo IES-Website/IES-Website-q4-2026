@@ -369,7 +369,7 @@
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development</span>
-                        <h4>Full-Stack GIS Developer for IES Canada</h4>
+                        <h4>Advanced Full-Stack Software Developer (GIS) for IES Canada</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
@@ -443,7 +443,7 @@ j. API, REST</p>
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development</span>
-                        <h4>Sr.Full-Stack Software Developer for IES Canada</h4>
+                        <h4>Sr.Full-Stack Software Developer (GIS) for IES Canada</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
@@ -491,7 +491,7 @@ Proven ability to lead teams<br>
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development</span>
-                        <h4>Sr. Software Developer for IES India</h4>
+                        <h4>Sr. Software Developer (GIS)for IES India</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
@@ -552,7 +552,7 @@ Knowledge algorithm design and development.<br>
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development</span>
-                        <h4>Advanced Software Developer for IES India</h4>
+                        <h4>Advanced Software Developer (GIS) for IES India</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
