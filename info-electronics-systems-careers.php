@@ -540,7 +540,7 @@ Knowledge algorithm design and development.<br>
                     </div>
                     <div class="job-card-footer">
                         <span class="job-type-badge badge-fulltime">Expert</span>
-                        <a href="#apply" class="btn-apply">
+                        <a href="https://in.indeed.com/viewjob?jk=0c592aa11fbd8528&from=shareddesktop_copy" class="btn-apply">
                             <i class="bi bi-file-person"></i> Apply Now
                     </a>
                     </div>
