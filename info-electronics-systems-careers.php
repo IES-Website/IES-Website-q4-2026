@@ -601,7 +601,7 @@ Knowledge of algorithm design and development.<br>
                     <div class="job-card-footer">
                         <span class="job-type-badge badge-fulltime">Advanced</span>
                         <a href="https://in.indeed.com/viewjob?jk=265b19c977d40525&from=shareddesktop_copy" class="btn-apply">
-                            <i class="bi bi-send"></i> Apply Now
+                            <i class="bi bi-file-person"></i> Apply Now
                     </a>
                     </div>
                 </div>
