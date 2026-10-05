@@ -670,7 +670,7 @@ Knowledge of algorithm design and development.<br>
                 </div>
             </div>
 
-            <!-- JOB 4 — INTERNSHIP -->
+            <!-- JOB 6 — INTERNSHIP -->
             <!---div class="col-lg-6">
                 <div class="job-card">
                     <div class="job-card-header">
