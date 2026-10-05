@@ -443,7 +443,7 @@ j. API, REST</p>
                 <div class="job-card">
                     <div class="job-card-header">
                         <span class="job-dept">Software Development</span>
-                        <h4>Sr.Full-Stack Software Developer (GIS) for IES Canada</h4>
+                        <h4>Sr. Full-Stack Software Developer (GIS) for IES Canada</h4>
                     </div>
                     <div class="job-card-body">
                         <div class="job-meta">
