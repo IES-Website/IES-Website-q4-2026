@@ -272,9 +272,9 @@
                         </a>
                     </div>
                     <div class="dl-card-footer">
-                        <a href="Product-Brochures/IES-Brochure-WAFS-WebGIS-2026-Aug-07-FR.pdf"
+                        <a href="Product-Brochures/IES-Brochure WAFS-WebGIS-2026-Sep-FR.pdf"
                            class="btn-download wafs"
-                           download="IES-Brochure-WAFS-WebGIS-2026-Aug-07-FR.pdf">
+                           download="IES-Brochure WAFS-WebGIS-2026-Sep-FR.pdf">
                             <i class="bi bi-download"></i> Download FR Brochure
                              </a>
                 </div>
