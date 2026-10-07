@@ -479,8 +479,8 @@ Proven ability to lead teams<br>
                         </div>
                     </div>
                     <div class="job-card-footer">
-                        <span class="job-type-badge badge-fulltime">Full-Stack</span>
-                        <a href="#"  class="btn-apply">
+                        <span class="job-type-badge badge-fulltime">Sr. Lvl. Full-Stack</span>
+                        <a href="https://ca.indeed.com/viewjob?jk=c01a09a4cd6fa9f8&from=shareddesktop_copy"  class="btn-apply">
                             <i class="bi bi-file-person"></i> Apply Now
                     </a>
                     </div> 
