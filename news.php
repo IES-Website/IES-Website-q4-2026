@@ -282,8 +282,7 @@
             <a href="/info-electronics-systems-downloads.php" class="btn-cta-outline">
                 <i class="bi bi-download me-2"></i>Download Newsletter
             </a>
-             <div id="my-embedded-widget"></div>
-             <script src="./assets/index.js"></script>
+            
         </div>
     </div>
 </section>
