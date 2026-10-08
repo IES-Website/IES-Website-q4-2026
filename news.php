@@ -72,8 +72,7 @@
     .btn-cta-outline { border: 2px solid rgba(255,255,255,0.7); color: #fff; font-weight: 600; background: transparent; padding: 11px 30px; border-radius: 6px; transition: all 0.2s; text-decoration: none; display: inline-block; }
     .btn-cta-outline:hover { background: #fff; color: #052c65; }
     
-    /*Include the React widget styles*/
-    <link rel="stylesheet" href="./assets/index.css">
+   
 </style>
 
 
