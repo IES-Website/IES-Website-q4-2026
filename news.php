@@ -71,6 +71,9 @@
     .btn-cta-white:hover { background: #00c8ff; color: #fff; }
     .btn-cta-outline { border: 2px solid rgba(255,255,255,0.7); color: #fff; font-weight: 600; background: transparent; padding: 11px 30px; border-radius: 6px; transition: all 0.2s; text-decoration: none; display: inline-block; }
     .btn-cta-outline:hover { background: #fff; color: #052c65; }
+    
+    /*Include the React widget styles*/
+    <link rel="stylesheet" href="./assets/index.css">
 </style>
 
 
@@ -279,6 +282,8 @@
             <a href="/info-electronics-systems-downloads.php" class="btn-cta-outline">
                 <i class="bi bi-download me-2"></i>Download Newsletter
             </a>
+             <div id="my-embedded-widget"></div>
+             <script src="./assets/index.js"></script>
         </div>
     </div>
 </section>
