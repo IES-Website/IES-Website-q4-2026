@@ -147,7 +147,11 @@
         <h2 class="mb-3">Upgrade to Advanced Weather Monitoring</h2>
         <p class="mb-4" style="max-width:500px; margin:0 auto 32px;">Contact us today to discuss your requirements and receive a tailored quote for the Vantage Pro2 Plus.</p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
-            <a href="/info-electronics-systems-contact-us.php" class="btn-cta-white"><i class="bi bi-envelope me-2"></i>Request a Quote</a>
+            <div class="contact-card">
+    <h2 class="contact-title">Contact Us</h2>
+
+  
+            <a href="href="mailto:contact@info-electronics.com?subject=RFQ" class="btn-cta-white"><i class="bi bi-envelope me-2"></i>Request a Quote</a>
             <a href="/partners.php" class="btn-cta-outline"><i class="bi bi-building me-2"></i>About Davis Instruments</a>
         </div>
     </div>
