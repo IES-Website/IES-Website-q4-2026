@@ -188,7 +188,7 @@
         <h2 class="mb-3">Connect Your Sensors to the Cloud</h2>
         <p class="mb-4" style="max-width:500px; margin:0 auto 32px;">Contact us to discuss the EnviroMonitor Gateway for your sensor network or to request a quote.</p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
-            <a href="mailto:contact@info-electronics.com?subject=RFQ EnviroMonitor Gateway" class="btn-cta-white"><i class="bi bi-envelope me-2"></i>Request a Quote</a>
+            <a href="mailto:contact@info-electronics.com?subject=RFQ EnviroMonitor Gateway" class="btn-cta-white"><i class="bi bi-envelope me-2"></i>Request For Quote</a>
             <a href="/partner-davis.php" class="btn-cta-outline"><i class="bi bi-building me-2"></i>About Davis Instruments</a>
         </div>
     </div>
