@@ -151,7 +151,7 @@
     <h2 class="contact-title">Contact Us</h2>
 
   
-            <a href="mailto:contact@info-electronics.com?subject=RFQ Vantage Pro2 Plus" class="btn-cta-white"><i class="bi bi-envelope me-2"></i>Request a Quote</a>
+            <a href="mailto:contact@info-electronics.com?subject=RFQ Vantage Pro2 Plus" class="btn-cta-white"><i class="bi bi-envelope me-2"></i>Request For Quote</a>
             <a href="/partners.php" class="btn-cta-outline"><i class="bi bi-building me-2"></i>About Davis Instruments</a>
         </div>
     </div>
