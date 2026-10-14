@@ -42,6 +42,15 @@ function googleTranslateElementInit() {
 
     <!-- Termly Cookie Banner -->
     <script src="https://app.termly.io/resource-blocker/ffbf9d08-edaf-4d87-a3e4-3cd5fa64cf4b?autoBlock=on"></script>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PZ1DTXQ7FS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-PZ1DTXQ7FS');
+</script>
    
 </head>
 
