@@ -11,45 +11,45 @@ Key facts:
 
 ## Company
 
-- [Home](https://www.info-electronics.com/index.php): Overview of IES, its products, services and partners.
-- [About IES](https://www.info-electronics.com/about-ies.php): Company history, ISO 9001:2015 quality system and team.
-- [Projects](https://www.info-electronics.com/projects.php): Recent, ongoing and past projects (Tonga, Burkina Faso, Saudi Arabia, India, Canada) and client list.
-- [Partners](https://www.info-electronics.com/partners.php): Partnership approach and the instrument and sensor partner network.
-- [News](https://www.info-electronics.com/news.php): Project completions, product updates and events.
-- [Careers](https://www.info-electronics.com/info-electronics-systems-careers.php): Open positions, hiring process and application form.
-- [Contact Us](https://www.info-electronics.com/info-electronics-systems-contact-us.php): Contact form, offices in Canada and India, map.
-- [Downloads](https://www.info-electronics.com/info-electronics-systems-downloads.php): PDF brochures for the company, WAFS-WebGIS and Met-WebGIS with 3D modules.
+- [Home](http://www.info-electronics.com/index.php): Overview of IES, its products, services and partners.
+- [About IES](http://www.info-electronics.com/about-ies.php): Company history, ISO 9001:2015 quality system and team.
+- [Projects](http://www.info-electronics.com/projects.php): Recent, ongoing and past projects (Tonga, Burkina Faso, Saudi Arabia, India, Canada) and client list.
+- [Partners](http://www.info-electronics.com/partners.php): Partnership approach and the instrument and sensor partner network.
+- [News](http://www.info-electronics.com/news.php): Project completions, product updates and events.
+- [Careers](http://www.info-electronics.com/info-electronics-systems-careers.php): Open positions, hiring process and application form.
+- [Contact Us](http://www.info-electronics.com/info-electronics-systems-contact-us.php): Contact form, offices in Canada and India, map.
+- [Downloads](http://www.info-electronics.com/info-electronics-systems-downloads.php): PDF brochures for the company, WAFS-WebGIS and Met-WebGIS with 3D modules.
 
 ## Software Products
 
-- [Met-WebGIS](https://www.info-electronics.com/met-webgis.php): Web-based meteorological data integration, visualization and forecasting platform, with WIS 2.0 integration.
-- [WAFS-WebGIS](https://www.info-electronics.com/wafs-webgis.php): SADIS-certified aviation weather briefing system with flight folders, BUFR/GRIB handling and OPMET data.
-- [3D-Globe](https://www.info-electronics.com/3d-globe.php): Interactive 3D globe for global weather and GIS thematic data.
-- [3DV-Cube](https://www.info-electronics.com/3d-cube.php): 3D volumetric rendering of atmospheric data with cross-sections and time animation.
-- [AMDAR System](https://www.info-electronics.com/amdar-webgis.php): Aircraft Meteorological Data Relay collection, WMO BUFR encoding and distribution.
+- [Met-WebGIS](http://www.info-electronics.com/met-webgis.php): Web-based meteorological data integration, visualization and forecasting platform, with WIS 2.0 integration.
+- [WAFS-WebGIS](http://www.info-electronics.com/wafs-webgis.php): SADIS-certified aviation weather briefing system with flight folders, BUFR/GRIB handling and OPMET data.
+- [3D-Globe](http://www.info-electronics.com/3d-globe.php): Interactive 3D globe for global weather and GIS thematic data.
+- [3DV-Cube](http://www.info-electronics.com/3d-cube.php): 3D volumetric rendering of atmospheric data with cross-sections and time animation.
+- [AMDAR System](http://www.info-electronics.com/amdar-webgis.php): Aircraft Meteorological Data Relay collection, WMO BUFR encoding and distribution.
 - [Sand & Dust Storm Warning System](https://www.info-electronics.com/sand-dust-storm.php): National monitoring and alerting system for Saudi Arabia's NCM (600 AWS, cameras, LIDAR, mobile app).
 - [EWS4All – Impact-Based Forecasting](https://www.info-electronics.com/ews-ibf.php): Multi-hazard early warning solution combining Met-WebGIS with HYDS ARGOS.
 
 ## Services
 
-- [Professional Services](https://www.info-electronics.com/professional-services.php): Software development, systems integration, quality management and PWGSC contracting.
-- [Commercial Services](https://www.info-electronics.com/commercial-services.php): Weather solutions for aviation, agriculture, energy, insurance and financial, and recreation and entertainment.
+- [Professional Services](http://www.info-electronics.com/professional-services.php): Software development, systems integration, quality management and PWGSC contracting.
+- [Commercial Services](http://www.info-electronics.com/commercial-services.php): Weather solutions for aviation, agriculture, energy, insurance and financial, and recreation and entertainment.
 
 ## Instruments & Sensors
 
-- [Instruments & Sensors overview](https://www.info-electronics.com/instruments-and-sensors.php): Weather sensors, water measurement, air quality, soil and agriculture, data acquisition, atmospheric profiling.
-- [Solutions by Application](https://www.info-electronics.com/info-electronics-systems-Featued-Products.php): Instruments grouped by aviation, road weather (RWIS), solar energy and atmospheric research.
-- [Davis Instruments](https://www.info-electronics.com/partner-davis.php): Weather stations, AirLink air quality monitor, leaf and soil station, EnviroMonitor gateway.
-- [Lufft](https://www.info-electronics.com/partner-lufft.php): Compact weather sensors (WS600, WS800), MARWIS, SONI snow sensor, CHM ceilometer, VS2k, NIRS31-UMB.
-- [Optical Scientific Inc. (OSI)](https://www.info-electronics.com/partner-osi.php): AWOS-AV, M-AWOS-432, OWI-430, WindObserver II, LOA-005, HazMet100.
-- [EKO Instruments](https://www.info-electronics.com/partner-eko.php): MS-80, MS-60 and MS-40 pyranometers, MS-57 pyrheliometer, STR-21G solar tracker.
-- [Picarro](https://www.info-electronics.com/partner-picarro.php): CRDS gas and isotope analyzers (G2401, G2509, G2201-i, L2140-i).
-- [Radiometrics](https://www.info-electronics.com/partner-radiometrics.php): MP-3000A microwave radiometer, radar wind profilers, AWP-4500 SODAR.
-- [SIAP+MICROS](https://www.info-electronics.com/partner-siap.php): Dataloggers (DA18K, e021 MegaSUM), rain gauges, barometer, ultrasonic level sensor, weighing gauge.
+- [Instruments & Sensors overview](http://www.info-electronics.com/instruments-and-sensors.php): Weather sensors, water measurement, air quality, soil and agriculture, data acquisition, atmospheric profiling.
+- [Solutions by Application](http://www.info-electronics.com/info-electronics-systems-Featued-Products.php): Instruments grouped by aviation, road weather (RWIS), solar energy and atmospheric research.
+- [Davis Instruments](http://www.info-electronics.com/partner-davis.php): Vantage Weather stations, AirLink air quality monitor, leaf and soil station, EnviroMonitor gateway.
+- [Lufft](http://www.info-electronics.com/partner-lufft.php): Compact weather sensors (WS600, WS800), MARWIS, SONI snow sensor, CHM ceilometer, VS2k, NIRS31-UMB.
+- [Optical Scientific Inc. (OSI)](http://www.info-electronics.com/partner-osi.php): AWOS-AV, M-AWOS-432, OWI-430, WindObserver II, LOA-005, HazMet100.
+- [EKO Instruments](http://www.info-electronics.com/partner-eko.php): MS-80, MS-60 and MS-40 pyranometers, MS-57 pyrheliometer, STR-21G solar tracker.
+- [Picarro](http://www.info-electronics.com/partner-picarro.php): CRDS gas and isotope analyzers (G2401, G2509, G2201-i, L2140-i).
+- [Radiometrics](http://www.info-electronics.com/partner-radiometrics.php): MP-3000A microwave radiometer, radar wind profilers, AWP-4500 SODAR.
+- [SIAP+MICROS](http://www.info-electronics.com/partner-siap.php): Dataloggers (DA18K, e021 MegaSUM), rain gauges, barometer, ultrasonic level sensor, weighing gauge.
 
 ## Optional
 
-- [Privacy Notice](https://www.info-electronics.com/info-electronics-systems-privacy-policy.php): How IES collects and processes personal information.
-- [Cookie Policy](https://www.info-electronics.com/info-electronics-systems-cookies.php): Cookie and tracking technology usage.
-- [Site Map](https://www.info-electronics.com/info-electronics-systems-sitemap.php): Human-readable list of all pages.
-- [XML Sitemap](https://www.info-electronics.com/sitemap.xml): Sitemap for search engines.
+- [Privacy Notice](http://www.info-electronics.com/info-electronics-systems-privacy-policy.php): How IES collects and processes personal information.
+- [Cookie Policy](http://www.info-electronics.com/info-electronics-systems-cookies.php): Cookie and tracking technology usage.
+- [Site Map](http://www.info-electronics.com/info-electronics-systems-sitemap.php): Human-readable list of all pages.
+- [XML Sitemap](http://www.info-electronics.com/sitemap.xml): Sitemap for search engines.
