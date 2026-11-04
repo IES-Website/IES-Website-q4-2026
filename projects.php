@@ -384,6 +384,358 @@
     </div>
 </section>
 
+<div id="globe-container">
+
+    <div id="globeViz"></div>
+
+    <div id="ies-panel">
+
+        <h3>IES Global Deployments</h3>
+
+        <div class="legend-item">
+            <span class="legend awos"></span>
+            AWOS & Observation Systems
+        </div>
+
+        <div class="legend-item">
+            <span class="legend aviation"></span>
+            Aviation Weather Systems
+        </div>
+
+        <div class="legend-item">
+            <span class="legend forecast"></span>
+            Forecasting & Hydromet
+        </div>
+
+        <div class="legend-item">
+            <span class="legend env"></span>
+            Environmental Monitoring
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+
+#globe-container{
+    position:relative;
+    width:100%;
+    height:850px;
+    background:#244a65;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+#globeViz{
+    width:100%;
+    height:100%;
+}
+
+#ies-panel{
+    position:absolute;
+    top:20px;
+    left:20px;
+    z-index:1000;
+    background:rgba(0,0,0,.55);
+    backdrop-filter:blur(4px);
+    color:#fff;
+    padding:15px;
+    border-radius:10px;
+    min-width:240px;
+}
+
+#ies-panel h3{
+    margin-top:0;
+    margin-bottom:12px;
+}
+
+.legend-item{
+    margin-bottom:8px;
+    font-size:14px;
+}
+
+.legend{
+    display:inline-block;
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    margin-right:8px;
+}
+
+.awos{background:#00ff66;}
+.aviation{background:#0099ff;}
+.forecast{background:#ff9900;}
+.env{background:#cc66ff;}
+
+.globe-tooltip{
+    padding:10px;
+    min-width:220px;
+}
+
+.globe-tooltip h4{
+    margin:0 0 8px 0;
+}
+
+.globe-tooltip ul{
+    margin:0;
+    padding-left:18px;
+}
+
+</style>
+
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script src="https://unpkg.com/globe.gl"></script>
+
+<script>
+
+const locations = [
+
+{
+country:"India",
+lat:20.5937,
+lng:78.9629,
+color:"#00ff66",
+category:"AWOS & Observation Systems",
+size:2.5,
+projects:[
+"H-AWOS (10 Heliports)",
+"INSAT Satellite Data Processing",
+"Flood Forecasting System",
+"55 AWS Network",
+"Microwave Radiometer Network",
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Canada",
+lat:56.1304,
+lng:-106.3468,
+color:"#cc66ff",
+category:"Environmental Monitoring",
+size:1.5,
+projects:[
+"Polar Epsilon Project",
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Cuba",
+lat:21.5218,
+lng:-77.7812,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.3,
+projects:[
+"WAFS-WebGIS",
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Somalia",
+lat:5.1521,
+lng:46.1996,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.3,
+projects:[
+"WAFS-WebGIS",
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Kenya",
+lat:-0.0236,
+lng:37.9062,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.0,
+projects:[
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Brazil",
+lat:-14.2350,
+lng:-51.9253,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.0,
+projects:[
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Venezuela",
+lat:6.4238,
+lng:-66.5897,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.0,
+projects:[
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Morocco",
+lat:31.7917,
+lng:-7.0926,
+color:"#ff9900",
+category:"Forecasting & Hydromet",
+size:1.6,
+projects:[
+"Tiger Project",
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Bahrain",
+lat:26.0667,
+lng:50.5577,
+color:"#ff9900",
+category:"Forecasting & Hydromet",
+size:1.5,
+projects:[
+"Weather Forecasting Facility",
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Hong Kong",
+lat:22.3193,
+lng:114.1694,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.0,
+projects:[
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"USA",
+lat:39.8283,
+lng:-98.5795,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.0,
+projects:[
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Brunei",
+lat:4.5353,
+lng:114.7277,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.0,
+projects:[
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"South Korea",
+lat:35.9078,
+lng:127.7669,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.0,
+projects:[
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"Malta",
+lat:35.9375,
+lng:14.3754,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.0,
+projects:[
+"ULTIMA Aviation System"
+]
+},
+
+{
+country:"New Caledonia",
+lat:-20.9043,
+lng:165.618,
+color:"#0099ff",
+category:"Aviation Weather Systems",
+size:1.0,
+projects:[
+"ULTIMA Aviation System"
+]
+}
+
+];
+
+const globe = Globe()
+(document.getElementById('globeViz'))
+
+.globeImageUrl(
+'https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg'
+)
+
+.bumpImageUrl(
+'https://unpkg.com/three-globe/example/img/earth-topology.png'
+)
+
+.backgroundColor('#244a65')
+
+.showAtmosphere(true)
+.atmosphereColor('#69b6ff')
+.atmosphereAltitude(0.18)
+
+.pointsData(locations)
+.pointLat('lat')
+.pointLng('lng')
+.pointAltitude(0.08)
+.pointRadius(d => d.size)
+.pointColor('color')
+
+.pointLabel(d => `
+
+<div class="globe-tooltip">
+
+.category}</strong>
+
+<hr>
+
+<ul>
+${d.projects.map(p => `<li>${p}</li>`).join('')}
+</ul>
+
+</div>
+
+`);
+
+globe.controls().autoRotate = true;
+globe.controls().autoRotateSpeed = 0.25;
+
+globe.pointOfView(
+{
+ lat:20,
+ lng:0,
+ altitude:2.2
+},
+0
+);
+
+</script>
 
 <!-- CTA -->
 <section class="cta-band">
