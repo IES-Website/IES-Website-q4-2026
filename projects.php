@@ -400,7 +400,7 @@
                 <i class="bi bi-envelope me-2"></i>Contact Us
             </a>
             <a href="/info-electronics-systems-downloads.php" class="btn-cta-outline">
-                <i class="bi bi-download me-2"></i>Download Corporate Brochure
+                <i class="bi bi-download me-2"></i>Download Projects Profile
             </a>
         </div>
     </div>
