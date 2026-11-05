@@ -99,7 +99,7 @@
         
 <!-- CONTENT SECTION WITH SLIDER -->
         
-<section class="section projects">
+<!--section class="section projects">
     <div class="container">
         
      <div> <h2> <a class="icon-link icon-link-hover d-flex justify-content-center align-items-center" 
@@ -140,7 +140,7 @@
             </div>
     </div>
      
-</section>
+</section-->
 
 <!-- PARTNERS CAROUSEL -->
    
