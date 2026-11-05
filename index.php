@@ -91,7 +91,9 @@
 
 <section class="section projects">
     <div class="container">
-
+<div>
+<?php include 'ies-globe-widget.php'; ?>
+</div>
 </div>
         </section>
         
