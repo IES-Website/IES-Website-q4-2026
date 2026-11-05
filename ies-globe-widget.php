@@ -109,8 +109,14 @@ $ies_json_flags = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG
 .ies-tip li{display:flex;gap:8px;align-items:flex-start;margin:4px 0}
 .ies-tip .ies-dot{margin-top:4px;width:9px;height:9px}
 .ies-tip small{opacity:.65}
-.ies-list{margin-top:12px}
-.ies-list ul{columns:2;column-gap:32px}
+/*ies-list{margin-top:12px}*//
+/*.ies-list ul{columns:2;column-gap:32px}*//
+.ies-list{margin-top:16px;font-family:inherit}
+.ies-list summary{cursor:pointer;font-size:.72rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#087990;padding:10px 0}
+.ies-list ul{list-style:none;padding:0;margin:8px 0 0;columns:2;column-gap:32px}
+.ies-list li{padding:9px 0 9px 30px;position:relative;font-size:.93rem;line-height:1.5;border-bottom:1px solid #edf3f8;color:#333;break-inside:avoid}
+.ies-list li::before{content:'\F26E';font-family:'Bootstrap Icons';position:absolute;left:0;top:9px;color:#087990;font-size:1rem}
+.ies-list li strong{color:#052c65;font-weight:600}   
 @media (max-width:600px){.ies-panel{max-width:200px;font-size:12px}.ies-hint{display:none}.ies-list ul{columns:1}}
 </style>
 
