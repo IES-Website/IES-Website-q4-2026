@@ -384,9 +384,6 @@
     </div>
 </section>
 
-<div>
-<?php include 'ies-globe-widget.php'; ?>
-</div>
 
 <!-- CTA -->
 <section class="cta-band">
