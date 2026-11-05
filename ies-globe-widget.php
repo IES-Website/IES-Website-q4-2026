@@ -95,7 +95,8 @@ $ies_json_flags = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG
 </details>
 
 <style>
-.ies-globe{position:relative;width:100%;height:min(850px,80vh);min-height:420px;background:#244a65;border-radius:12px;overflow:hidden}
+/*.ies-globe{position:relative;width:100%;height:min(850px,80vh);min-height:420px;background:#244a65;border-radius:12px;overflow:hidden}*/
+.ies-globe{position:relative;width:100%;height:min(850px,80vh);min-height:420px;background:#000011;border-radius:12px;overflow:hidden}
 #ies-globe-canvas{width:100%;height:100%}
 .ies-panel{position:absolute;top:16px;left:16px;z-index:10;max-width:270px;background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);color:#fff;padding:14px 16px;border-radius:10px;font-size:14px}
 .ies-panel h3{margin:0 0 10px;font-size:1rem;color:#fff}
@@ -153,7 +154,9 @@ $ies_json_flags = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG
   const globe = Globe()(el)
     .globeImageUrl('https://unpkg.com/three-globe@2/example/img/earth-blue-marble.jpg')
     .bumpImageUrl('https://unpkg.com/three-globe@2/example/img/earth-topology.png')
-    .backgroundColor('#244a65')
+    /*.backgroundColor('#244a65')*/
+    .backgroundColor('#000011')
+    .backgroundImageUrl('https://unpkg.com/three-globe@2/example/img/night-sky.png')
     .showAtmosphere(true).atmosphereColor('#69b6ff').atmosphereAltitude(0.18)
     .pointLat('lat').pointLng('lng').pointAltitude(0.06)
     .pointRadius('size').pointColor('color')
