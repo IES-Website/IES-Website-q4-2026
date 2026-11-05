@@ -306,7 +306,7 @@
 
     <!-- Name -->
     <h5 class="fw-semibold mb-2">
-      Samuel Yee Chau, 
+      Samuel Yee Chau 
 <br>
       <span class="fw-normal">Sr. Software Developer</span>
     </h5>
