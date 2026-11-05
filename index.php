@@ -87,6 +87,14 @@
     </div>
 </section>
 
+<!---Projects Global --------->
+
+<section class="section projects">
+    <div class="container">
+
+</div>
+        </section>
+        
 <!-- CONTENT SECTION WITH SLIDER -->
         
 <section class="section projects">
