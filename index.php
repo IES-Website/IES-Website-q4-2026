@@ -87,7 +87,7 @@
     </div>
 </section>
 
-<!---Projects Global --------->
+<!---Projects Glow Globe --------->
 
 <section class="section projects">
     <div class="container">
@@ -139,7 +139,7 @@
             
             </div>
     </div>
-     
+     */bat!fa!nt*/
 </section-->
 
 <!-- PARTNERS CAROUSEL -->
