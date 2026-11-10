@@ -99,7 +99,8 @@ $ies_json_flags = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG
 .ies-globe{position:relative;width:100%;height:min(850px,80vh);min-height:420px;background:#000011;border-radius:12px;overflow:hidden}
 #ies-globe-canvas{width:100%;height:100%}
 .ies-panel{position:absolute;top:16px;left:16px;z-index:10;max-width:270px;background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);color:#fff;padding:14px 16px;border-radius:10px;font-size:14px}
-.ies-panel h3{margin:0 0 10px;font-size:1rem;color:#fff}
+/*.ies-panel h3{margin:0 0 10px;font-size:1rem;color:#fff}*/
+.ies-panel h3{margin:0 0 12px;font-size:1.15rem;font-weight:600;color:#fff;font-family:inherit}    
 .ies-legend-btn{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;color:#fff;padding:5px 0;text-align:left;cursor:pointer;font:inherit}
 .ies-legend-btn.off{opacity:.4;text-decoration:line-through}
 .ies-dot{display:inline-block;width:12px;height:12px;border-radius:50%;flex-shrink:0}
