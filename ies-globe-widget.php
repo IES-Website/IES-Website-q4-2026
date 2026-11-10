@@ -79,7 +79,7 @@ $ies_json_flags = JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG
   <div class="ies-panel">
     <h3>IES Projects</h3>
     <div id="ies-legend"></div>
-    <p class="ies-hint">Click a legend item to filter. Click a marker to zoom in. Pulsing rings = projects delivered 2023 or later.</p>
+    <p class="ies-hint">Click a legend item to filter. Click a marker for project. Pulsing markers = projects delivered 2023 or later.</p>
   </div>
 </div>
 
