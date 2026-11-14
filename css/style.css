@@ -149,6 +149,10 @@ a:hover {
     align-items: center;
     justify-content: center;
 }
+.hero-home .hero-content {
+    width: 90%;
+    text-align: center;
+}
 /* ─────────────────────────────────────────── */
 /* NAVIGATION */
 /* ─────────────────────────────────────────── */
