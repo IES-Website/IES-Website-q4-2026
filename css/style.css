@@ -108,7 +108,7 @@ a:hover {
     padding: 120px 0;
     text-align: center;
     position: relative;
-    overflow: hidden;
+    overflow: Visible;
 }
 
 .hero-content {
