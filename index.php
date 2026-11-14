@@ -7,7 +7,7 @@
 
     <div class="hero-content">
     <h2 class="hero-gradient">Info-Electronics Systems</h2>
-    <h3>Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40 years.</h3>
+        <h3>Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40&nbsp;years.</h3>
 </div>
     <!--div class="hero-content">
         <h2 style="color: #fff;">Info-Electronics Systems</h2>
