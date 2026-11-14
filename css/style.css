@@ -41,7 +41,7 @@ a {
 }
 
 a:hover {
-    color: #0056d2;
+    color: rgb(2, 11, 36);
 }
 .info-link {
     color: rgb(5, 22, 64);              /* IES brand blue */
