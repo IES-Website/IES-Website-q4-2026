@@ -169,7 +169,7 @@ a:hover {
 }
 
 .hero-home {
-    min-height: 45vh;
+    min-height: 35vh;
     display: flex;
     align-items: center;
     justify-content: center;
