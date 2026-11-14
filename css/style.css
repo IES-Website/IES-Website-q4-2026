@@ -267,11 +267,8 @@ a:hover {
 }
 .hero-social {
     width:;
-    margin-top: 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
+    margin-top: 50px;
+    
     
     gap: 20px;
     bottom: 30px;
