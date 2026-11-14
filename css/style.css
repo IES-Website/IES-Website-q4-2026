@@ -44,7 +44,7 @@ a:hover {
     color: #0056d2;
 }
 .info-link {
-    color: #0d6efd;              /* IES brand blue */
+    color: rgb(5, 22, 64);              /* IES brand blue */
     display: inline-flex;
     align-items: center;
     gap: 8px;                    /* spacing between icon + text */
@@ -54,7 +54,7 @@ a:hover {
 }
 
 .info-link:hover {
-    color: #084298;              /* darker hover blue */
+    color: rgb(2, 11, 36;              /* darker hover blue */
 }
 
 .info-link svg {
