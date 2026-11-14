@@ -143,7 +143,12 @@ a:hover {
     height: auto;
     display: block;
 }
-
+.hero-home {
+    height: 35vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 /* ─────────────────────────────────────────── */
 /* NAVIGATION */
 /* ─────────────────────────────────────────── */
