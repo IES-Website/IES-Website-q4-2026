@@ -4,7 +4,7 @@
 <!--section class="hero" style="background-image: url('images/hero212529.png');"-->
 <!--section class="hero" style="background-image: url('images/hero212529.png'); height: 35vh; display: flex; align-items: center; justify-content: center;"><July-3-2026-->
 <!--section class="hero hero-home" style="background-image: url('images/hero212529.png');"-->
-<section class="hero hero-home" style="background-image: url('images/hero212529.png');">
+<section class="hero hero-home" style="background-image: url('images/heroV3.avif');">
     <div class="hero-content">
     <h1 class="hero-gradient">Info-Electronics Systems</h1>
         <h3>Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40&nbsp;years.</h3>
