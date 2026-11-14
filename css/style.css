@@ -268,6 +268,9 @@ a:hover {
 /* HERO SECTION + SOCIAL ICONS */
 .hero-social {
     margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
 }
 
 .hero-social a {
