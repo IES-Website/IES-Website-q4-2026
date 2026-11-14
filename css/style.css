@@ -126,7 +126,7 @@ a:hover {
 .hero-content h1 {
     font-size: clamp(3rem, 6vw, 5rem);
     font-weight: 800;
-    line-height: 1.2;
+    line-height: 1.1;
     margin-bottom: 24px;
     padding-bottom: 0.1em;   /* keeps descenders from clipping */
 
@@ -146,8 +146,8 @@ a:hover {
     color: transparent;
 
     animation:
-        heroGradient 8s ease infinite,
-        heroGlow 4s ease-in-out infinite;
+        heroGradient 25s ease infinite,
+        heroGlow 10s ease-in-out infinite;
 }
 
 .hero-content h3 {
