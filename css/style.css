@@ -265,7 +265,7 @@ a:hover {
     color: #000000 !important;            /* keep text visible */
 }
 .hero-social {
-    width: 100%;
+    width:;
     margin-top: 20px;
     display: flex;
     justify-content: center;
