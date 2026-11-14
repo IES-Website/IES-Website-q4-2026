@@ -11,7 +11,7 @@
 </div-->
     
     <div class="hero-content">
-        <h2 style="color: #fff;">Info-Electronics Systems</h2>
+        <h1 style="color: #fff;">Info-Electronics Systems</h1>
         <h3 style="color: #fff;">Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40&nbsp;years. </h3>
 
         <div class="hero-social" style="align-items: center; justify-content: center;">
