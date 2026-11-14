@@ -264,21 +264,24 @@ a:hover {
     background-color: #6c757d !important; /* Theme */
     color: #000000 !important;            /* keep text visible */
 }
-
-/* HERO SECTION + SOCIAL ICONS */
 .hero-social {
+    width: 100%;
     margin-top: 20px;
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 20px;
 }
 
 .hero-social a {
     color: #fff;
     font-size: 32px;
-    margin: 0 10px;
+    margin: 0;
+    line-height: 1;
     transition: 0.3s;
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .hero-social a:hover {
