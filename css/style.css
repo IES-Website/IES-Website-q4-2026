@@ -324,8 +324,6 @@ a:hover {
     margin-top: 40px;
     position: static;
     transform: none;
-    align-items: center;
-    width: 100%;
 }
 .hero-social a {
     color: #fff;
