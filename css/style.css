@@ -117,9 +117,9 @@ a:hover {
     text-align: center;
 }
 .hero-content h2 {
-    display: inline-block;
-    width:          /* gradient spans only the text ;  fit-content*/
-    margin-bottom: 20px;         /* keeps it centered */
+    display: block;
+    width: fit-content;        /* gradient spans only the text ;  */
+    margin: 0 auto 20px;         /* keeps it centered */
     font-size: clamp(2.5rem, 5vw, 3.5rem);
 
     /* Gradient text */
