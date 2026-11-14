@@ -145,7 +145,7 @@ a:hover {
     display: block;
 }
 .hero-home {
-    height: 35vh;
+    height: 45vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -268,8 +268,6 @@ a:hover {
 .hero-social {
     width:;
     margin-top: 50px;
-    
-    
     gap: 20px;
     bottom: 10px;
     position: absolute;
