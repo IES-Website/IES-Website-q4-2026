@@ -114,6 +114,7 @@ a:hover {
     max-width: 800px;
     margin: 0 auto;
     z-index: 1;
+    text-align: center;
 }
 .hero-content h2 {
     display: block;
