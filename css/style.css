@@ -118,8 +118,8 @@ a:hover {
 }
 .hero-content h2 {
     display: inline-block;
-    width: fit-content         /* gradient spans only the text ;  */
-    margin-bottom: 0 auto 20px;         /* keeps it centered */
+    width:          /* gradient spans only the text ;  fit-content*/
+    margin-bottom: 20px;         /* keeps it centered */
     font-size: clamp(2.5rem, 5vw, 3.5rem);
 
     /* Gradient text */
