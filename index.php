@@ -5,8 +5,12 @@
 <section class="hero" style="background-image: url('images/hero212529.png'); height: 35vh; display: flex; align-items: center; justify-content: center;"><!--July-3-2026-->
 
     <div class="hero-content">
+    <h1 class="hero-gradient">Info-Electronics Systems</h1>
+    <h3>Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40 years.</h3>
+</div>
+    <!--div class="hero-content">
         <h2 style="color: #fff;">Info-Electronics Systems</h2>
-        <h3 style="color: #fff;">Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40 years. </h3>
+        <h3 style="color: #fff;">Delivering innovation across Meteorology, Hydrology, Remote Sensing, and Environmental Monitoring for over 40 years. </h3-->
 
         <div class="hero-social">
             <a href="https://www.linkedin.com/company/info-electronics-systems-inc./"><i class="fab fa-linkedin"></i></a>
