@@ -101,6 +101,7 @@ a:hover {
 }
 
 /* HERO SECTION */
+
 .hero {
     background: linear-gradient(135deg, #111 0%, #222 100%);
     color: #fff;
@@ -109,6 +110,7 @@ a:hover {
     position: relative;
     overflow: hidden;
 }
+
 .hero-content {
     width: 90%;
     max-width: 800px;
@@ -116,34 +118,89 @@ a:hover {
     z-index: 1;
     text-align: center;
 }
-.hero-content h1 {
-    color: #fff;
 
+/* Animated Gradient Heading */
+.hero-content h1 {
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+
+    background: linear-gradient(
+        270deg,
+        #ffffff,
+        #7dd3fc,
+        #00c8ff,
+        #0d6efd,
+        #ffffff
+    );
+    background-size: 300% 300%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+
+    animation:
+        heroGradient 8s ease infinite,
+        heroGlow 4s ease-in-out infinite;
 }
+
 .hero-content h3 {
-    color: #fff;
+    color: #ffffff;
+    margin-bottom: 20px;
 }
 
 .hero-content p {
-    color: #ddd;
+    color: #dddddd;
     font-size: 1.1rem;
-    margin-bottom: 30px;
     line-height: 1.6;
+    margin-bottom: 30px;
 }
+
 .hero-img {
     width: 100%;
     height: auto;
     display: block;
 }
+
 .hero-home {
     height: 45vh;
     display: flex;
     align-items: center;
     justify-content: center;
 }
+
 .hero-home .hero-content {
     width: 90%;
     text-align: center;
+}
+
+/* Gradient Animation */
+@keyframes heroGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Glow Pulse */
+@keyframes heroGlow {
+    0%,
+    100% {
+        filter: drop-shadow(0 0 5px rgba(0, 200, 255, 0.3));
+    }
+
+    50% {
+        filter: drop-shadow(0 0 20px rgba(0, 200, 255, 0.7));
+    }
 }
 /* ─────────────────────────────────────────── */
 /* NAVIGATION */
