@@ -272,6 +272,7 @@ a:hover {
     justify-content: center;
     align-items: center;
     gap: 20px;
+    text-align: center;
 }
 .hero-social a {
     color: #fff;
