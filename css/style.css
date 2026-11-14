@@ -115,7 +115,7 @@ a:hover {
     margin: 0 auto;
     z-index: 1;
 }
-.hero-content h1 {
+.hero-content h2 {
     display: block;
     width: fit-content;          /* gradient spans only the text */
     margin: 0 auto 20px;         /* keeps it centered */
