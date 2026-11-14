@@ -71,7 +71,14 @@ a:hover {
     width: 38px;
     height: 38px;
 }
+a.link-info {
+    color: rgb(5, 22, 64) !important;
+    transition: color 0.25s ease;
+}
 
+a.link-info:hover {
+    color: rgb(2, 11, 36) !important;
+}
 
 /* CONTAINER */
 .container {
