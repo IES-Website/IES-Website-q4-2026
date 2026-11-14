@@ -271,9 +271,13 @@ a:hover {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 20px;
     text-align: center;
+    
+    gap: 20px;
     bottom: 30px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
 }
 .hero-social a {
     color: #fff;
