@@ -2,7 +2,8 @@
 
 <!-- HERO SECTION -->
 <!--section class="hero" style="background-image: url('images/hero212529.png');"-->
-<section class="hero" style="background-image: url('images/hero212529.png'); height: 35vh; display: flex; align-items: center; justify-content: center;"><!--July-3-2026-->
+<!--section class="hero" style="background-image: url('images/hero212529.png'); height: 35vh; display: flex; align-items: center; justify-content: center;"><!--July-3-2026-->
+<section class="hero hero-home" style="background-image: url('images/hero212529.png');">
 
     <div class="hero-content">
     <h2 class="hero-gradient">Info-Electronics Systems</h2>
