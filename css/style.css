@@ -262,9 +262,7 @@ a:hover {
 }
 /* NAVBAR COLOR */
 .navbar {
-    background: linear-gradient(135deg, #111 0%, #222 100%) !important;
-    border-bottom: 1px solid rgba(255,255,255,0.12);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+     background-color: rgb(2, 11, 36) !important;
 }
 
 /* SUBMENU DEFAULT */
