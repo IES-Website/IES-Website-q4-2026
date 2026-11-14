@@ -35,7 +35,7 @@ h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
 }
 /* LINKS */
 a {
-    color: #007bff;
+    color: rgb(5, 22, 64);
     text-decoration: none;
     transition: 0.25s;
 }
