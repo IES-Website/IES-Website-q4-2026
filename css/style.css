@@ -202,6 +202,7 @@ a.link-info:hover {
     100% {
         background-position: 0% 50%;
     }
+}
 
 /* Glow Pulse */
 @keyframes heroGlow {
@@ -211,7 +212,7 @@ a.link-info:hover {
     }
 
     50% {
-        filter: drop-shadow(0 0 20px rgba(0, 200, 255, 0.7));
+        filter: drop-shadow(0 0 20px rgba(0, 200, 255, 0.7));}
     
 }
 /* ─────────────────────────────────────────── */
@@ -734,8 +735,9 @@ header nav ul {
 
     .partner-item img {
         height: 80px;
-        max-width: 150px;
-    }
+        max-width: 150px;}
+}    
+}
 
 @media (max-width: 576px) {
     .navbar-brand img {
@@ -790,6 +792,7 @@ header nav ul {
         object-position: center; /* centers the face */
         border-radius: 50%;    /* ensures perfect circle */
         display: block;        /* required for mx-auto centering */
+    }
     }
 
 /* LANGUAGE TOGGLE */
