@@ -212,7 +212,7 @@ a.link-info:hover {
 
     50% {
         filter: drop-shadow(0 0 20px rgba(0, 200, 255, 0.7));
-    }
+    
 }
 /* ─────────────────────────────────────────── */
 /* NAVIGATION */
@@ -416,7 +416,6 @@ a.link-info:hover {
     padding: 20px;
     background: #fff;
     
-
 }
    .card-body a {
   text-decoration: #;
@@ -496,8 +495,10 @@ a.link-info:hover {
     background: #00c8ff;
 }
 
-.slide-btn.prev { left: 10px; }
-.slide-btn.next { right: 10px; }
+.slide-btn.prev { left: 10px; 
+                }
+.slide-btn.next { right: 10px; 
+                }
 
 /* ─────────────────────────────────────────── */
 /* PARTNER CAROUSEL — FIXED FOR IMAGE OVERFLOW */
@@ -735,7 +736,6 @@ header nav ul {
         height: 80px;
         max-width: 150px;
     }
-}
 
 @media (max-width: 576px) {
     .navbar-brand img {
@@ -791,7 +791,6 @@ header nav ul {
         border-radius: 50%;    /* ensures perfect circle */
         display: block;        /* required for mx-auto centering */
     }
-}
 
 /* LANGUAGE TOGGLE */
 .lang-btn {
