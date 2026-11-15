@@ -112,7 +112,7 @@ a.link-info:hover {
 /* HERO SECTION */
 
 .hero {
-    background: linear-gradient(135deg, #111 0%, #222 100%);
+    background: radial-gradient(135deg, #111 0%, #222 100%);
     color: #fff;
     padding: 60px 0;
     text-align: center;
@@ -139,7 +139,7 @@ a.link-info:hover {
     margin-bottom: 24px;
     padding-bottom: 0.1em;   /* keeps descenders from clipping */
 
-    background: linear-gradient(
+    background: radial-gradient(
         270deg,
         #ffffff,
         #7dd3fc,
