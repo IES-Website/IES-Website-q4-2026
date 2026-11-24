@@ -419,8 +419,8 @@ a.link-info:hover {
     
 }
    .card-body a {
-  text-decoration: #;
-  color:#;
+  text-decoration: none;
+  color:none;
 
 }
 
@@ -737,7 +737,6 @@ header nav ul {
         height: 80px;
         max-width: 150px;}
 }    
-}
 
 @media (max-width: 576px) {
     .navbar-brand img {
@@ -748,8 +747,8 @@ header nav ul {
         padding: 60px 0;
     }
 
-    .hero-content h1 {
-        font-size: 1.8rem;
+    .hero-content h2 {
+        font-size: clamp(2rem, 4.5vw, 3.75rem);;
     }
 
     .section-title {
