@@ -132,7 +132,9 @@ a.link-info:hover {
 }
 
 /* Animated Gradient Heading */
+.hero-content h1
 .hero-content h2 {
+    display: inline-block;
     font-size: clamp(2.4rem, 4.5vw, 3.75rem);
     font-weight: 800;
     line-height: 1.1;
@@ -148,9 +150,11 @@ a.link-info:hover {
         #ffffff
     );
     background-size: 300% 300%;
+    background-repeat: no-repeat;
 
     -webkit-background-clip: text;
     background-clip: text;
+    
     -webkit-text-fill-color: transparent;
     color: transparent;
 
