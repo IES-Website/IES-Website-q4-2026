@@ -839,8 +839,9 @@ header nav ul {
 
 /* Hide the "Powered by Google" text */
 .goog-logo-link { display: none !important; }
-.goog-te-gadget { font-size: 0 !important; }
+.goog-te-gadget { font-size: 0 !important;
 }
+
 /* TEMPORARY HERO GRADIENT TEST */
 .hero h1,
 .hero h2,
